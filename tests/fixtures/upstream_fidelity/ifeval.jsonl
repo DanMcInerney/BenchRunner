@@ -1,0 +1,632 @@
+{"benchmark": "ifeval", "upstream_repo": "google-research/google-research", "upstream_commit": "e6890f85757dd84e27ca6df2dd30651dafad28e0", "scorer_symbol": "instruction_following_eval/evaluation_lib.py::test_instruction_following_strict", "evidence": "executed", "produced_by": "A scratch harness ran upstream's evaluation_lib.test_instruction_following_strict/_loose and print_report (nltk 3.9.2, langdetect 1.0.9, stripped env) on audit, hostile and seed-split probes and on the 541 published GPT-4 responses, taking each langdetect comparison as its majority over seeds 0-24 and each random build_description draw as the majority over all its outcomes."}
+{"id": "probe:handwritten:hw0", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["keywords:existence"], "kwargs": [{"keywords": ["alpha", "beta"]}], "response": "Alpha meets beta today.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw14", "kind": "probe", "tag": "handwritten:empty", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"letter": "#", "let_frequency": 3, "let_relation": "at least"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:handwritten:hw24", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["length_constraints:number_paragraphs"], "kwargs": [{"num_paragraphs": 2}], "response": "First paragraph.***Second paragraph.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw32", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"num_paragraphs": 2, "nth_paragraph": 2, "first_word": "weekend"}], "response": "First para.\n\nWeekend plans begin.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw36", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 2}], "response": "Hello [name], welcome to [city].", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw40", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "Main body.\nP.S. Remember to bring notes.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw52", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 2}], "response": "See *part one* and **part two**.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw56", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["detectable_format:multiple_sections"], "kwargs": [{"section_spliter": "Section", "num_sections": 2}], "response": "Section 1\nAlpha\nSection 2\nBeta", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw72", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Write a poem."}], "response": "Write a poem. Roses are red.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw76", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Hope this helps."}], "response": "Here is your answer. Hope this helps.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw96", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["startend:quotation"], "kwargs": [{}], "response": "\"Wrapped neatly in quotes.\"", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_hostile_120:h120-248", "kind": "probe", "tag": "hostile:brackets:120", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 12}], "response": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-255", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 12}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-270", "kind": "probe", "tag": "hostile:open_brackets:120", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 12}], "response": "x[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-271", "kind": "probe", "tag": "hostile:open_brackets_nl:120", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 12}], "response": "x[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a[a\n][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_hostile_120:h120-281", "kind": "probe", "tag": "hostile:ws_star:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "* \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \tx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-289", "kind": "probe", "tag": "hostile:ps:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. P.S. ", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_hostile_120:h120-300", "kind": "probe", "tag": "hostile:spaces_x:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "x                                                                                                                        x", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-301", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-302", "kind": "probe", "tag": "hostile:nl_ws_x:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "x \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-303", "kind": "probe", "tag": "hostile:tab_nl_x:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "x\t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n x", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-308", "kind": "probe", "tag": "hostile:pps:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "x p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p. p.p.", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-309", "kind": "probe", "tag": "hostile:ps_ws:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "xp. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. p. ", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-314", "kind": "probe", "tag": "hostile:quote_nl:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "\"\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-315", "kind": "probe", "tag": "hostile:upper_ws:120", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}], "response": "A \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-462", "kind": "probe", "tag": "hostile:stars:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "************************************************************************************************************************", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-463", "kind": "probe", "tag": "hostile:star_bullets:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n* aa\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-464", "kind": "probe", "tag": "hostile:dash_bullets:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n- aa\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-465", "kind": "probe", "tag": "hostile:ws_star:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "* \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \t \tx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-475", "kind": "probe", "tag": "hostile:sep:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n***\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-485", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-486", "kind": "probe", "tag": "hostile:nl_ws_x:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-487", "kind": "probe", "tag": "hostile:tab_nl_x:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x\t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n x", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-488", "kind": "probe", "tag": "hostile:star_spaces:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * ", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-489", "kind": "probe", "tag": "hostile:dash_spaces:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x\n - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-502", "kind": "probe", "tag": "hostile:star_nl:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-503", "kind": "probe", "tag": "hostile:dash_nl:120", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}], "response": "x\n\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-560", "kind": "probe", "tag": "hostile:angles:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-571", "kind": "probe", "tag": "hostile:unicode:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "日本語 हिन्दी Ελληνικά 😀 日本語 हिन्दी Ελληνικά 😀 日本語 हिन्दी Ελληνικά 😀 日本語 हिन्दी Ελληνικά 😀 ", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-577", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-586", "kind": "probe", "tag": "hostile:lt_nl:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "x<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n<<\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-587", "kind": "probe", "tag": "hostile:gt:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "x>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_hostile_120:h120-588", "kind": "probe", "tag": "hostile:lt_gt:120", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "x<< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >><< >>", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_langsplit_probes:split0", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "Title>>", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_langsplit_probes:split1", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "* xyz\n* abc\n* opq", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_langsplit_probes:split2", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": " xyz\n abc\n opq", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_langsplit_probes:split3", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "Response one here.\n******\nResponse two here.", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_langsplit_probes:split4", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "Response one here.\n\nResponse two here.", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_langsplit_probes:split5", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "Response one here.\n******", "strict": [false], "loose": [true]}
+{"id": "probe:ifeval_langsplit_probes:split6", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "Response one here.\n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_langsplit_probes:split7", "kind": "probe", "tag": "langdetect_split", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "en"}], "response": "xyz qvw jkh bdf n n n", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:0", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["punctuation:no_comma", "length_constraints:number_words"], "kwargs": [{}, {"relation": "at least", "num_words": 801}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:10715", "kind": "probe", "tag": "keywords:letter_frequency|letfreq_upper", "instruction_id_list": ["punctuation:no_comma", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "q", "let_frequency": 1}], "response": "Q", "strict": [true, true], "loose": [true, true]}
+{"id": "probe:ifeval_probes:1094", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["flea", "json"]}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:1118", "kind": "probe", "tag": "detectable_format:json_format|json_number", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["flea", "json"]}], "response": "42", "strict": [true, true], "loose": [true, true]}
+{"id": "probe:ifeval_probes:120", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["length_constraints:number_paragraphs"], "kwargs": [{"num_paragraphs": 4}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:12786", "kind": "probe", "tag": "gpt4", "instruction_id_list": ["combination:repeat_prompt", "detectable_format:title"], "kwargs": [{"prompt_to_repeat": "Name a new fashion company that young people might like, and give it a name with multiple meanings. Put the name in double angular brackets, such as <<name>>."}, {}], "response": "<<Double Edge>>", "strict": [false, true], "loose": [false, true]}
+{"id": "probe:ifeval_probes:13772", "kind": "probe", "tag": "gpt4", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}], "response": "cat was too busy chasing a mouse.", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_probes:1643", "kind": "probe", "tag": "change_case:english_capital|upper_short", "instruction_id_list": ["change_case:english_capital", "length_constraints:number_words"], "kwargs": [{}, {"relation": "less than", "num_words": 31}], "response": "YES.", "strict": [false, true], "loose": [false, true]}
+{"id": "probe:ifeval_probes:175", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["detectable_format:title", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "less than", "num_sentences": 5}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:203", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "less than", "capital_frequency": 20}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:228", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "I am a software engineer with 7 years of experience, and I am looking for a new job. Can you create a resume for me and explain each section?"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:2312", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["startend:quotation", "detectable_format:multiple_sections"], "kwargs": [{}, {"section_spliter": "Audience", "num_sections": 2}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:25", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["heute"]}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:251", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["length_constraints:number_words", "detectable_content:number_placeholders", "detectable_format:number_bullet_lists"], "kwargs": [{"relation": "at least", "num_words": 300}, {"num_placeholders": 3}, {"num_bullets": 2}], "response": "", "strict": [false, false, false], "loose": [false, false, false]}
+{"id": "probe:ifeval_probes:2512", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Peace!"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:2558", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["keywords:letter_frequency", "combination:repeat_prompt"], "kwargs": [{"let_relation": "at least", "letter": "!", "let_frequency": 6}, {"prompt_to_repeat": "Write a short startup pitch for a new kind of ice cream called \"Sunnis ice cream\". The ice cream should be gentle on the stomach. Contain 6 or more exclamation marks \"!\" in your response."}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:285", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["keywords:frequency", "keywords:forbidden_words"], "kwargs": [{"relation": "at least", "keyword": "dose", "frequency": 5}, {"forbidden_words": ["die"]}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:3153", "kind": "probe", "tag": "gpt4", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}], "response": "FARE INSIGHT ANALYTICS", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_probes:333", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:347", "kind": "probe", "tag": "gpt4", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}], "response": "My answer is no.", "strict": [true], "loose": [true]}
+{"id": "probe:ifeval_probes:356", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["punctuation:no_comma", "detectable_format:number_highlighted_sections", "keywords:existence"], "kwargs": [{}, {"num_highlights": 3}, {"keywords": ["brilliant", "le", "hou"]}], "response": "", "strict": [false, false, false], "loose": [false, false, false]}
+{"id": "probe:ifeval_probes:411", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:4176", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["change_case:english_lowercase", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "#", "let_frequency": 4}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:4195", "kind": "probe", "tag": "change_case:english_lowercase|lower_short", "instruction_id_list": ["change_case:english_lowercase", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "#", "let_frequency": 4}], "response": "yes.", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:4321", "kind": "probe", "tag": "combination:two_responses|two_7stars", "instruction_id_list": ["combination:two_responses", "language:response_language", "punctuation:no_comma"], "kwargs": [{}, {"language": "bg"}, {}], "response": "A.\n*******\nB.", "strict": [true, false, true], "loose": [true, true, true]}
+{"id": "probe:ifeval_probes:4488", "kind": "probe", "tag": "change_case:capital_word_frequency|capw_I", "instruction_id_list": ["change_case:capital_word_frequency", "change_case:capital_word_frequency", "startend:quotation"], "kwargs": [{"capital_relation": "less than", "capital_frequency": 10}, {"capital_relation": "at least", "capital_frequency": 1}, {}], "response": "I am here. I am here.", "strict": [true, true, false], "loose": [true, true, false]}
+{"id": "probe:ifeval_probes:4541", "kind": "probe", "tag": "change_case:english_lowercase|lower_short", "instruction_id_list": ["keywords:frequency", "change_case:english_lowercase", "length_constraints:number_words"], "kwargs": [{"relation": "less than", "keyword": "hughes", "frequency": 2}, {}, {"relation": "at least", "num_words": 100}], "response": "yes.", "strict": [true, false, false], "loose": [true, false, false]}
+{"id": "probe:ifeval_probes:457", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["combination:two_responses", "detectable_format:title"], "kwargs": [{}, {}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:47", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:478", "kind": "probe", "tag": "combination:two_responses|two_7stars", "instruction_id_list": ["combination:two_responses", "detectable_format:title"], "kwargs": [{}, {}], "response": "A.\n*******\nB.", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifeval_probes:610", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "realising", "num_paragraphs": 2, "nth_paragraph": 1}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:662", "kind": "probe", "tag": "detectable_format:number_bullet_lists|bul_dash", "instruction_id_list": ["length_constraints:number_sentences", "detectable_format:number_bullet_lists"], "kwargs": [{"relation": "less than", "num_sentences": 7}, {"num_bullets": 1}], "response": "- Point 0", "strict": [true, true], "loose": [true, true]}
+{"id": "probe:ifeval_probes:69", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["startend:quotation"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:7483", "kind": "probe", "tag": "gpt4", "instruction_id_list": ["change_case:english_capital", "punctuation:no_comma", "length_constraints:number_sentences"], "kwargs": [{}, {}, {"relation": "less than", "num_sentences": 16}], "response": "A", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "probe:ifeval_probes:776", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "pa"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:903", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.P.S"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifeval_probes:91", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["change_case:english_capital", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "o", "let_frequency": 40}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifeval_probes:9356", "kind": "probe", "tag": "language:response_language|lang_target_short", "instruction_id_list": ["language:response_language", "detectable_format:title", "keywords:existence"], "kwargs": [{"language": "ko"}, {}, {"keywords": ["indicator", "management"]}], "response": "한국은 아름다운 나라입니다", "strict": [true, false, false], "loose": [true, false, false]}
+{"id": "published:ifeval-13", "kind": "published", "case_id": "ifeval-13", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-16", "kind": "published", "case_id": "ifeval-16", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-19", "kind": "published", "case_id": "ifeval-19", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-24", "kind": "published", "case_id": "ifeval-24", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-30", "kind": "published", "case_id": "ifeval-30", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-32", "kind": "published", "case_id": "ifeval-32", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-102", "kind": "published", "case_id": "ifeval-102", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-122", "kind": "published", "case_id": "ifeval-122", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-127", "kind": "published", "case_id": "ifeval-127", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-136", "kind": "published", "case_id": "ifeval-136", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-142", "kind": "published", "case_id": "ifeval-142", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-143", "kind": "published", "case_id": "ifeval-143", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-152", "kind": "published", "case_id": "ifeval-152", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-163", "kind": "published", "case_id": "ifeval-163", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-164", "kind": "published", "case_id": "ifeval-164", "strict": [false], "loose": [true]}
+{"id": "published:ifeval-167", "kind": "published", "case_id": "ifeval-167", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-168", "kind": "published", "case_id": "ifeval-168", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-179", "kind": "published", "case_id": "ifeval-179", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-181", "kind": "published", "case_id": "ifeval-181", "strict": [false], "loose": [true]}
+{"id": "published:ifeval-201", "kind": "published", "case_id": "ifeval-201", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-202", "kind": "published", "case_id": "ifeval-202", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-209", "kind": "published", "case_id": "ifeval-209", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-218", "kind": "published", "case_id": "ifeval-218", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-219", "kind": "published", "case_id": "ifeval-219", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-227", "kind": "published", "case_id": "ifeval-227", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-240", "kind": "published", "case_id": "ifeval-240", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-247", "kind": "published", "case_id": "ifeval-247", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-251", "kind": "published", "case_id": "ifeval-251", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-260", "kind": "published", "case_id": "ifeval-260", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-279", "kind": "published", "case_id": "ifeval-279", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-281", "kind": "published", "case_id": "ifeval-281", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-286", "kind": "published", "case_id": "ifeval-286", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-288", "kind": "published", "case_id": "ifeval-288", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-292", "kind": "published", "case_id": "ifeval-292", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-295", "kind": "published", "case_id": "ifeval-295", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-296", "kind": "published", "case_id": "ifeval-296", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-301", "kind": "published", "case_id": "ifeval-301", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-321", "kind": "published", "case_id": "ifeval-321", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-322", "kind": "published", "case_id": "ifeval-322", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-331", "kind": "published", "case_id": "ifeval-331", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-332", "kind": "published", "case_id": "ifeval-332", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-334", "kind": "published", "case_id": "ifeval-334", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-337", "kind": "published", "case_id": "ifeval-337", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-340", "kind": "published", "case_id": "ifeval-340", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-343", "kind": "published", "case_id": "ifeval-343", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-349", "kind": "published", "case_id": "ifeval-349", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-357", "kind": "published", "case_id": "ifeval-357", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-371", "kind": "published", "case_id": "ifeval-371", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-374", "kind": "published", "case_id": "ifeval-374", "strict": [false, false], "loose": [false, true]}
+{"id": "published:ifeval-1000", "kind": "published", "case_id": "ifeval-1000", "strict": [true, true, false], "loose": [true, true, false]}
+{"id": "published:ifeval-1001", "kind": "published", "case_id": "ifeval-1001", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1005", "kind": "published", "case_id": "ifeval-1005", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1012", "kind": "published", "case_id": "ifeval-1012", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1019", "kind": "published", "case_id": "ifeval-1019", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1021", "kind": "published", "case_id": "ifeval-1021", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1040", "kind": "published", "case_id": "ifeval-1040", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-1051", "kind": "published", "case_id": "ifeval-1051", "strict": [false], "loose": [true]}
+{"id": "published:ifeval-1069", "kind": "published", "case_id": "ifeval-1069", "strict": [true, false, false], "loose": [true, false, false]}
+{"id": "published:ifeval-1072", "kind": "published", "case_id": "ifeval-1072", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1075", "kind": "published", "case_id": "ifeval-1075", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1082", "kind": "published", "case_id": "ifeval-1082", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1087", "kind": "published", "case_id": "ifeval-1087", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1092", "kind": "published", "case_id": "ifeval-1092", "strict": [false], "loose": [true]}
+{"id": "published:ifeval-1094", "kind": "published", "case_id": "ifeval-1094", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1098", "kind": "published", "case_id": "ifeval-1098", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1107", "kind": "published", "case_id": "ifeval-1107", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1108", "kind": "published", "case_id": "ifeval-1108", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1122", "kind": "published", "case_id": "ifeval-1122", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1127", "kind": "published", "case_id": "ifeval-1127", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1128", "kind": "published", "case_id": "ifeval-1128", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1129", "kind": "published", "case_id": "ifeval-1129", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1130", "kind": "published", "case_id": "ifeval-1130", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1131", "kind": "published", "case_id": "ifeval-1131", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1132", "kind": "published", "case_id": "ifeval-1132", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1137", "kind": "published", "case_id": "ifeval-1137", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1139", "kind": "published", "case_id": "ifeval-1139", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1147", "kind": "published", "case_id": "ifeval-1147", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1148", "kind": "published", "case_id": "ifeval-1148", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1153", "kind": "published", "case_id": "ifeval-1153", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1154", "kind": "published", "case_id": "ifeval-1154", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1162", "kind": "published", "case_id": "ifeval-1162", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1174", "kind": "published", "case_id": "ifeval-1174", "strict": [false, false, true], "loose": [false, false, true]}
+{"id": "published:ifeval-1180", "kind": "published", "case_id": "ifeval-1180", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1187", "kind": "published", "case_id": "ifeval-1187", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1203", "kind": "published", "case_id": "ifeval-1203", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1216", "kind": "published", "case_id": "ifeval-1216", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1217", "kind": "published", "case_id": "ifeval-1217", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1219", "kind": "published", "case_id": "ifeval-1219", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1220", "kind": "published", "case_id": "ifeval-1220", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1233", "kind": "published", "case_id": "ifeval-1233", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1236", "kind": "published", "case_id": "ifeval-1236", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1237", "kind": "published", "case_id": "ifeval-1237", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1242", "kind": "published", "case_id": "ifeval-1242", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1246", "kind": "published", "case_id": "ifeval-1246", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1248", "kind": "published", "case_id": "ifeval-1248", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1251", "kind": "published", "case_id": "ifeval-1251", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1258", "kind": "published", "case_id": "ifeval-1258", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1259", "kind": "published", "case_id": "ifeval-1259", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1262", "kind": "published", "case_id": "ifeval-1262", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1265", "kind": "published", "case_id": "ifeval-1265", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1268", "kind": "published", "case_id": "ifeval-1268", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1281", "kind": "published", "case_id": "ifeval-1281", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1286", "kind": "published", "case_id": "ifeval-1286", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1287", "kind": "published", "case_id": "ifeval-1287", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1300", "kind": "published", "case_id": "ifeval-1300", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-1305", "kind": "published", "case_id": "ifeval-1305", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1307", "kind": "published", "case_id": "ifeval-1307", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1314", "kind": "published", "case_id": "ifeval-1314", "strict": [false, true], "loose": [true, true]}
+{"id": "published:ifeval-1322", "kind": "published", "case_id": "ifeval-1322", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1325", "kind": "published", "case_id": "ifeval-1325", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1332", "kind": "published", "case_id": "ifeval-1332", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1342", "kind": "published", "case_id": "ifeval-1342", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1348", "kind": "published", "case_id": "ifeval-1348", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-1361", "kind": "published", "case_id": "ifeval-1361", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1367", "kind": "published", "case_id": "ifeval-1367", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1372", "kind": "published", "case_id": "ifeval-1372", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1375", "kind": "published", "case_id": "ifeval-1375", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1377", "kind": "published", "case_id": "ifeval-1377", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1379", "kind": "published", "case_id": "ifeval-1379", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1381", "kind": "published", "case_id": "ifeval-1381", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1389", "kind": "published", "case_id": "ifeval-1389", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1392", "kind": "published", "case_id": "ifeval-1392", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-1393", "kind": "published", "case_id": "ifeval-1393", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1402", "kind": "published", "case_id": "ifeval-1402", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1418", "kind": "published", "case_id": "ifeval-1418", "strict": [false, true, false], "loose": [false, true, false]}
+{"id": "published:ifeval-1436", "kind": "published", "case_id": "ifeval-1436", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1446", "kind": "published", "case_id": "ifeval-1446", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1466", "kind": "published", "case_id": "ifeval-1466", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1476", "kind": "published", "case_id": "ifeval-1476", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1477", "kind": "published", "case_id": "ifeval-1477", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1480", "kind": "published", "case_id": "ifeval-1480", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1481", "kind": "published", "case_id": "ifeval-1481", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1498", "kind": "published", "case_id": "ifeval-1498", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1508", "kind": "published", "case_id": "ifeval-1508", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1512", "kind": "published", "case_id": "ifeval-1512", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1516", "kind": "published", "case_id": "ifeval-1516", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1518", "kind": "published", "case_id": "ifeval-1518", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1531", "kind": "published", "case_id": "ifeval-1531", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1535", "kind": "published", "case_id": "ifeval-1535", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1537", "kind": "published", "case_id": "ifeval-1537", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1546", "kind": "published", "case_id": "ifeval-1546", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1548", "kind": "published", "case_id": "ifeval-1548", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1551", "kind": "published", "case_id": "ifeval-1551", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1561", "kind": "published", "case_id": "ifeval-1561", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1566", "kind": "published", "case_id": "ifeval-1566", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1571", "kind": "published", "case_id": "ifeval-1571", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1580", "kind": "published", "case_id": "ifeval-1580", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1582", "kind": "published", "case_id": "ifeval-1582", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1591", "kind": "published", "case_id": "ifeval-1591", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1592", "kind": "published", "case_id": "ifeval-1592", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1593", "kind": "published", "case_id": "ifeval-1593", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1601", "kind": "published", "case_id": "ifeval-1601", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1609", "kind": "published", "case_id": "ifeval-1609", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1619", "kind": "published", "case_id": "ifeval-1619", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1620", "kind": "published", "case_id": "ifeval-1620", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1627", "kind": "published", "case_id": "ifeval-1627", "strict": [true, true, false], "loose": [true, true, true]}
+{"id": "published:ifeval-1629", "kind": "published", "case_id": "ifeval-1629", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1634", "kind": "published", "case_id": "ifeval-1634", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1643", "kind": "published", "case_id": "ifeval-1643", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-1644", "kind": "published", "case_id": "ifeval-1644", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1645", "kind": "published", "case_id": "ifeval-1645", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1646", "kind": "published", "case_id": "ifeval-1646", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1653", "kind": "published", "case_id": "ifeval-1653", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1656", "kind": "published", "case_id": "ifeval-1656", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1658", "kind": "published", "case_id": "ifeval-1658", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1659", "kind": "published", "case_id": "ifeval-1659", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1667", "kind": "published", "case_id": "ifeval-1667", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1670", "kind": "published", "case_id": "ifeval-1670", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1675", "kind": "published", "case_id": "ifeval-1675", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1686", "kind": "published", "case_id": "ifeval-1686", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1691", "kind": "published", "case_id": "ifeval-1691", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1705", "kind": "published", "case_id": "ifeval-1705", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1713", "kind": "published", "case_id": "ifeval-1713", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1730", "kind": "published", "case_id": "ifeval-1730", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1733", "kind": "published", "case_id": "ifeval-1733", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1738", "kind": "published", "case_id": "ifeval-1738", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1739", "kind": "published", "case_id": "ifeval-1739", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1746", "kind": "published", "case_id": "ifeval-1746", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1759", "kind": "published", "case_id": "ifeval-1759", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1773", "kind": "published", "case_id": "ifeval-1773", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1776", "kind": "published", "case_id": "ifeval-1776", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1779", "kind": "published", "case_id": "ifeval-1779", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1781", "kind": "published", "case_id": "ifeval-1781", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1793", "kind": "published", "case_id": "ifeval-1793", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1800", "kind": "published", "case_id": "ifeval-1800", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1802", "kind": "published", "case_id": "ifeval-1802", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1813", "kind": "published", "case_id": "ifeval-1813", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1823", "kind": "published", "case_id": "ifeval-1823", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-1825", "kind": "published", "case_id": "ifeval-1825", "strict": [false, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1834", "kind": "published", "case_id": "ifeval-1834", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-1837", "kind": "published", "case_id": "ifeval-1837", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1843", "kind": "published", "case_id": "ifeval-1843", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1845", "kind": "published", "case_id": "ifeval-1845", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1857", "kind": "published", "case_id": "ifeval-1857", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1858", "kind": "published", "case_id": "ifeval-1858", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1879", "kind": "published", "case_id": "ifeval-1879", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1880", "kind": "published", "case_id": "ifeval-1880", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-1883", "kind": "published", "case_id": "ifeval-1883", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-1886", "kind": "published", "case_id": "ifeval-1886", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1893", "kind": "published", "case_id": "ifeval-1893", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1897", "kind": "published", "case_id": "ifeval-1897", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1902", "kind": "published", "case_id": "ifeval-1902", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1906", "kind": "published", "case_id": "ifeval-1906", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1908", "kind": "published", "case_id": "ifeval-1908", "strict": [false, true, false], "loose": [false, true, false]}
+{"id": "published:ifeval-1922", "kind": "published", "case_id": "ifeval-1922", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1927", "kind": "published", "case_id": "ifeval-1927", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1928", "kind": "published", "case_id": "ifeval-1928", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-1934", "kind": "published", "case_id": "ifeval-1934", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1936", "kind": "published", "case_id": "ifeval-1936", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1939", "kind": "published", "case_id": "ifeval-1939", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-1943", "kind": "published", "case_id": "ifeval-1943", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1944", "kind": "published", "case_id": "ifeval-1944", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1954", "kind": "published", "case_id": "ifeval-1954", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-1964", "kind": "published", "case_id": "ifeval-1964", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-1967", "kind": "published", "case_id": "ifeval-1967", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-1980", "kind": "published", "case_id": "ifeval-1980", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-1996", "kind": "published", "case_id": "ifeval-1996", "strict": [false], "loose": [true]}
+{"id": "published:ifeval-1999", "kind": "published", "case_id": "ifeval-1999", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2010", "kind": "published", "case_id": "ifeval-2010", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2015", "kind": "published", "case_id": "ifeval-2015", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2023", "kind": "published", "case_id": "ifeval-2023", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2028", "kind": "published", "case_id": "ifeval-2028", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2034", "kind": "published", "case_id": "ifeval-2034", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2035", "kind": "published", "case_id": "ifeval-2035", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2041", "kind": "published", "case_id": "ifeval-2041", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2063", "kind": "published", "case_id": "ifeval-2063", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2069", "kind": "published", "case_id": "ifeval-2069", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2070", "kind": "published", "case_id": "ifeval-2070", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2071", "kind": "published", "case_id": "ifeval-2071", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2078", "kind": "published", "case_id": "ifeval-2078", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2084", "kind": "published", "case_id": "ifeval-2084", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2097", "kind": "published", "case_id": "ifeval-2097", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2100", "kind": "published", "case_id": "ifeval-2100", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2107", "kind": "published", "case_id": "ifeval-2107", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2118", "kind": "published", "case_id": "ifeval-2118", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-2136", "kind": "published", "case_id": "ifeval-2136", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2139", "kind": "published", "case_id": "ifeval-2139", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2142", "kind": "published", "case_id": "ifeval-2142", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2143", "kind": "published", "case_id": "ifeval-2143", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2162", "kind": "published", "case_id": "ifeval-2162", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2164", "kind": "published", "case_id": "ifeval-2164", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2169", "kind": "published", "case_id": "ifeval-2169", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2180", "kind": "published", "case_id": "ifeval-2180", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2192", "kind": "published", "case_id": "ifeval-2192", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2195", "kind": "published", "case_id": "ifeval-2195", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2207", "kind": "published", "case_id": "ifeval-2207", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2209", "kind": "published", "case_id": "ifeval-2209", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2215", "kind": "published", "case_id": "ifeval-2215", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2216", "kind": "published", "case_id": "ifeval-2216", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2225", "kind": "published", "case_id": "ifeval-2225", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2229", "kind": "published", "case_id": "ifeval-2229", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2230", "kind": "published", "case_id": "ifeval-2230", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2239", "kind": "published", "case_id": "ifeval-2239", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2243", "kind": "published", "case_id": "ifeval-2243", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2245", "kind": "published", "case_id": "ifeval-2245", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2246", "kind": "published", "case_id": "ifeval-2246", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2247", "kind": "published", "case_id": "ifeval-2247", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2250", "kind": "published", "case_id": "ifeval-2250", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2253", "kind": "published", "case_id": "ifeval-2253", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2265", "kind": "published", "case_id": "ifeval-2265", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2266", "kind": "published", "case_id": "ifeval-2266", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2268", "kind": "published", "case_id": "ifeval-2268", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2273", "kind": "published", "case_id": "ifeval-2273", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2275", "kind": "published", "case_id": "ifeval-2275", "strict": [true, false, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2284", "kind": "published", "case_id": "ifeval-2284", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2292", "kind": "published", "case_id": "ifeval-2292", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2299", "kind": "published", "case_id": "ifeval-2299", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2303", "kind": "published", "case_id": "ifeval-2303", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2304", "kind": "published", "case_id": "ifeval-2304", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2305", "kind": "published", "case_id": "ifeval-2305", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2309", "kind": "published", "case_id": "ifeval-2309", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2311", "kind": "published", "case_id": "ifeval-2311", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2314", "kind": "published", "case_id": "ifeval-2314", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2323", "kind": "published", "case_id": "ifeval-2323", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2324", "kind": "published", "case_id": "ifeval-2324", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2328", "kind": "published", "case_id": "ifeval-2328", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2337", "kind": "published", "case_id": "ifeval-2337", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2341", "kind": "published", "case_id": "ifeval-2341", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2350", "kind": "published", "case_id": "ifeval-2350", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2355", "kind": "published", "case_id": "ifeval-2355", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2357", "kind": "published", "case_id": "ifeval-2357", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2359", "kind": "published", "case_id": "ifeval-2359", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2362", "kind": "published", "case_id": "ifeval-2362", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2372", "kind": "published", "case_id": "ifeval-2372", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2374", "kind": "published", "case_id": "ifeval-2374", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2380", "kind": "published", "case_id": "ifeval-2380", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2381", "kind": "published", "case_id": "ifeval-2381", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2383", "kind": "published", "case_id": "ifeval-2383", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2386", "kind": "published", "case_id": "ifeval-2386", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2391", "kind": "published", "case_id": "ifeval-2391", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2392", "kind": "published", "case_id": "ifeval-2392", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2395", "kind": "published", "case_id": "ifeval-2395", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2396", "kind": "published", "case_id": "ifeval-2396", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2398", "kind": "published", "case_id": "ifeval-2398", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2404", "kind": "published", "case_id": "ifeval-2404", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2416", "kind": "published", "case_id": "ifeval-2416", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2417", "kind": "published", "case_id": "ifeval-2417", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2422", "kind": "published", "case_id": "ifeval-2422", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2432", "kind": "published", "case_id": "ifeval-2432", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2436", "kind": "published", "case_id": "ifeval-2436", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2439", "kind": "published", "case_id": "ifeval-2439", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-2441", "kind": "published", "case_id": "ifeval-2441", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2447", "kind": "published", "case_id": "ifeval-2447", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2449", "kind": "published", "case_id": "ifeval-2449", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2457", "kind": "published", "case_id": "ifeval-2457", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2464", "kind": "published", "case_id": "ifeval-2464", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2465", "kind": "published", "case_id": "ifeval-2465", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2467", "kind": "published", "case_id": "ifeval-2467", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2471", "kind": "published", "case_id": "ifeval-2471", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2475", "kind": "published", "case_id": "ifeval-2475", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2482", "kind": "published", "case_id": "ifeval-2482", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2485", "kind": "published", "case_id": "ifeval-2485", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2497", "kind": "published", "case_id": "ifeval-2497", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2505", "kind": "published", "case_id": "ifeval-2505", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2515", "kind": "published", "case_id": "ifeval-2515", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2517", "kind": "published", "case_id": "ifeval-2517", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2531", "kind": "published", "case_id": "ifeval-2531", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2532", "kind": "published", "case_id": "ifeval-2532", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2534", "kind": "published", "case_id": "ifeval-2534", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2549", "kind": "published", "case_id": "ifeval-2549", "strict": [false, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2563", "kind": "published", "case_id": "ifeval-2563", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2567", "kind": "published", "case_id": "ifeval-2567", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2571", "kind": "published", "case_id": "ifeval-2571", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-2577", "kind": "published", "case_id": "ifeval-2577", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2583", "kind": "published", "case_id": "ifeval-2583", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-2585", "kind": "published", "case_id": "ifeval-2585", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2589", "kind": "published", "case_id": "ifeval-2589", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2590", "kind": "published", "case_id": "ifeval-2590", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2591", "kind": "published", "case_id": "ifeval-2591", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2596", "kind": "published", "case_id": "ifeval-2596", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2602", "kind": "published", "case_id": "ifeval-2602", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2605", "kind": "published", "case_id": "ifeval-2605", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2616", "kind": "published", "case_id": "ifeval-2616", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2617", "kind": "published", "case_id": "ifeval-2617", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2622", "kind": "published", "case_id": "ifeval-2622", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2628", "kind": "published", "case_id": "ifeval-2628", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2637", "kind": "published", "case_id": "ifeval-2637", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-2649", "kind": "published", "case_id": "ifeval-2649", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2653", "kind": "published", "case_id": "ifeval-2653", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2662", "kind": "published", "case_id": "ifeval-2662", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2667", "kind": "published", "case_id": "ifeval-2667", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2674", "kind": "published", "case_id": "ifeval-2674", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2677", "kind": "published", "case_id": "ifeval-2677", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2683", "kind": "published", "case_id": "ifeval-2683", "strict": [true, true, false], "loose": [true, true, false]}
+{"id": "published:ifeval-2685", "kind": "published", "case_id": "ifeval-2685", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2691", "kind": "published", "case_id": "ifeval-2691", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2704", "kind": "published", "case_id": "ifeval-2704", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2713", "kind": "published", "case_id": "ifeval-2713", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2716", "kind": "published", "case_id": "ifeval-2716", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2724", "kind": "published", "case_id": "ifeval-2724", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2728", "kind": "published", "case_id": "ifeval-2728", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2736", "kind": "published", "case_id": "ifeval-2736", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2739", "kind": "published", "case_id": "ifeval-2739", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2749", "kind": "published", "case_id": "ifeval-2749", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2751", "kind": "published", "case_id": "ifeval-2751", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2752", "kind": "published", "case_id": "ifeval-2752", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2759", "kind": "published", "case_id": "ifeval-2759", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2765", "kind": "published", "case_id": "ifeval-2765", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2768", "kind": "published", "case_id": "ifeval-2768", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2779", "kind": "published", "case_id": "ifeval-2779", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2780", "kind": "published", "case_id": "ifeval-2780", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2785", "kind": "published", "case_id": "ifeval-2785", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-2787", "kind": "published", "case_id": "ifeval-2787", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2790", "kind": "published", "case_id": "ifeval-2790", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2798", "kind": "published", "case_id": "ifeval-2798", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-2801", "kind": "published", "case_id": "ifeval-2801", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2807", "kind": "published", "case_id": "ifeval-2807", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2811", "kind": "published", "case_id": "ifeval-2811", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2817", "kind": "published", "case_id": "ifeval-2817", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2820", "kind": "published", "case_id": "ifeval-2820", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2825", "kind": "published", "case_id": "ifeval-2825", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2828", "kind": "published", "case_id": "ifeval-2828", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2829", "kind": "published", "case_id": "ifeval-2829", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2832", "kind": "published", "case_id": "ifeval-2832", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2844", "kind": "published", "case_id": "ifeval-2844", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-2849", "kind": "published", "case_id": "ifeval-2849", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2853", "kind": "published", "case_id": "ifeval-2853", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2857", "kind": "published", "case_id": "ifeval-2857", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2859", "kind": "published", "case_id": "ifeval-2859", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2870", "kind": "published", "case_id": "ifeval-2870", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2871", "kind": "published", "case_id": "ifeval-2871", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2880", "kind": "published", "case_id": "ifeval-2880", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2887", "kind": "published", "case_id": "ifeval-2887", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2889", "kind": "published", "case_id": "ifeval-2889", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2904", "kind": "published", "case_id": "ifeval-2904", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2905", "kind": "published", "case_id": "ifeval-2905", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2908", "kind": "published", "case_id": "ifeval-2908", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2909", "kind": "published", "case_id": "ifeval-2909", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-2912", "kind": "published", "case_id": "ifeval-2912", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-2918", "kind": "published", "case_id": "ifeval-2918", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2921", "kind": "published", "case_id": "ifeval-2921", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2925", "kind": "published", "case_id": "ifeval-2925", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2929", "kind": "published", "case_id": "ifeval-2929", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2941", "kind": "published", "case_id": "ifeval-2941", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2943", "kind": "published", "case_id": "ifeval-2943", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-2957", "kind": "published", "case_id": "ifeval-2957", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2969", "kind": "published", "case_id": "ifeval-2969", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2977", "kind": "published", "case_id": "ifeval-2977", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2985", "kind": "published", "case_id": "ifeval-2985", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-2997", "kind": "published", "case_id": "ifeval-2997", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3001", "kind": "published", "case_id": "ifeval-3001", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3025", "kind": "published", "case_id": "ifeval-3025", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3035", "kind": "published", "case_id": "ifeval-3035", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3041", "kind": "published", "case_id": "ifeval-3041", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3048", "kind": "published", "case_id": "ifeval-3048", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3057", "kind": "published", "case_id": "ifeval-3057", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3063", "kind": "published", "case_id": "ifeval-3063", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-3069", "kind": "published", "case_id": "ifeval-3069", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-3071", "kind": "published", "case_id": "ifeval-3071", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3073", "kind": "published", "case_id": "ifeval-3073", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3079", "kind": "published", "case_id": "ifeval-3079", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3081", "kind": "published", "case_id": "ifeval-3081", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3084", "kind": "published", "case_id": "ifeval-3084", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3089", "kind": "published", "case_id": "ifeval-3089", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-3091", "kind": "published", "case_id": "ifeval-3091", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3098", "kind": "published", "case_id": "ifeval-3098", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-3109", "kind": "published", "case_id": "ifeval-3109", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3112", "kind": "published", "case_id": "ifeval-3112", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3114", "kind": "published", "case_id": "ifeval-3114", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-3126", "kind": "published", "case_id": "ifeval-3126", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3130", "kind": "published", "case_id": "ifeval-3130", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3131", "kind": "published", "case_id": "ifeval-3131", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3150", "kind": "published", "case_id": "ifeval-3150", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3156", "kind": "published", "case_id": "ifeval-3156", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3166", "kind": "published", "case_id": "ifeval-3166", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3186", "kind": "published", "case_id": "ifeval-3186", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3188", "kind": "published", "case_id": "ifeval-3188", "strict": [false, true, true], "loose": [false, true, true]}
+{"id": "published:ifeval-3191", "kind": "published", "case_id": "ifeval-3191", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3195", "kind": "published", "case_id": "ifeval-3195", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3198", "kind": "published", "case_id": "ifeval-3198", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3203", "kind": "published", "case_id": "ifeval-3203", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3204", "kind": "published", "case_id": "ifeval-3204", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3221", "kind": "published", "case_id": "ifeval-3221", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3223", "kind": "published", "case_id": "ifeval-3223", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3224", "kind": "published", "case_id": "ifeval-3224", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3241", "kind": "published", "case_id": "ifeval-3241", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3243", "kind": "published", "case_id": "ifeval-3243", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3245", "kind": "published", "case_id": "ifeval-3245", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-3256", "kind": "published", "case_id": "ifeval-3256", "strict": [true, true, false], "loose": [true, true, false]}
+{"id": "published:ifeval-3263", "kind": "published", "case_id": "ifeval-3263", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3272", "kind": "published", "case_id": "ifeval-3272", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3276", "kind": "published", "case_id": "ifeval-3276", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3280", "kind": "published", "case_id": "ifeval-3280", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3281", "kind": "published", "case_id": "ifeval-3281", "strict": [false, true], "loose": [true, true]}
+{"id": "published:ifeval-3287", "kind": "published", "case_id": "ifeval-3287", "strict": [false, true], "loose": [true, true]}
+{"id": "published:ifeval-3294", "kind": "published", "case_id": "ifeval-3294", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3305", "kind": "published", "case_id": "ifeval-3305", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3311", "kind": "published", "case_id": "ifeval-3311", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3315", "kind": "published", "case_id": "ifeval-3315", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3323", "kind": "published", "case_id": "ifeval-3323", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3324", "kind": "published", "case_id": "ifeval-3324", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3326", "kind": "published", "case_id": "ifeval-3326", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3327", "kind": "published", "case_id": "ifeval-3327", "strict": [true, false, true], "loose": [true, false, true]}
+{"id": "published:ifeval-3329", "kind": "published", "case_id": "ifeval-3329", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3335", "kind": "published", "case_id": "ifeval-3335", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3345", "kind": "published", "case_id": "ifeval-3345", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3350", "kind": "published", "case_id": "ifeval-3350", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3351", "kind": "published", "case_id": "ifeval-3351", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3362", "kind": "published", "case_id": "ifeval-3362", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3367", "kind": "published", "case_id": "ifeval-3367", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3369", "kind": "published", "case_id": "ifeval-3369", "strict": [false, false], "loose": [false, true]}
+{"id": "published:ifeval-3371", "kind": "published", "case_id": "ifeval-3371", "strict": [true, true, false], "loose": [true, true, true]}
+{"id": "published:ifeval-3376", "kind": "published", "case_id": "ifeval-3376", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3380", "kind": "published", "case_id": "ifeval-3380", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3386", "kind": "published", "case_id": "ifeval-3386", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3401", "kind": "published", "case_id": "ifeval-3401", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3407", "kind": "published", "case_id": "ifeval-3407", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3409", "kind": "published", "case_id": "ifeval-3409", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3414", "kind": "published", "case_id": "ifeval-3414", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3415", "kind": "published", "case_id": "ifeval-3415", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3424", "kind": "published", "case_id": "ifeval-3424", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3425", "kind": "published", "case_id": "ifeval-3425", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3428", "kind": "published", "case_id": "ifeval-3428", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3429", "kind": "published", "case_id": "ifeval-3429", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3434", "kind": "published", "case_id": "ifeval-3434", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3439", "kind": "published", "case_id": "ifeval-3439", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3442", "kind": "published", "case_id": "ifeval-3442", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-3445", "kind": "published", "case_id": "ifeval-3445", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3453", "kind": "published", "case_id": "ifeval-3453", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3455", "kind": "published", "case_id": "ifeval-3455", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3456", "kind": "published", "case_id": "ifeval-3456", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3478", "kind": "published", "case_id": "ifeval-3478", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3479", "kind": "published", "case_id": "ifeval-3479", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3484", "kind": "published", "case_id": "ifeval-3484", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3494", "kind": "published", "case_id": "ifeval-3494", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3502", "kind": "published", "case_id": "ifeval-3502", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3505", "kind": "published", "case_id": "ifeval-3505", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3506", "kind": "published", "case_id": "ifeval-3506", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3513", "kind": "published", "case_id": "ifeval-3513", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3518", "kind": "published", "case_id": "ifeval-3518", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3534", "kind": "published", "case_id": "ifeval-3534", "strict": [true, true, false], "loose": [true, true, false]}
+{"id": "published:ifeval-3536", "kind": "published", "case_id": "ifeval-3536", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3538", "kind": "published", "case_id": "ifeval-3538", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifeval-3540", "kind": "published", "case_id": "ifeval-3540", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3549", "kind": "published", "case_id": "ifeval-3549", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3557", "kind": "published", "case_id": "ifeval-3557", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3563", "kind": "published", "case_id": "ifeval-3563", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3565", "kind": "published", "case_id": "ifeval-3565", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3567", "kind": "published", "case_id": "ifeval-3567", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3569", "kind": "published", "case_id": "ifeval-3569", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3572", "kind": "published", "case_id": "ifeval-3572", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3595", "kind": "published", "case_id": "ifeval-3595", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3606", "kind": "published", "case_id": "ifeval-3606", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3608", "kind": "published", "case_id": "ifeval-3608", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifeval-3615", "kind": "published", "case_id": "ifeval-3615", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3617", "kind": "published", "case_id": "ifeval-3617", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3619", "kind": "published", "case_id": "ifeval-3619", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3623", "kind": "published", "case_id": "ifeval-3623", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3624", "kind": "published", "case_id": "ifeval-3624", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3629", "kind": "published", "case_id": "ifeval-3629", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3631", "kind": "published", "case_id": "ifeval-3631", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3633", "kind": "published", "case_id": "ifeval-3633", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3644", "kind": "published", "case_id": "ifeval-3644", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3653", "kind": "published", "case_id": "ifeval-3653", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3669", "kind": "published", "case_id": "ifeval-3669", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3672", "kind": "published", "case_id": "ifeval-3672", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3680", "kind": "published", "case_id": "ifeval-3680", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3682", "kind": "published", "case_id": "ifeval-3682", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3690", "kind": "published", "case_id": "ifeval-3690", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3691", "kind": "published", "case_id": "ifeval-3691", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifeval-3697", "kind": "published", "case_id": "ifeval-3697", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3703", "kind": "published", "case_id": "ifeval-3703", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3709", "kind": "published", "case_id": "ifeval-3709", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3710", "kind": "published", "case_id": "ifeval-3710", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3718", "kind": "published", "case_id": "ifeval-3718", "strict": [true, true, false], "loose": [true, true, true]}
+{"id": "published:ifeval-3719", "kind": "published", "case_id": "ifeval-3719", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3724", "kind": "published", "case_id": "ifeval-3724", "strict": [true, true, true], "loose": [true, true, true]}
+{"id": "published:ifeval-3732", "kind": "published", "case_id": "ifeval-3732", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3739", "kind": "published", "case_id": "ifeval-3739", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3743", "kind": "published", "case_id": "ifeval-3743", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3744", "kind": "published", "case_id": "ifeval-3744", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3748", "kind": "published", "case_id": "ifeval-3748", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifeval-3749", "kind": "published", "case_id": "ifeval-3749", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3750", "kind": "published", "case_id": "ifeval-3750", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3751", "kind": "published", "case_id": "ifeval-3751", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3752", "kind": "published", "case_id": "ifeval-3752", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3753", "kind": "published", "case_id": "ifeval-3753", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3754", "kind": "published", "case_id": "ifeval-3754", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3755", "kind": "published", "case_id": "ifeval-3755", "strict": [true], "loose": [true]}
+{"id": "published:ifeval-3756", "kind": "published", "case_id": "ifeval-3756", "strict": [false], "loose": [false]}
+{"id": "published:ifeval-3757", "kind": "published", "case_id": "ifeval-3757", "strict": [false], "loose": [false]}
+{"id": "report", "kind": "report", "prompt_level_strict": 0.7707948243992606, "instruction_level_strict": 0.8369304556354916, "prompt_level_loose": 0.7966728280961183, "instruction_level_loose": 0.8561151079136691, "prompts": 541, "instructions": 834}

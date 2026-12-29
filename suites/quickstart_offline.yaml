@@ -1,0 +1,21 @@
+version: 1
+name: quickstart-offline
+description: >
+  Fast, 100% deterministic, Linux + macOS smoke suite requiring zero LLM judge keys.
+  Combines math, academic multiple-choice, instruction following, and sandboxed Python coding.
+split: dev
+limit: 5
+repeats: 1
+sample: stratified
+seed: 42
+benchmarks:
+  gsm8k:
+    limit: 5
+  math500:
+    limit: 5
+  mmlu_pro:
+    limit: 5
+  ifeval:
+    limit: 5
+  humaneval:
+    limit: 5

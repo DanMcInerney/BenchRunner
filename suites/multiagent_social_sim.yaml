@@ -1,0 +1,41 @@
+version: 1
+name: multiagent-social-sim
+description: >
+  Interactive multi-agent negotiation, social intelligence, and dual-control tool-use suite.
+  Uses distinct models for simulated counterparties vs. grading judges, with 2 repeats per case
+  to measure consistency (pass^2) across stochastic multi-turn conversations.
+split: dev
+limit: 8
+repeats: 2
+sample: random
+seed: 7
+providers:
+  openai_main:
+    protocol: openai
+    api_key_env: OPENAI_API_KEY
+  anthropic_main:
+    protocol: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+roles:
+  counterparty:
+    model: gpt-6-luna
+    provider: openai_main
+  user_sim:
+    model: gpt-6-luna
+    provider: openai_main
+  judge:
+    model: claude-sonnet-4-6
+    provider: anthropic_main
+benchmarks:
+  social_reasoning_marketplace:
+    limit: 8
+  social_reasoning_calendar:
+    limit: 8
+  sotopia:
+    limit: 8
+  casino:
+    limit: 8
+  tau2_retail:
+    limit: 8
+  tau2_airline:
+    limit: 8

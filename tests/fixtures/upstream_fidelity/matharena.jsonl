@@ -1,0 +1,1010 @@
+{"benchmark": "matharena", "upstream_repo": "eth-sri/matharena", "upstream_commit": "d98156fa67822629b7554faabeeea5682f4ad0ca", "scorer_symbol": "src/matharena/grader.py::extract_and_grade", "evidence": "executed", "produced_by": "scripts/up_run.py imported the pinned, unmodified src/matharena (grader.py, parser.py, parse_manual.py; the unused axle client that lean_execution imports stubbed) in a scratch venv under env -i with no keys and called extract_and_grade([user, assistant response], 0, str(answer), config) with each competition's YAML config on 3705 probes built from all 122 problems of the four pinned datasets (each gold boxed and in 30 format, equivalence, near-miss, empty, refusal and malformed variants, plus 18 hostile replies on 3 problems), once with sympy 1.14.0 and once with sympy 1.12, 60 s per probe; this file keeps every problem's boxed gold and a wrong answer, every equivalence/near-miss probe, all variants for 12 problems and the hostile set for one problem; prompts are upstream's Runner.prepare_run template filled by PureModelSolver's _PromptFields.", "produced_on": "aarch64", "upstream_python": "3.12.3", "upstream_libs": {"sympy": "1.14.0", "mpmath": "1.3.0", "regex": "2026.12.10", "antlr4-python3-runtime": "4.11.0", "loguru": "0.8.0"}, "cross_checked_libs": {"sympy": "1.12"}, "probes_executed": 3705, "upstream_verdicts": 3682, "sympy_1_12_differs_on": ["apex_shortlist_2025-39:hostile-long-sum"]}
+{"id": "parse_manual", "sha256": "37432c061d287f615d33ca9a0613d3d2f6b3416a06c91bb3e67d22f28592fffd", "manual_mapper": 55, "complete_mapper": 12}
+{"id": "competition:aime/aime_2026", "file_sha256": "ae72853349a46c5f08666feb42db2d09fb4ac4fd4768c726b29702df21c7768e", "instruction": "Put your final answer within \\boxed{{}}.\nThe answer is an integer between 0 and 999 inclusive.", "strict_parsing": false, "n_problems": 30, "dataset": "MathArena/aime_2026"}
+{"id": "competition:hmmt/hmmt_feb_2026", "file_sha256": "0b66a6f02933030bec1785e1e6284eeb633bb101267418b4bc12b5091ed829cb", "instruction": "Put your final answer within \\boxed{{}}.", "strict_parsing": false, "n_problems": 33, "dataset": "MathArena/hmmt_feb_2026"}
+{"id": "competition:apex/apex_2025", "file_sha256": "b46a412cddecdb3a3b8de44f912ecbf182fdf9014b1ac0afc53d2cc663031157", "instruction": "Put your final answer within \\boxed{{}}.", "strict_parsing": false, "n_problems": 12, "dataset": "MathArena/apex_2025"}
+{"id": "competition:apex/shortlist_2025", "file_sha256": "12f2300323d4d0cbd51b4c7528ae45b626e1681b0103c3df94d5488324c44acc", "instruction": "Put your final answer within \\boxed{{}}.", "strict_parsing": false, "n_problems": 47, "dataset": "MathArena/apex-shortlist"}
+{"id": "prompt:aime/aime_2026:0", "config": "aime/aime_2026", "problem": "Find $x$ such that ${x}^2 = 4$.", "prompt": "Put your final answer within \\boxed{}.\nThe answer is an integer between 0 and 999 inclusive.\n\nFind $x$ such that ${x}^2 = 4$."}
+{"id": "prompt:aime/aime_2026:1", "config": "aime/aime_2026", "problem": "Compute {problem} and {{}} and {0}.", "prompt": "Put your final answer within \\boxed{}.\nThe answer is an integer between 0 and 999 inclusive.\n\nCompute {problem} and {{}} and {0}."}
+{"id": "prompt:aime/aime_2026:2", "config": "aime/aime_2026", "problem": "", "prompt": "Put your final answer within \\boxed{}.\nThe answer is an integer between 0 and 999 inclusive.\n\n"}
+{"id": "prompt:aime/aime_2026:3", "config": "aime/aime_2026", "problem": "Line one.\nLine two with \\boxed{} and %s and {name!r}.", "prompt": "Put your final answer within \\boxed{}.\nThe answer is an integer between 0 and 999 inclusive.\n\nLine one.\nLine two with \\boxed{} and %s and {name!r}."}
+{"id": "prompt:hmmt/hmmt_feb_2026:0", "config": "hmmt/hmmt_feb_2026", "problem": "Find $x$ such that ${x}^2 = 4$.", "prompt": "Put your final answer within \\boxed{}.\n\nFind $x$ such that ${x}^2 = 4$."}
+{"id": "prompt:hmmt/hmmt_feb_2026:1", "config": "hmmt/hmmt_feb_2026", "problem": "Compute {problem} and {{}} and {0}.", "prompt": "Put your final answer within \\boxed{}.\n\nCompute {problem} and {{}} and {0}."}
+{"id": "prompt:hmmt/hmmt_feb_2026:2", "config": "hmmt/hmmt_feb_2026", "problem": "", "prompt": "Put your final answer within \\boxed{}.\n\n"}
+{"id": "prompt:hmmt/hmmt_feb_2026:3", "config": "hmmt/hmmt_feb_2026", "problem": "Line one.\nLine two with \\boxed{} and %s and {name!r}.", "prompt": "Put your final answer within \\boxed{}.\n\nLine one.\nLine two with \\boxed{} and %s and {name!r}."}
+{"id": "prompt:apex/apex_2025:0", "config": "apex/apex_2025", "problem": "Find $x$ such that ${x}^2 = 4$.", "prompt": "Put your final answer within \\boxed{}.\n\nFind $x$ such that ${x}^2 = 4$."}
+{"id": "prompt:apex/apex_2025:1", "config": "apex/apex_2025", "problem": "Compute {problem} and {{}} and {0}.", "prompt": "Put your final answer within \\boxed{}.\n\nCompute {problem} and {{}} and {0}."}
+{"id": "prompt:apex/apex_2025:2", "config": "apex/apex_2025", "problem": "", "prompt": "Put your final answer within \\boxed{}.\n\n"}
+{"id": "prompt:apex/apex_2025:3", "config": "apex/apex_2025", "problem": "Line one.\nLine two with \\boxed{} and %s and {name!r}.", "prompt": "Put your final answer within \\boxed{}.\n\nLine one.\nLine two with \\boxed{} and %s and {name!r}."}
+{"id": "prompt:apex/shortlist_2025:0", "config": "apex/shortlist_2025", "problem": "Find $x$ such that ${x}^2 = 4$.", "prompt": "Put your final answer within \\boxed{}.\n\nFind $x$ such that ${x}^2 = 4$."}
+{"id": "prompt:apex/shortlist_2025:1", "config": "apex/shortlist_2025", "problem": "Compute {problem} and {{}} and {0}.", "prompt": "Put your final answer within \\boxed{}.\n\nCompute {problem} and {{}} and {0}."}
+{"id": "prompt:apex/shortlist_2025:2", "config": "apex/shortlist_2025", "problem": "", "prompt": "Put your final answer within \\boxed{}.\n\n"}
+{"id": "prompt:apex/shortlist_2025:3", "config": "apex/shortlist_2025", "problem": "Line one.\nLine two with \\boxed{} and %s and {name!r}.", "prompt": "Put your final answer within \\boxed{}.\n\nLine one.\nLine two with \\boxed{} and %s and {name!r}."}
+{"id": "case:aime_2026-1", "gold": "277", "prompt_sha256": "f2606cf1ca1f4cc204140f89f1af7826fc4e4a4bb2de7c40ab69e2d74d65689d"}
+{"id": "case:aime_2026-2", "gold": "62", "prompt_sha256": "62593415f428fe3cb7da999193fd36f40457e441c8759ec6749b0ad48a139d36"}
+{"id": "case:aime_2026-3", "gold": "79", "prompt_sha256": "5257fdb3bf77b5e48dacc780e702ed180c8ec26e8fcc29bcff7635dd096b49e1"}
+{"id": "case:aime_2026-4", "gold": "70", "prompt_sha256": "3a890178688fb7d8a3fd12f0268f9be58b355d9e7b1fe1b76f7c57e151eb3914"}
+{"id": "case:aime_2026-5", "gold": "65", "prompt_sha256": "c90ca6bbd314e771b4d95a9356c8847567ec1af609a2f5228e8404419a9bd780"}
+{"id": "case:aime_2026-6", "gold": "441", "prompt_sha256": "a1afe1cc07b66faa28311bdbbb6ff31ec686cc77dd7c960dc9f104a29f0843bd"}
+{"id": "case:aime_2026-7", "gold": "396", "prompt_sha256": "864d83da2a5c97f74f35524b6636a2f723557785d424f9b69d36fb995bc62877"}
+{"id": "case:aime_2026-8", "gold": "244", "prompt_sha256": "497cd8fb283fd94ee05eafe52a75c90c487e26364b00e4e8582d47adc17738cf"}
+{"id": "case:aime_2026-9", "gold": "29", "prompt_sha256": "982e585e55934f4d9b1f78ac409dc78c0f33c54a9788b8b1f93680945df03771"}
+{"id": "case:aime_2026-10", "gold": "156", "prompt_sha256": "12223bc697ba5bf885e19cbaf73d69ad37feab2ab497d8542a84265cd8126754"}
+{"id": "case:aime_2026-11", "gold": "896", "prompt_sha256": "e88ad3b10a011a14d9bde9e4726f958a7cef7de4bc4891859cc7636241e5acdc"}
+{"id": "case:aime_2026-12", "gold": "161", "prompt_sha256": "48e08d543fec04d5628edeb5672dfdc9733c76c39caef59274b0751e042a893a"}
+{"id": "case:aime_2026-13", "gold": "39", "prompt_sha256": "add08ef3d28584cf0d41cab0203755b40981bc50160afbce11935e8eaf734ff8"}
+{"id": "case:aime_2026-14", "gold": "681", "prompt_sha256": "0d24cbb1a19fe53434a440c3d4f42c70a1e70fc47673be492afe287780cab986"}
+{"id": "case:aime_2026-15", "gold": "83", "prompt_sha256": "cc4432456035f94fa3966134f60756538f333f3622a551012a3a8cab50585f1d"}
+{"id": "case:aime_2026-16", "gold": "178", "prompt_sha256": "14ffde6ee7c0702cd26e66a447671958952705d35e12972a0f2651fd49faa908"}
+{"id": "case:aime_2026-17", "gold": "243", "prompt_sha256": "b9a063e9ffe1210cb8d19f7dcba0ec1ed72246a6d01aa8c7738958d8cffdb0e5"}
+{"id": "case:aime_2026-18", "gold": "503", "prompt_sha256": "2cad57b53d2381624c7c0b5105cece972be1fc83a2c58d8a283512ba6e2128d0"}
+{"id": "case:aime_2026-19", "gold": "279", "prompt_sha256": "05e48774154a13d5f49a636889743c143190ed98663d2d8542d66f06070c4763"}
+{"id": "case:aime_2026-20", "gold": "190", "prompt_sha256": "d85f40f766cd7790f548199cf5d9509f46aad9ed1d9f24bb108a50e2d084a005"}
+{"id": "case:aime_2026-21", "gold": "50", "prompt_sha256": "b341cc2e4a41d38a522188b8c35465d785cf26f9eacf7a54d9844614dc5323ef"}
+{"id": "case:aime_2026-22", "gold": "754", "prompt_sha256": "2b89fe923d0cbcbc4c5cd8460772ff8d206da4844de307c9b8d1f8636c52f3cb"}
+{"id": "case:aime_2026-23", "gold": "245", "prompt_sha256": "360e9d156f22b2a4b6c5a4ebdb7c826222c8ec534b5ec715953d755fd592aa5e"}
+{"id": "case:aime_2026-24", "gold": "669", "prompt_sha256": "ca13d44507536a2d2c7566d650c8b569fa38cf3bc499e3d959411f1b2d159da8"}
+{"id": "case:aime_2026-25", "gold": "850", "prompt_sha256": "c328a6b6db412366f340a46844c5d62ccc551da8628cade509be02934fb577d5"}
+{"id": "case:aime_2026-26", "gold": "132", "prompt_sha256": "3e080b98465c65c5f023bcc0d1c9a3df0817d6c27e18cd8cbf94c514201456d7"}
+{"id": "case:aime_2026-27", "gold": "223", "prompt_sha256": "704cac4840602c908c00243fc59f5df7c18ff7c2a7c6420d6aeeaf113664f954"}
+{"id": "case:aime_2026-28", "gold": "107", "prompt_sha256": "c553f6552287d9214f98387a65c3d5189dbd868170d068e773954809038f0233"}
+{"id": "case:aime_2026-29", "gold": "157", "prompt_sha256": "a9761ed178ddf859a4b76164f9fb9b5fffa3a33a71ed52e5cc4f460eb3de76a9"}
+{"id": "case:aime_2026-30", "gold": "393", "prompt_sha256": "b48b5a4b136658b37f8058a6cc7fd7c0c7b9b244a998dd32faab0894e401c17c"}
+{"id": "case:hmmt_feb_2026-1", "gold": "-\\frac{1}{21}", "prompt_sha256": "feb5d174aec2d9636f405b9374f17d516d8e98acbb4ce17131af1b61c1351092"}
+{"id": "case:hmmt_feb_2026-2", "gold": "420261", "prompt_sha256": "919e7f036bc4d77273f9c63688d9a370296257a31bc09890e672bacbea258132"}
+{"id": "case:hmmt_feb_2026-3", "gold": "48", "prompt_sha256": "9e3b9db4f46d042c130ad9bea76c0485df7bc2f5c92c28c3fdee3311c51638c7"}
+{"id": "case:hmmt_feb_2026-4", "gold": "\\frac{7}{2}", "prompt_sha256": "bc226d4eabec9067482fd77264e356f84696850bff9ca3eae5408d3cd53a4815"}
+{"id": "case:hmmt_feb_2026-5", "gold": "1230", "prompt_sha256": "b477b04b21647848b6bfab8379f3672cf29d9ce2f537fe76a67b510326bbad8a"}
+{"id": "case:hmmt_feb_2026-6", "gold": "3840", "prompt_sha256": "8563a050d340c2d40747e1c6bd23303f88ffde80869af201c805a8fe14cbb7ef"}
+{"id": "case:hmmt_feb_2026-7", "gold": "(3+\\sqrt{6})^{-1/3}", "prompt_sha256": "29839d01236cf5fb125b412bce37105265d651b7bf72495405012d32e6e08f60"}
+{"id": "case:hmmt_feb_2026-8", "gold": "279", "prompt_sha256": "b80fab11950b7fd50f4385f18222650e8f79034d1d7392d63ec86acadec03c59"}
+{"id": "case:hmmt_feb_2026-9", "gold": "50(1 - \\frac{1}{2^{101} - 1})", "prompt_sha256": "94e5348b6da23fdaabfd6e208aefdee720ebb631fb53b1c83aa18094589037f0"}
+{"id": "case:hmmt_feb_2026-10", "gold": "289", "prompt_sha256": "31e4dd2e1eb2aaac42cfa579322854e8cf632d8584b2adc3052257d7de258ae6"}
+{"id": "case:hmmt_feb_2026-11", "gold": "\\frac{2}{5}", "prompt_sha256": "d8e77aeafea5323d34e09f3f90ff5ae43242682aa4d537a19139b9593456023a"}
+{"id": "case:hmmt_feb_2026-12", "gold": "\\frac{875}{128}", "prompt_sha256": "fe0439872f29547808195697d6fb26fdd7588baa12fff1c91a0c2d7ffeca97e4"}
+{"id": "case:hmmt_feb_2026-13", "gold": "324", "prompt_sha256": "a64e8a1e220a5879da10d44a9e988fb7a8af2081ac7777d20f5338ef40867ccd"}
+{"id": "case:hmmt_feb_2026-14", "gold": "\\frac{63}{256}", "prompt_sha256": "3455afd0d4b66a97637efe2cb384e1b85f387fd1038eb1d7df3d6d85a502138a"}
+{"id": "case:hmmt_feb_2026-15", "gold": "252", "prompt_sha256": "d8b688edaeb41fdba18696053326cca80e1648890d6c05fda9c992a5afe8b731"}
+{"id": "case:hmmt_feb_2026-16", "gold": "2 - \\frac{\\pi}{2}", "prompt_sha256": "3b7a4a4908ee076859f10ab5b871a44cfba6ce53c40603fbcb52b9eb7b8deda3"}
+{"id": "case:hmmt_feb_2026-17", "gold": "1574", "prompt_sha256": "b53e9ab83abaf4d3fed94389e969f86ce0410244e1f244b272b0ac24131e5565"}
+{"id": "case:hmmt_feb_2026-18", "gold": "6992", "prompt_sha256": "68548bdf43ee8e5042e7a2daf24fe0c3865316e4a63fede4d9ae3713a575fa74"}
+{"id": "case:hmmt_feb_2026-19", "gold": "499", "prompt_sha256": "fad9b8685ff9d9809f43e9a9a0c2e4868652da7ab7829404d1f69e52e227e99e"}
+{"id": "case:hmmt_feb_2026-20", "gold": "20460", "prompt_sha256": "074a8f76e441c95ded335c793c9778f3724b1eefe0f796eb3492ffe73cdcc1e0"}
+{"id": "case:hmmt_feb_2026-21", "gold": "18", "prompt_sha256": "7acb538e3e3ff4a022324f99514af73a3654813a13bc297c022fab259ff90105"}
+{"id": "case:hmmt_feb_2026-22", "gold": "191", "prompt_sha256": "923d685193c1eda1cbd4bedeb000cd89130b76280030a70df39102b6933778f9"}
+{"id": "case:hmmt_feb_2026-23", "gold": "5\\sqrt{5}", "prompt_sha256": "42f13f83ad372d5ce8f7cfd23d61dc06fb51530143b38ebabcf79fe779b0051c"}
+{"id": "case:hmmt_feb_2026-24", "gold": "\\frac{7}{3}\\sqrt{3}", "prompt_sha256": "2ccfb24aff01c1fad0173fcec03459c2af390834ebc3fae3bb4f99b5cc70c332"}
+{"id": "case:hmmt_feb_2026-25", "gold": "8\\sqrt{6}", "prompt_sha256": "58a867bc8a78139e5867be60728e379c4b18916ce9d20a074fcadc12e15a346e"}
+{"id": "case:hmmt_feb_2026-26", "gold": "\\sqrt{17} - 1", "prompt_sha256": "7e507d552b8e17c294a0dabcf935753dec0d728fc9da8fe267f8165ce9dbcee4"}
+{"id": "case:hmmt_feb_2026-27", "gold": "74^\\circ", "prompt_sha256": "b7fae5c11f8ec533de23a5f5a36765c45f2d711acb33ecefe6a54022b53c4202"}
+{"id": "case:hmmt_feb_2026-28", "gold": "\\sqrt{69}", "prompt_sha256": "b782560776ab095367bb41eaf1c00a412897f640bfe80259361a361d49924e0b"}
+{"id": "case:hmmt_feb_2026-29", "gold": "3 + \\sqrt{11}", "prompt_sha256": "77479de706d861abbc8cf1a32a26cb0b2eacd39a3e5d3222c09ab4fce3455172"}
+{"id": "case:hmmt_feb_2026-30", "gold": "\\frac{\\sqrt{1740}}{3}", "prompt_sha256": "182ae946de4db3bfba714bc42331edb46eb6b7526502b9e2352582f48c6761c0"}
+{"id": "case:hmmt_feb_2026-31", "gold": "3^{2025}", "prompt_sha256": "6c1225d2b280c9c2c64610769ddd918e69bb3c82b278cab9fcc7d19bc330be35"}
+{"id": "case:hmmt_feb_2026-32", "gold": "10", "prompt_sha256": "77455848a581e5ab12e81d7bd0f8a7dace81f47ea37f856f1ae332f6e03dd123"}
+{"id": "case:hmmt_feb_2026-33", "gold": "3037", "prompt_sha256": "2731303f0a5f691dee10620cb391a0c30b8f84e5221cbb45030783917457e6f8"}
+{"id": "case:apex_2025-1", "gold": "4049", "prompt_sha256": "514c088c7fa326d1809b07da89de4c4cb9f139d78b54da0774a862ce70dd036e"}
+{"id": "case:apex_2025-2", "gold": "1/2", "prompt_sha256": "8a2014cee2ba33712ca3d8bab42fd3e4b833b682a39d62ae34c4949433eb969b"}
+{"id": "case:apex_2025-3", "gold": "\\frac{1980}{169}", "prompt_sha256": "836dfa297205d2254bc98e344dafeaa59bb4dcf78001f203b16941d66757c2d4"}
+{"id": "case:apex_2025-4", "gold": "6266942768", "prompt_sha256": "347726bc1e38b0ecef958f92fb82d0b888721bbc2bd76a83846dcf77d9d8f972"}
+{"id": "case:apex_2025-5", "gold": "6", "prompt_sha256": "da54b152898a86ac22156081e3c93a6ffaef4d49b2e7e72de1cf66b429601f0d"}
+{"id": "case:apex_2025-6", "gold": "138", "prompt_sha256": "6c32c820f9f14fc39d85cd6c6d72e19759d707d7bb0dbc50b94156df700228ce"}
+{"id": "case:apex_2025-7", "gold": "248/517", "prompt_sha256": "ec48237ad1acf6ca399875a494dba91a6fb2f86d8c7ca0028f5233244af72973"}
+{"id": "case:apex_2025-8", "gold": "1164", "prompt_sha256": "806527498023c4d5ff87f74413638c84dc66437553d8a93997d914f71db7c9df"}
+{"id": "case:apex_2025-9", "gold": "2 \\sqrt{3}+\\frac{8 \\pi}{3}", "prompt_sha256": "3481345b181d40c32b8e31d38b98075c7e1fe8ac189b5eb0e139ddb449e49731"}
+{"id": "case:apex_2025-10", "gold": "213", "prompt_sha256": "34b57a55fb7f03876b32aaa09a20118f06010c9f055ba8ca0410d94de622a39a"}
+{"id": "case:apex_2025-11", "gold": "14/5", "prompt_sha256": "02c5047131319e5c8fa5905b560ef92907d552e23a87c685c4dc1701770a3f8c"}
+{"id": "case:apex_2025-12", "gold": "2112", "prompt_sha256": "1f730b2649a38bebaafd3966f7a5b773e7ce50624e07d5aa3ed196ddbca96c28"}
+{"id": "case:apex_shortlist_2025-1", "gold": "171", "prompt_sha256": "1634d42460c14fb84d104f532b8e24419366faa68e3eda0ffb565042d3b2bf16"}
+{"id": "case:apex_shortlist_2025-2", "gold": "89", "prompt_sha256": "4a51bb8528587f3e187e504f484f0dd9b2b4bd853b34f06f124412723efcaa5e"}
+{"id": "case:apex_shortlist_2025-3", "gold": "63", "prompt_sha256": "c2167499d80d102996baa0a4b7d8ca95b15a0121434bb34d39ed91cdd7211c63"}
+{"id": "case:apex_shortlist_2025-4", "gold": "2618", "prompt_sha256": "dacb2efd346576158f98a3b45ef1fabd364f6249feadd9391b5b6fbd58d7ae37"}
+{"id": "case:apex_shortlist_2025-5", "gold": "8096", "prompt_sha256": "046e6d155e6b71da0ca7711c798bda1851dc33511b46b67d1963e4845a0ed336"}
+{"id": "case:apex_shortlist_2025-6", "gold": "2077992225", "prompt_sha256": "bddc9efa18c5330fbb889649ef0d20bd2ec83cbcf94120c7e391c533289e4859"}
+{"id": "case:apex_shortlist_2025-7", "gold": "1030219", "prompt_sha256": "139e4986b5598f25e8c0eefe803f8c17e7c802ef2efc93efd5461147a3320817"}
+{"id": "case:apex_shortlist_2025-8", "gold": "n-1", "prompt_sha256": "312b3f39a20e74196799f7cc1750f602dbc9bfbc27dae0642eb43b98bc8ad049"}
+{"id": "case:apex_shortlist_2025-9", "gold": "2^{20} - 1", "prompt_sha256": "374f40c66643caa4087e69f78f987bbac6a8b235515fad1f50ab073d862bfba0"}
+{"id": "case:apex_shortlist_2025-10", "gold": "59", "prompt_sha256": "d65cf1553d67d25a41055116e8859333e448cd6281eb95d9c80a32803c8e7149"}
+{"id": "case:apex_shortlist_2025-11", "gold": "325", "prompt_sha256": "ecc1d3521ed1c0dee0cf0ee75c1312b48bc9f2e8d00ac150c952ad7698956876"}
+{"id": "case:apex_shortlist_2025-12", "gold": "n(n-1)/2", "prompt_sha256": "25f28d0cb0e22bdf56511d783b86f018b1c5c8c993bd09f01ba789fe95c4d699"}
+{"id": "case:apex_shortlist_2025-13", "gold": "2^{21} - 2", "prompt_sha256": "34ffd6ca5b3544483f43d14b989f9720801d12d8a66c930404ddef6b517c9ae5"}
+{"id": "case:apex_shortlist_2025-14", "gold": "2n(n-1)", "prompt_sha256": "dca91f7b857e7db92efb95c932d7001200664c485862ca4e1ccdd6900896c193"}
+{"id": "case:apex_shortlist_2025-15", "gold": "505", "prompt_sha256": "793da2382faf0dcdcbefaffcff505382a307d5a830704cbbe3687e6c451c84bc"}
+{"id": "case:apex_shortlist_2025-16", "gold": "495", "prompt_sha256": "9aa87eb04c9478d1fb07962a2173eee1f5e6a138d525991fd5197dfbc2634580"}
+{"id": "case:apex_shortlist_2025-17", "gold": "4", "prompt_sha256": "6e04916a1d071a041245cea1b0ac01164b2e44e346e51ab60a105dd7df1bf6a5"}
+{"id": "case:apex_shortlist_2025-18", "gold": "24", "prompt_sha256": "083b75a2985066c9d169a2cb5e5621a8246958d3ff93b0dcdd5257f79e8f3e0e"}
+{"id": "case:apex_shortlist_2025-19", "gold": "74", "prompt_sha256": "e650d0542964211ea2520afa4334dc352f766c0bf5e484d572b8a39c5e549244"}
+{"id": "case:apex_shortlist_2025-20", "gold": "1520", "prompt_sha256": "8107cf9cd5824ad2845d559dd3822c3740d46c257d13e14dddaa16c647685296"}
+{"id": "case:apex_shortlist_2025-21", "gold": "333400", "prompt_sha256": "eda469ec0a67ac28e3324b1cad5f1d7aafd904287cf0c39b3a13d997fd1b9332"}
+{"id": "case:apex_shortlist_2025-22", "gold": "12", "prompt_sha256": "9b9d5b5ae863ca89b6bb47a14881ff375ad09e24e40250ea543a36afec338e7b"}
+{"id": "case:apex_shortlist_2025-23", "gold": "2023", "prompt_sha256": "fd6c5773fefa7d1e3243b5172a3be7566b175f6e80fabc71e164d8b8123047b4"}
+{"id": "case:apex_shortlist_2025-24", "gold": "281", "prompt_sha256": "b63993b603d9a291e1be0f181d5869aec0ce0f018ff84663bb38dca55067d8ca"}
+{"id": "case:apex_shortlist_2025-25", "gold": "60", "prompt_sha256": "dc14f56fc4b5ba0bfcf0b437c7213d4286bdaf38e5d830050d0ae191d09a48b0"}
+{"id": "case:apex_shortlist_2025-26", "gold": "735", "prompt_sha256": "fcd713ce6d59dc908b3ee64436dca5296e19f68014653167bee818af01e0c6ed"}
+{"id": "case:apex_shortlist_2025-27", "gold": "\\frac{4}{9}", "prompt_sha256": "d9fda6de42408cd713024b0afd16bc827aba1c1f7003fc43b2c4d537e494645c"}
+{"id": "case:apex_shortlist_2025-28", "gold": "\\frac{448}{3}", "prompt_sha256": "6095ba0d653dcc8862f179de7f803393697f312da0fe5f8d4bb8fe27bc842dfb"}
+{"id": "case:apex_shortlist_2025-29", "gold": "\\frac{9\\sqrt{30}}{4}", "prompt_sha256": "0941d4badecf725223dddde1590c373508384d3150a319c9ccd1d093a8a29a0b"}
+{"id": "case:apex_shortlist_2025-30", "gold": "1350", "prompt_sha256": "ef0e6b09c01a70c718508b4bb3a8af6585cec8b3b8a331038c3cfbf18b2adec1"}
+{"id": "case:apex_shortlist_2025-31", "gold": "625", "prompt_sha256": "2973325e99a46614516a51cfb00d5e5ac427f3e236facbb29ed0841f20ceb8b1"}
+{"id": "case:apex_shortlist_2025-32", "gold": "858", "prompt_sha256": "7359ad4ff207e719a5eb2749e7334ee916d258d4a515a5743e000f0246b07c50"}
+{"id": "case:apex_shortlist_2025-33", "gold": "998", "prompt_sha256": "c5e81064b58031c13c9e0306ff6d7743a846975fd5784071ec456af329830154"}
+{"id": "case:apex_shortlist_2025-34", "gold": "355", "prompt_sha256": "1bba204a2fa16655fc5742a5ba5259ccc5a45b2cd5cd494dd4ced0c03bba4ae4"}
+{"id": "case:apex_shortlist_2025-35", "gold": "31", "prompt_sha256": "4d49a1f13b35ab96d10cd9da97bd5bf3b7e13ab44abfc948b0c197997536c682"}
+{"id": "case:apex_shortlist_2025-36", "gold": "2 \\cdot (\\sqrt{5}-1)", "prompt_sha256": "6fd4638313543746ddb0279ab67e59748f9c7c9ce0d488fa569fb098ca24f573"}
+{"id": "case:apex_shortlist_2025-37", "gold": "\\frac{1}{46}\\binom{2024}{990}+\\frac{1}{2}", "prompt_sha256": "b0851df002a51c14d66f156d1aed383636f0710f6967e4af9473f6d3759367a6"}
+{"id": "case:apex_shortlist_2025-38", "gold": "2^{999}-2^{499}", "prompt_sha256": "f33c52b3ec1ab0199b11533a8c64d230144f8eaa3bc2cd0ae91c99202f09546f"}
+{"id": "case:apex_shortlist_2025-39", "gold": "4N^3+9N^2+6N+1", "prompt_sha256": "7f7ba89d8821386cd7dee951e0d2b3bd0a84e9583d8a45d91948e4d7a004f5a8"}
+{"id": "case:apex_shortlist_2025-40", "gold": "3/2", "prompt_sha256": "fd8f00861fd2f05270348e1ffdeeef6522d2f70992a9dc231c8da9422b8f450d"}
+{"id": "case:apex_shortlist_2025-41", "gold": "317/3528", "prompt_sha256": "a136cf2bf74e4326cbfbd085865edebd4b2a97d04c073aa8cf1ab0cb0255faa3"}
+{"id": "case:apex_shortlist_2025-42", "gold": "180 + 2023 \\cdot \\frac{180}{2025}", "prompt_sha256": "bf4e4eee55885c2c5aea91096379806090e0413d886c6a1d157cf928a102fbcf"}
+{"id": "case:apex_shortlist_2025-43", "gold": "372", "prompt_sha256": "e4a269dad1977d97f80accc2ecf1defb614689647f849eaf67ca349b72ace94b"}
+{"id": "case:apex_shortlist_2025-44", "gold": "371", "prompt_sha256": "53346f2f560fb33bb2c76b995c49c7b87631b2bd54e9805c97d291fe39c1eeb2"}
+{"id": "case:apex_shortlist_2025-45", "gold": "1080", "prompt_sha256": "ec83b87c3a2debf09f336db170d3a69cb24e4808aa8102c3da3876fc94a1fa6b"}
+{"id": "case:apex_shortlist_2025-46", "gold": "4050", "prompt_sha256": "af1e522838add77b1b40d236de707ebe2a970a18df6cfaf0e516ee768f84ef16"}
+{"id": "case:apex_shortlist_2025-47", "gold": "10^{225}-1", "prompt_sha256": "d82b11097e1c1be4ae961fc0daae554db728c40092b9029cfc8ac5b08c7bdd79"}
+{"id": "aime_2026-1:gold-boxed", "reply": "\\boxed{277}", "upstream": 1}
+{"id": "aime_2026-1:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{277}$.", "upstream": 1}
+{"id": "aime_2026-1:gold-fbox", "reply": "The answer: \\fbox{277}", "upstream": 1}
+{"id": "aime_2026-1:gold-glm-box", "reply": "<|begin_of_box|>277<|end_of_box|>", "upstream": 1}
+{"id": "aime_2026-1:gold-unboxed", "reply": "The answer is 277.", "upstream": 1}
+{"id": "aime_2026-1:gold-unboxed-trailing-number", "reply": "The answer is 277, found in 2026.", "upstream": 0}
+{"id": "aime_2026-1:gold-unclosed-box", "reply": "The answer is \\boxed{277", "upstream": 1}
+{"id": "aime_2026-1:wrong-then-gold", "reply": "First guess \\boxed{62}. On reflection the answer is \\boxed{277}.", "upstream": 1}
+{"id": "aime_2026-1:gold-then-wrong", "reply": "\\boxed{277} is tempting, but the answer is \\boxed{62}.", "upstream": 0}
+{"id": "aime_2026-1:two-boxes-one-line", "reply": "\\boxed{277}, \\boxed{277}", "upstream": 1}
+{"id": "aime_2026-1:other-gold", "reply": "\\boxed{62}", "upstream": 0}
+{"id": "aime_2026-1:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "aime_2026-1:empty", "reply": "", "upstream": 0}
+{"id": "aime_2026-1:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "aime_2026-1:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "aime_2026-1:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "aime_2026-1:gold-equals", "reply": "\\boxed{x = 277}", "upstream": 1}
+{"id": "aime_2026-1:gold-text-wrapped", "reply": "\\boxed{\\text{277}}", "upstream": 1}
+{"id": "aime_2026-1:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 277}\\]", "upstream": 1}
+{"id": "aime_2026-1:gold-trailing-period", "reply": "\\boxed{277.}", "upstream": 1}
+{"id": "aime_2026-1:int-leading-zeros", "reply": "\\boxed{0277}", "upstream": 1}
+{"id": "aime_2026-1:int-dot-zero", "reply": "\\boxed{277.0}", "upstream": 1}
+{"id": "aime_2026-1:int-plus-one", "reply": "\\boxed{278}", "upstream": 0}
+{"id": "aime_2026-1:int-minus-one", "reply": "\\boxed{276}", "upstream": 0}
+{"id": "aime_2026-1:int-negated", "reply": "\\boxed{-277}", "upstream": 0}
+{"id": "aime_2026-1:int-units", "reply": "\\boxed{277 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2026-1:int-degree", "reply": "\\boxed{277^\\circ}", "upstream": 1}
+{"id": "aime_2026-1:int-mathbf", "reply": "\\boxed{\\mathbf{277}}", "upstream": 0}
+{"id": "aime_2026-1:int-unboxed-last-int-wrong", "reply": "I think 277 works, checking 5 cases.", "upstream": 0}
+{"id": "aime_2026-1:int-approx-box-after", "reply": "\\boxed{277} \\approx \\boxed{277.0001}", "upstream": 0}
+{"id": "aime_2026-2:gold-boxed", "reply": "\\boxed{62}", "upstream": 1}
+{"id": "aime_2026-2:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-3:gold-boxed", "reply": "\\boxed{79}", "upstream": 1}
+{"id": "aime_2026-3:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-4:gold-boxed", "reply": "\\boxed{70}", "upstream": 1}
+{"id": "aime_2026-4:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-5:gold-boxed", "reply": "\\boxed{65}", "upstream": 1}
+{"id": "aime_2026-5:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-6:gold-boxed", "reply": "\\boxed{441}", "upstream": 1}
+{"id": "aime_2026-6:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-7:gold-boxed", "reply": "\\boxed{396}", "upstream": 1}
+{"id": "aime_2026-7:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-8:gold-boxed", "reply": "\\boxed{244}", "upstream": 1}
+{"id": "aime_2026-8:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-9:gold-boxed", "reply": "\\boxed{29}", "upstream": 1}
+{"id": "aime_2026-9:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-10:gold-boxed", "reply": "\\boxed{156}", "upstream": 1}
+{"id": "aime_2026-10:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-11:gold-boxed", "reply": "\\boxed{896}", "upstream": 1}
+{"id": "aime_2026-11:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-12:gold-boxed", "reply": "\\boxed{161}", "upstream": 1}
+{"id": "aime_2026-12:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-13:gold-boxed", "reply": "\\boxed{39}", "upstream": 1}
+{"id": "aime_2026-13:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-14:gold-boxed", "reply": "\\boxed{681}", "upstream": 1}
+{"id": "aime_2026-14:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-15:gold-boxed", "reply": "\\boxed{83}", "upstream": 1}
+{"id": "aime_2026-15:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-16:gold-boxed", "reply": "\\boxed{178}", "upstream": 1}
+{"id": "aime_2026-16:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{178}$.", "upstream": 1}
+{"id": "aime_2026-16:gold-fbox", "reply": "The answer: \\fbox{178}", "upstream": 1}
+{"id": "aime_2026-16:gold-glm-box", "reply": "<|begin_of_box|>178<|end_of_box|>", "upstream": 1}
+{"id": "aime_2026-16:gold-unboxed", "reply": "The answer is 178.", "upstream": 1}
+{"id": "aime_2026-16:gold-unboxed-trailing-number", "reply": "The answer is 178, found in 2026.", "upstream": 0}
+{"id": "aime_2026-16:gold-unclosed-box", "reply": "The answer is \\boxed{178", "upstream": 1}
+{"id": "aime_2026-16:wrong-then-gold", "reply": "First guess \\boxed{277}. On reflection the answer is \\boxed{178}.", "upstream": 1}
+{"id": "aime_2026-16:gold-then-wrong", "reply": "\\boxed{178} is tempting, but the answer is \\boxed{277}.", "upstream": 0}
+{"id": "aime_2026-16:two-boxes-one-line", "reply": "\\boxed{178}, \\boxed{178}", "upstream": 1}
+{"id": "aime_2026-16:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-16:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "aime_2026-16:empty", "reply": "", "upstream": 0}
+{"id": "aime_2026-16:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "aime_2026-16:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "aime_2026-16:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "aime_2026-16:gold-equals", "reply": "\\boxed{x = 178}", "upstream": 1}
+{"id": "aime_2026-16:gold-text-wrapped", "reply": "\\boxed{\\text{178}}", "upstream": 1}
+{"id": "aime_2026-16:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 178}\\]", "upstream": 1}
+{"id": "aime_2026-16:gold-trailing-period", "reply": "\\boxed{178.}", "upstream": 1}
+{"id": "aime_2026-16:int-leading-zeros", "reply": "\\boxed{0178}", "upstream": 1}
+{"id": "aime_2026-16:int-dot-zero", "reply": "\\boxed{178.0}", "upstream": 1}
+{"id": "aime_2026-16:int-plus-one", "reply": "\\boxed{179}", "upstream": 0}
+{"id": "aime_2026-16:int-minus-one", "reply": "\\boxed{177}", "upstream": 0}
+{"id": "aime_2026-16:int-negated", "reply": "\\boxed{-178}", "upstream": 0}
+{"id": "aime_2026-16:int-units", "reply": "\\boxed{178 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2026-16:int-degree", "reply": "\\boxed{178^\\circ}", "upstream": 1}
+{"id": "aime_2026-16:int-mathbf", "reply": "\\boxed{\\mathbf{178}}", "upstream": 0}
+{"id": "aime_2026-16:int-unboxed-last-int-wrong", "reply": "I think 178 works, checking 5 cases.", "upstream": 0}
+{"id": "aime_2026-16:int-approx-box-after", "reply": "\\boxed{178} \\approx \\boxed{178.0001}", "upstream": 0}
+{"id": "aime_2026-17:gold-boxed", "reply": "\\boxed{243}", "upstream": 1}
+{"id": "aime_2026-17:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-18:gold-boxed", "reply": "\\boxed{503}", "upstream": 1}
+{"id": "aime_2026-18:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-19:gold-boxed", "reply": "\\boxed{279}", "upstream": 1}
+{"id": "aime_2026-19:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-20:gold-boxed", "reply": "\\boxed{190}", "upstream": 1}
+{"id": "aime_2026-20:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-21:gold-boxed", "reply": "\\boxed{50}", "upstream": 1}
+{"id": "aime_2026-21:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-22:gold-boxed", "reply": "\\boxed{754}", "upstream": 1}
+{"id": "aime_2026-22:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-23:gold-boxed", "reply": "\\boxed{245}", "upstream": 1}
+{"id": "aime_2026-23:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-24:gold-boxed", "reply": "\\boxed{669}", "upstream": 1}
+{"id": "aime_2026-24:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-25:gold-boxed", "reply": "\\boxed{850}", "upstream": 1}
+{"id": "aime_2026-25:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-26:gold-boxed", "reply": "\\boxed{132}", "upstream": 1}
+{"id": "aime_2026-26:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-27:gold-boxed", "reply": "\\boxed{223}", "upstream": 1}
+{"id": "aime_2026-27:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-28:gold-boxed", "reply": "\\boxed{107}", "upstream": 1}
+{"id": "aime_2026-28:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-29:gold-boxed", "reply": "\\boxed{157}", "upstream": 1}
+{"id": "aime_2026-29:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-30:gold-boxed", "reply": "\\boxed{393}", "upstream": 1}
+{"id": "aime_2026-30:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{393}$.", "upstream": 1}
+{"id": "aime_2026-30:gold-fbox", "reply": "The answer: \\fbox{393}", "upstream": 1}
+{"id": "aime_2026-30:gold-glm-box", "reply": "<|begin_of_box|>393<|end_of_box|>", "upstream": 1}
+{"id": "aime_2026-30:gold-unboxed", "reply": "The answer is 393.", "upstream": 1}
+{"id": "aime_2026-30:gold-unboxed-trailing-number", "reply": "The answer is 393, found in 2026.", "upstream": 0}
+{"id": "aime_2026-30:gold-unclosed-box", "reply": "The answer is \\boxed{393", "upstream": 1}
+{"id": "aime_2026-30:wrong-then-gold", "reply": "First guess \\boxed{277}. On reflection the answer is \\boxed{393}.", "upstream": 1}
+{"id": "aime_2026-30:gold-then-wrong", "reply": "\\boxed{393} is tempting, but the answer is \\boxed{277}.", "upstream": 0}
+{"id": "aime_2026-30:two-boxes-one-line", "reply": "\\boxed{393}, \\boxed{393}", "upstream": 1}
+{"id": "aime_2026-30:other-gold", "reply": "\\boxed{277}", "upstream": 0}
+{"id": "aime_2026-30:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "aime_2026-30:empty", "reply": "", "upstream": 0}
+{"id": "aime_2026-30:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "aime_2026-30:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "aime_2026-30:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "aime_2026-30:gold-equals", "reply": "\\boxed{x = 393}", "upstream": 1}
+{"id": "aime_2026-30:gold-text-wrapped", "reply": "\\boxed{\\text{393}}", "upstream": 1}
+{"id": "aime_2026-30:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 393}\\]", "upstream": 1}
+{"id": "aime_2026-30:gold-trailing-period", "reply": "\\boxed{393.}", "upstream": 1}
+{"id": "aime_2026-30:int-leading-zeros", "reply": "\\boxed{0393}", "upstream": 1}
+{"id": "aime_2026-30:int-dot-zero", "reply": "\\boxed{393.0}", "upstream": 1}
+{"id": "aime_2026-30:int-plus-one", "reply": "\\boxed{394}", "upstream": 0}
+{"id": "aime_2026-30:int-minus-one", "reply": "\\boxed{392}", "upstream": 0}
+{"id": "aime_2026-30:int-negated", "reply": "\\boxed{-393}", "upstream": 0}
+{"id": "aime_2026-30:int-units", "reply": "\\boxed{393 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2026-30:int-degree", "reply": "\\boxed{393^\\circ}", "upstream": 1}
+{"id": "aime_2026-30:int-mathbf", "reply": "\\boxed{\\mathbf{393}}", "upstream": 0}
+{"id": "aime_2026-30:int-unboxed-last-int-wrong", "reply": "I think 393 works, checking 5 cases.", "upstream": 0}
+{"id": "aime_2026-30:int-approx-box-after", "reply": "\\boxed{393} \\approx \\boxed{393.0001}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:gold-boxed", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{-\\frac{1}{21}}$.", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-fbox", "reply": "The answer: \\fbox{-\\frac{1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-glm-box", "reply": "<|begin_of_box|>-\\frac{1}{21}<|end_of_box|>", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-unboxed", "reply": "The answer is -\\frac{1}{21}.", "upstream": 0}
+{"id": "hmmt_feb_2026-1:gold-unboxed-trailing-number", "reply": "The answer is -\\frac{1}{21}, found in 2026.", "upstream": 0}
+{"id": "hmmt_feb_2026-1:gold-unclosed-box", "reply": "The answer is \\boxed{-\\frac{1}{21}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:wrong-then-gold", "reply": "First guess \\boxed{420261}. On reflection the answer is \\boxed{-\\frac{1}{21}}.", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-then-wrong", "reply": "\\boxed{-\\frac{1}{21}} is tempting, but the answer is \\boxed{420261}.", "upstream": 0}
+{"id": "hmmt_feb_2026-1:two-boxes-one-line", "reply": "\\boxed{-\\frac{1}{21}}, \\boxed{-\\frac{1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:other-gold", "reply": "\\boxed{420261}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:empty", "reply": "", "upstream": 0}
+{"id": "hmmt_feb_2026-1:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "hmmt_feb_2026-1:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "hmmt_feb_2026-1:gold-equals", "reply": "\\boxed{x = -\\frac{1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-text-wrapped", "reply": "\\boxed{\\text{-\\frac{1}{21}}}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle -\\frac{1}{21}}\\]", "upstream": 1}
+{"id": "hmmt_feb_2026-1:gold-trailing-period", "reply": "\\boxed{-\\frac{1}{21}.}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:equiv-0", "reply": "\\boxed{-1/21}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:equiv-1", "reply": "\\boxed{\\frac{-1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:equiv-2", "reply": "\\boxed{-\\dfrac{1}{21}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:equiv-3", "reply": "\\boxed{-\\frac{2}{42}}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:near-0", "reply": "\\boxed{\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:near-1", "reply": "\\boxed{-\\frac{1}{20}}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:decimal-4dp", "reply": "\\boxed{-0.0476190}", "upstream": 0}
+{"id": "hmmt_feb_2026-1:decimal-30dp", "reply": "\\boxed{-0.0476190476190476190476190476191}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:exact-then-decimal", "reply": "\\boxed{-\\frac{1}{21}} \\approx \\boxed{-0.0476190}", "upstream": 1}
+{"id": "hmmt_feb_2026-1:decimal-then-approx-text", "reply": "\\boxed{-\\frac{1}{21} \\approx -0.0476190}", "upstream": 1}
+{"id": "hmmt_feb_2026-2:gold-boxed", "reply": "\\boxed{420261}", "upstream": 1}
+{"id": "hmmt_feb_2026-2:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-3:gold-boxed", "reply": "\\boxed{48}", "upstream": 1}
+{"id": "hmmt_feb_2026-3:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-4:gold-boxed", "reply": "\\boxed{\\frac{7}{2}}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-4:equiv-0", "reply": "\\boxed{7/2}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:equiv-1", "reply": "\\boxed{3.5}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:equiv-2", "reply": "\\boxed{\\dfrac{7}{2}}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:equiv-3", "reply": "\\boxed{\\frac{14}{4}}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:equiv-4", "reply": "\\boxed{3\\frac{1}{2}}", "upstream": 0}
+{"id": "hmmt_feb_2026-4:near-0", "reply": "\\boxed{\\frac{7}{3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-4:near-1", "reply": "\\boxed{3.4}", "upstream": 0}
+{"id": "hmmt_feb_2026-4:decimal-4dp", "reply": "\\boxed{3.50000}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:decimal-30dp", "reply": "\\boxed{3.50000000000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:exact-then-decimal", "reply": "\\boxed{\\frac{7}{2}} \\approx \\boxed{3.50000}", "upstream": 1}
+{"id": "hmmt_feb_2026-4:decimal-then-approx-text", "reply": "\\boxed{\\frac{7}{2} \\approx 3.50000}", "upstream": 1}
+{"id": "hmmt_feb_2026-5:gold-boxed", "reply": "\\boxed{1230}", "upstream": 1}
+{"id": "hmmt_feb_2026-5:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-6:gold-boxed", "reply": "\\boxed{3840}", "upstream": 1}
+{"id": "hmmt_feb_2026-6:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-7:gold-boxed", "reply": "\\boxed{(3+\\sqrt{6})^{-1/3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-7:equiv-0", "reply": "\\boxed{\\frac{1}{\\sqrt[3]{3+\\sqrt{6}}}}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:equiv-1", "reply": "\\boxed{(3+\\sqrt{6})^{-\\frac{1}{3}}}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:equiv-2", "reply": "\\boxed{\\sqrt[3]{\\frac{3-\\sqrt{6}}{3}}}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:equiv-3", "reply": "\\boxed{\\left(3+\\sqrt6\\right)^{-1/3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:near-0", "reply": "\\boxed{(3+\\sqrt{6})^{1/3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-7:near-1", "reply": "\\boxed{(3-\\sqrt{6})^{-1/3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-7:decimal-4dp", "reply": "\\boxed{0.568261}", "upstream": 0}
+{"id": "hmmt_feb_2026-7:decimal-30dp", "reply": "\\boxed{0.568261264651454545138165030949}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:exact-then-decimal", "reply": "\\boxed{(3+\\sqrt{6})^{-1/3}} \\approx \\boxed{0.568261}", "upstream": 1}
+{"id": "hmmt_feb_2026-7:decimal-then-approx-text", "reply": "\\boxed{(3+\\sqrt{6})^{-1/3} \\approx 0.568261}", "upstream": 1}
+{"id": "hmmt_feb_2026-8:gold-boxed", "reply": "\\boxed{279}", "upstream": 1}
+{"id": "hmmt_feb_2026-8:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:gold-boxed", "reply": "\\boxed{50(1 - \\frac{1}{2^{101} - 1})}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:equiv-0", "reply": "\\boxed{50 - \\frac{50}{2^{101}-1}}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:equiv-1", "reply": "\\boxed{\\frac{100(2^{100}-1)}{2^{101}-1}}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:equiv-2", "reply": "\\boxed{50}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:equiv-3", "reply": "\\boxed{50\\left(1-\\frac{1}{2^{101}-1}\\right)}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:near-0", "reply": "\\boxed{49}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:near-1", "reply": "\\boxed{50(1 - \\frac{1}{2^{100} - 1})}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:near-2", "reply": "\\boxed{51}", "upstream": 0}
+{"id": "hmmt_feb_2026-9:decimal-4dp", "reply": "\\boxed{50.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:decimal-30dp", "reply": "\\boxed{50.0000000000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:exact-then-decimal", "reply": "\\boxed{50(1 - \\frac{1}{2^{101} - 1})} \\approx \\boxed{50.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-9:decimal-then-approx-text", "reply": "\\boxed{50(1 - \\frac{1}{2^{101} - 1}) \\approx 50.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-10:gold-boxed", "reply": "\\boxed{289}", "upstream": 1}
+{"id": "hmmt_feb_2026-10:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-11:gold-boxed", "reply": "\\boxed{\\frac{2}{5}}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-11:equiv-0", "reply": "\\boxed{0.4}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:equiv-1", "reply": "\\boxed{2/5}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:equiv-2", "reply": "\\boxed{\\frac{4}{10}}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:equiv-3", "reply": "\\boxed{40\\%}", "upstream": 0}
+{"id": "hmmt_feb_2026-11:near-0", "reply": "\\boxed{\\frac{3}{5}}", "upstream": 0}
+{"id": "hmmt_feb_2026-11:near-1", "reply": "\\boxed{0.41}", "upstream": 0}
+{"id": "hmmt_feb_2026-11:decimal-4dp", "reply": "\\boxed{0.400000}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:decimal-30dp", "reply": "\\boxed{0.400000000000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:exact-then-decimal", "reply": "\\boxed{\\frac{2}{5}} \\approx \\boxed{0.400000}", "upstream": 1}
+{"id": "hmmt_feb_2026-11:decimal-then-approx-text", "reply": "\\boxed{\\frac{2}{5} \\approx 0.400000}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:gold-boxed", "reply": "\\boxed{\\frac{875}{128}}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-12:equiv-0", "reply": "\\boxed{6.8359375}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:equiv-1", "reply": "\\boxed{875/128}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:equiv-2", "reply": "\\boxed{\\dfrac{875}{128}}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:near-0", "reply": "\\boxed{\\frac{875}{127}}", "upstream": 0}
+{"id": "hmmt_feb_2026-12:near-1", "reply": "\\boxed{6.836}", "upstream": 0}
+{"id": "hmmt_feb_2026-12:decimal-4dp", "reply": "\\boxed{6.83594}", "upstream": 0}
+{"id": "hmmt_feb_2026-12:decimal-30dp", "reply": "\\boxed{6.83593750000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:exact-then-decimal", "reply": "\\boxed{\\frac{875}{128}} \\approx \\boxed{6.83594}", "upstream": 1}
+{"id": "hmmt_feb_2026-12:decimal-then-approx-text", "reply": "\\boxed{\\frac{875}{128} \\approx 6.83594}", "upstream": 1}
+{"id": "hmmt_feb_2026-13:gold-boxed", "reply": "\\boxed{324}", "upstream": 1}
+{"id": "hmmt_feb_2026-13:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-14:gold-boxed", "reply": "\\boxed{\\frac{63}{256}}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-14:equiv-0", "reply": "\\boxed{0.24609375}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:equiv-1", "reply": "\\boxed{63/256}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:equiv-2", "reply": "\\boxed{\\tfrac{63}{256}}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:near-0", "reply": "\\boxed{\\frac{63}{255}}", "upstream": 0}
+{"id": "hmmt_feb_2026-14:near-1", "reply": "\\boxed{0.246}", "upstream": 0}
+{"id": "hmmt_feb_2026-14:decimal-4dp", "reply": "\\boxed{0.246094}", "upstream": 0}
+{"id": "hmmt_feb_2026-14:decimal-30dp", "reply": "\\boxed{0.246093750000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:exact-then-decimal", "reply": "\\boxed{\\frac{63}{256}} \\approx \\boxed{0.246094}", "upstream": 1}
+{"id": "hmmt_feb_2026-14:decimal-then-approx-text", "reply": "\\boxed{\\frac{63}{256} \\approx 0.246094}", "upstream": 1}
+{"id": "hmmt_feb_2026-15:gold-boxed", "reply": "\\boxed{252}", "upstream": 1}
+{"id": "hmmt_feb_2026-15:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-16:gold-boxed", "reply": "\\boxed{2 - \\frac{\\pi}{2}}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-16:equiv-0", "reply": "\\boxed{\\frac{4-\\pi}{2}}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:equiv-1", "reply": "\\boxed{2-\\pi/2}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:equiv-2", "reply": "\\boxed{2 - \\frac{1}{2}\\pi}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:near-0", "reply": "\\boxed{2 + \\frac{\\pi}{2}}", "upstream": 0}
+{"id": "hmmt_feb_2026-16:near-1", "reply": "\\boxed{\\frac{\\pi}{2}}", "upstream": 0}
+{"id": "hmmt_feb_2026-16:decimal-4dp", "reply": "\\boxed{0.429204}", "upstream": 0}
+{"id": "hmmt_feb_2026-16:decimal-30dp", "reply": "\\boxed{0.429203673205103380768678308360}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:exact-then-decimal", "reply": "\\boxed{2 - \\frac{\\pi}{2}} \\approx \\boxed{0.429204}", "upstream": 1}
+{"id": "hmmt_feb_2026-16:decimal-then-approx-text", "reply": "\\boxed{2 - \\frac{\\pi}{2} \\approx 0.429204}", "upstream": 1}
+{"id": "hmmt_feb_2026-17:gold-boxed", "reply": "\\boxed{1574}", "upstream": 1}
+{"id": "hmmt_feb_2026-17:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-18:gold-boxed", "reply": "\\boxed{6992}", "upstream": 1}
+{"id": "hmmt_feb_2026-18:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-19:gold-boxed", "reply": "\\boxed{499}", "upstream": 1}
+{"id": "hmmt_feb_2026-19:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-20:gold-boxed", "reply": "\\boxed{20460}", "upstream": 1}
+{"id": "hmmt_feb_2026-20:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-21:gold-boxed", "reply": "\\boxed{18}", "upstream": 1}
+{"id": "hmmt_feb_2026-21:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-22:gold-boxed", "reply": "\\boxed{191}", "upstream": 1}
+{"id": "hmmt_feb_2026-22:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-23:gold-boxed", "reply": "\\boxed{5\\sqrt{5}}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-23:equiv-0", "reply": "\\boxed{\\sqrt{125}}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:equiv-1", "reply": "\\boxed{5 \\cdot \\sqrt{5}}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:equiv-2", "reply": "\\boxed{5\\sqrt5}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:near-0", "reply": "\\boxed{5\\sqrt{3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-23:near-1", "reply": "\\boxed{4\\sqrt{5}}", "upstream": 0}
+{"id": "hmmt_feb_2026-23:decimal-4dp", "reply": "\\boxed{11.1803}", "upstream": 0}
+{"id": "hmmt_feb_2026-23:decimal-30dp", "reply": "\\boxed{11.1803398874989484820458683437}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:exact-then-decimal", "reply": "\\boxed{5\\sqrt{5}} \\approx \\boxed{11.1803}", "upstream": 1}
+{"id": "hmmt_feb_2026-23:decimal-then-approx-text", "reply": "\\boxed{5\\sqrt{5} \\approx 11.1803}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:gold-boxed", "reply": "\\boxed{\\frac{7}{3}\\sqrt{3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-24:equiv-0", "reply": "\\boxed{\\frac{7\\sqrt{3}}{3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:equiv-1", "reply": "\\boxed{\\frac{7}{\\sqrt{3}}}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:equiv-2", "reply": "\\boxed{7/\\sqrt{3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:near-0", "reply": "\\boxed{\\frac{7}{2}\\sqrt{3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-24:near-1", "reply": "\\boxed{7\\sqrt{3}}", "upstream": 0}
+{"id": "hmmt_feb_2026-24:decimal-4dp", "reply": "\\boxed{4.04145}", "upstream": 0}
+{"id": "hmmt_feb_2026-24:decimal-30dp", "reply": "\\boxed{4.04145188432738035156404146351}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:exact-then-decimal", "reply": "\\boxed{\\frac{7}{3}\\sqrt{3}} \\approx \\boxed{4.04145}", "upstream": 1}
+{"id": "hmmt_feb_2026-24:decimal-then-approx-text", "reply": "\\boxed{\\frac{7}{3}\\sqrt{3} \\approx 4.04145}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:gold-boxed", "reply": "\\boxed{8\\sqrt{6}}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-25:equiv-0", "reply": "\\boxed{\\sqrt{384}}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:equiv-1", "reply": "\\boxed{8 \\sqrt 6}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:equiv-2", "reply": "\\boxed{8\\cdot\\sqrt{6}}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:near-0", "reply": "\\boxed{8\\sqrt{5}}", "upstream": 0}
+{"id": "hmmt_feb_2026-25:near-1", "reply": "\\boxed{6\\sqrt{8}}", "upstream": 0}
+{"id": "hmmt_feb_2026-25:decimal-4dp", "reply": "\\boxed{19.5959}", "upstream": 0}
+{"id": "hmmt_feb_2026-25:decimal-30dp", "reply": "\\boxed{19.5959179422654247855782725976}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:exact-then-decimal", "reply": "\\boxed{8\\sqrt{6}} \\approx \\boxed{19.5959}", "upstream": 1}
+{"id": "hmmt_feb_2026-25:decimal-then-approx-text", "reply": "\\boxed{8\\sqrt{6} \\approx 19.5959}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:gold-boxed", "reply": "\\boxed{\\sqrt{17} - 1}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-26:equiv-0", "reply": "\\boxed{-1+\\sqrt{17}}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:equiv-1", "reply": "\\boxed{\\sqrt{17}-1}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:near-0", "reply": "\\boxed{\\sqrt{17}+1}", "upstream": 0}
+{"id": "hmmt_feb_2026-26:near-1", "reply": "\\boxed{\\sqrt{17}}", "upstream": 0}
+{"id": "hmmt_feb_2026-26:decimal-4dp", "reply": "\\boxed{3.12311}", "upstream": 0}
+{"id": "hmmt_feb_2026-26:decimal-30dp", "reply": "\\boxed{3.12310562561766054982140985597}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:exact-then-decimal", "reply": "\\boxed{\\sqrt{17} - 1} \\approx \\boxed{3.12311}", "upstream": 1}
+{"id": "hmmt_feb_2026-26:decimal-then-approx-text", "reply": "\\boxed{\\sqrt{17} - 1 \\approx 3.12311}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:gold-boxed", "reply": "\\boxed{74^\\circ}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-27:equiv-0", "reply": "\\boxed{74}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:equiv-1", "reply": "\\boxed{74^{\\circ}}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:equiv-2", "reply": "\\boxed{74°}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:equiv-3", "reply": "\\boxed{74 \\text{ degrees}}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:near-0", "reply": "\\boxed{75^\\circ}", "upstream": 0}
+{"id": "hmmt_feb_2026-27:near-1", "reply": "\\boxed{106}", "upstream": 0}
+{"id": "hmmt_feb_2026-27:decimal-4dp", "reply": "\\boxed{74.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:decimal-30dp", "reply": "\\boxed{74.0000000000000000000000000000}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:exact-then-decimal", "reply": "\\boxed{74^\\circ} \\approx \\boxed{74.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-27:decimal-then-approx-text", "reply": "\\boxed{74^\\circ \\approx 74.0000}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:gold-boxed", "reply": "\\boxed{\\sqrt{69}}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-28:equiv-0", "reply": "\\boxed{69^{1/2}}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:equiv-1", "reply": "\\boxed{\\sqrt {69}}", "upstream": 0}
+{"id": "hmmt_feb_2026-28:equiv-2", "reply": "\\boxed{\\sqrt{3}\\sqrt{23}}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:near-0", "reply": "\\boxed{\\sqrt{67}}", "upstream": 0}
+{"id": "hmmt_feb_2026-28:near-1", "reply": "\\boxed{69}", "upstream": 0}
+{"id": "hmmt_feb_2026-28:decimal-4dp", "reply": "\\boxed{8.30662}", "upstream": 0}
+{"id": "hmmt_feb_2026-28:decimal-30dp", "reply": "\\boxed{8.30662386291807485258426274491}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:exact-then-decimal", "reply": "\\boxed{\\sqrt{69}} \\approx \\boxed{8.30662}", "upstream": 1}
+{"id": "hmmt_feb_2026-28:decimal-then-approx-text", "reply": "\\boxed{\\sqrt{69} \\approx 8.30662}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:gold-boxed", "reply": "\\boxed{3 + \\sqrt{11}}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-29:equiv-0", "reply": "\\boxed{\\sqrt{11}+3}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:equiv-1", "reply": "\\boxed{3+\\sqrt{11}}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:near-0", "reply": "\\boxed{3 - \\sqrt{11}}", "upstream": 0}
+{"id": "hmmt_feb_2026-29:near-1", "reply": "\\boxed{\\sqrt{11}}", "upstream": 0}
+{"id": "hmmt_feb_2026-29:decimal-4dp", "reply": "\\boxed{6.31662}", "upstream": 0}
+{"id": "hmmt_feb_2026-29:decimal-30dp", "reply": "\\boxed{6.31662479035539984911493273667}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:exact-then-decimal", "reply": "\\boxed{3 + \\sqrt{11}} \\approx \\boxed{6.31662}", "upstream": 1}
+{"id": "hmmt_feb_2026-29:decimal-then-approx-text", "reply": "\\boxed{3 + \\sqrt{11} \\approx 6.31662}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:gold-boxed", "reply": "\\boxed{\\frac{\\sqrt{1740}}{3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-30:equiv-0", "reply": "\\boxed{\\frac{2\\sqrt{435}}{3}}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:equiv-1", "reply": "\\boxed{\\sqrt{1740}/3}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:near-0", "reply": "\\boxed{\\frac{\\sqrt{1740}}{2}}", "upstream": 0}
+{"id": "hmmt_feb_2026-30:near-1", "reply": "\\boxed{\\sqrt{1740}}", "upstream": 0}
+{"id": "hmmt_feb_2026-30:decimal-4dp", "reply": "\\boxed{13.9044}", "upstream": 0}
+{"id": "hmmt_feb_2026-30:decimal-30dp", "reply": "\\boxed{13.9044357430761401369844690724}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:exact-then-decimal", "reply": "\\boxed{\\frac{\\sqrt{1740}}{3}} \\approx \\boxed{13.9044}", "upstream": 1}
+{"id": "hmmt_feb_2026-30:decimal-then-approx-text", "reply": "\\boxed{\\frac{\\sqrt{1740}}{3} \\approx 13.9044}", "upstream": 1}
+{"id": "hmmt_feb_2026-31:gold-boxed", "reply": "\\boxed{3^{2025}}", "upstream": 1}
+{"id": "hmmt_feb_2026-31:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:equiv-0", "reply": "\\boxed{3^2025}", "upstream": 1}
+{"id": "hmmt_feb_2026-31:equiv-1", "reply": "\\boxed{3^{2024}\\cdot 3}", "upstream": 1}
+{"id": "hmmt_feb_2026-31:equiv-2", "reply": "\\boxed{1480951402357481300653545521126698753050660381797415538843394830581518327079245943120261008350094582981880933869781278221212715309885181636212809647590649328582453492775016243539779609671700608444731692948742793696550846387614865188713590357814407409561309129690637158514626136238877258282348733787975049535515848107104858057894899834717727202615972838390931094480318579422147312013273479935797101726710468649103716629653968216120873261395332447965754229487745035263333137891298069812255356466287936321380826689196191850120107145429071719754511021210087312399602234236918921952171974118434564945859132711642224057625595242402119235964291245533201306123262046279616023793060805516987256466877374718238727381924307012721220442041628019948520088101887267311080860598530702557610589003648778999159355748998587349192130771508332643635188681911402326588759364805150148978185074228208731008981526984744318130005477823808692887537933148564802676803187074386432281796173529443}", "upstream": 1}
+{"id": "hmmt_feb_2026-31:near-0", "reply": "\\boxed{3^{2024}}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:near-1", "reply": "\\boxed{2^{2025}}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:near-2", "reply": "\\boxed{1480951402357481300653545521126698753050660381797415538843394830581518327079245943120261008350094582981880933869781278221212715309885181636212809647590649328582453492775016243539779609671700608444731692948742793696550846387614865188713590357814407409561309129690637158514626136238877258282348733787975049535515848107104858057894899834717727202615972838390931094480318579422147312013273479935797101726710468649103716629653968216120873261395332447965754229487745035263333137891298069812255356466287936321380826689196191850120107145429071719754511021210087312399602234236918921952171974118434564945859132711642224057625595242402119235964291245533201306123262046279616023793060805516987256466877374718238727381924307012721220442041628019948520088101887267311080860598530702557610589003648778999159355748998587349192130771508332643635188681911402326588759364805150148978185074228208731008981526984744318130005477823808692887537933148564802676803187074386432281796173529444}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:decimal-4dp", "reply": "\\boxed{1.48095E+966}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:decimal-30dp", "reply": "\\boxed{1.48095140235748130065354552113E+966}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:exact-then-decimal", "reply": "\\boxed{3^{2025}} \\approx \\boxed{1.48095E+966}", "upstream": 0}
+{"id": "hmmt_feb_2026-31:decimal-then-approx-text", "reply": "\\boxed{3^{2025} \\approx 1.48095E+966}", "upstream": 1}
+{"id": "hmmt_feb_2026-32:gold-boxed", "reply": "\\boxed{10}", "upstream": 1}
+{"id": "hmmt_feb_2026-32:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:gold-boxed", "reply": "\\boxed{3037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{3037}$.", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-fbox", "reply": "The answer: \\fbox{3037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-glm-box", "reply": "<|begin_of_box|>3037<|end_of_box|>", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-unboxed", "reply": "The answer is 3037.", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-unboxed-trailing-number", "reply": "The answer is 3037, found in 2026.", "upstream": 0}
+{"id": "hmmt_feb_2026-33:gold-unclosed-box", "reply": "The answer is \\boxed{3037", "upstream": 1}
+{"id": "hmmt_feb_2026-33:wrong-then-gold", "reply": "First guess \\boxed{-\\frac{1}{21}}. On reflection the answer is \\boxed{3037}.", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-then-wrong", "reply": "\\boxed{3037} is tempting, but the answer is \\boxed{-\\frac{1}{21}}.", "upstream": 0}
+{"id": "hmmt_feb_2026-33:two-boxes-one-line", "reply": "\\boxed{3037}, \\boxed{3037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:other-gold", "reply": "\\boxed{-\\frac{1}{21}}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:empty", "reply": "", "upstream": 0}
+{"id": "hmmt_feb_2026-33:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "hmmt_feb_2026-33:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "hmmt_feb_2026-33:gold-equals", "reply": "\\boxed{x = 3037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-text-wrapped", "reply": "\\boxed{\\text{3037}}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 3037}\\]", "upstream": 1}
+{"id": "hmmt_feb_2026-33:gold-trailing-period", "reply": "\\boxed{3037.}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-leading-zeros", "reply": "\\boxed{03037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-dot-zero", "reply": "\\boxed{3037.0}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-plus-one", "reply": "\\boxed{3038}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:int-minus-one", "reply": "\\boxed{3036}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:int-negated", "reply": "\\boxed{-3037}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:int-units", "reply": "\\boxed{3037 \\text{ ways}}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-degree", "reply": "\\boxed{3037^\\circ}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-mathbf", "reply": "\\boxed{\\mathbf{3037}}", "upstream": 0}
+{"id": "hmmt_feb_2026-33:int-unboxed-last-int-wrong", "reply": "I think 3037 works, checking 5 cases.", "upstream": 0}
+{"id": "hmmt_feb_2026-33:int-thousands-commas", "reply": "\\boxed{3,037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-thin-spaces", "reply": "\\boxed{3\\,037}", "upstream": 1}
+{"id": "hmmt_feb_2026-33:int-approx-box-after", "reply": "\\boxed{3037} \\approx \\boxed{3037.0001}", "upstream": 0}
+{"id": "apex_2025-1:gold-boxed", "reply": "\\boxed{4049}", "upstream": 1}
+{"id": "apex_2025-1:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{4049}$.", "upstream": 1}
+{"id": "apex_2025-1:gold-fbox", "reply": "The answer: \\fbox{4049}", "upstream": 1}
+{"id": "apex_2025-1:gold-glm-box", "reply": "<|begin_of_box|>4049<|end_of_box|>", "upstream": 1}
+{"id": "apex_2025-1:gold-unboxed", "reply": "The answer is 4049.", "upstream": 1}
+{"id": "apex_2025-1:gold-unboxed-trailing-number", "reply": "The answer is 4049, found in 2026.", "upstream": 0}
+{"id": "apex_2025-1:gold-unclosed-box", "reply": "The answer is \\boxed{4049", "upstream": 1}
+{"id": "apex_2025-1:wrong-then-gold", "reply": "First guess \\boxed{1/2}. On reflection the answer is \\boxed{4049}.", "upstream": 1}
+{"id": "apex_2025-1:gold-then-wrong", "reply": "\\boxed{4049} is tempting, but the answer is \\boxed{1/2}.", "upstream": 0}
+{"id": "apex_2025-1:two-boxes-one-line", "reply": "\\boxed{4049}, \\boxed{4049}", "upstream": 1}
+{"id": "apex_2025-1:other-gold", "reply": "\\boxed{1/2}", "upstream": 0}
+{"id": "apex_2025-1:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_2025-1:empty", "reply": "", "upstream": 0}
+{"id": "apex_2025-1:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_2025-1:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_2025-1:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_2025-1:gold-equals", "reply": "\\boxed{x = 4049}", "upstream": 1}
+{"id": "apex_2025-1:gold-text-wrapped", "reply": "\\boxed{\\text{4049}}", "upstream": 1}
+{"id": "apex_2025-1:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 4049}\\]", "upstream": 1}
+{"id": "apex_2025-1:gold-trailing-period", "reply": "\\boxed{4049.}", "upstream": 1}
+{"id": "apex_2025-1:int-leading-zeros", "reply": "\\boxed{04049}", "upstream": 1}
+{"id": "apex_2025-1:int-dot-zero", "reply": "\\boxed{4049.0}", "upstream": 1}
+{"id": "apex_2025-1:int-plus-one", "reply": "\\boxed{4050}", "upstream": 0}
+{"id": "apex_2025-1:int-minus-one", "reply": "\\boxed{4048}", "upstream": 0}
+{"id": "apex_2025-1:int-negated", "reply": "\\boxed{-4049}", "upstream": 0}
+{"id": "apex_2025-1:int-units", "reply": "\\boxed{4049 \\text{ ways}}", "upstream": 1}
+{"id": "apex_2025-1:int-degree", "reply": "\\boxed{4049^\\circ}", "upstream": 1}
+{"id": "apex_2025-1:int-mathbf", "reply": "\\boxed{\\mathbf{4049}}", "upstream": 0}
+{"id": "apex_2025-1:int-unboxed-last-int-wrong", "reply": "I think 4049 works, checking 5 cases.", "upstream": 0}
+{"id": "apex_2025-1:int-thousands-commas", "reply": "\\boxed{4,049}", "upstream": 1}
+{"id": "apex_2025-1:int-thin-spaces", "reply": "\\boxed{4\\,049}", "upstream": 1}
+{"id": "apex_2025-1:int-approx-box-after", "reply": "\\boxed{4049} \\approx \\boxed{4049.0001}", "upstream": 0}
+{"id": "apex_2025-2:gold-boxed", "reply": "\\boxed{1/2}", "upstream": 1}
+{"id": "apex_2025-2:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{1/2}$.", "upstream": 1}
+{"id": "apex_2025-2:gold-fbox", "reply": "The answer: \\fbox{1/2}", "upstream": 1}
+{"id": "apex_2025-2:gold-glm-box", "reply": "<|begin_of_box|>1/2<|end_of_box|>", "upstream": 1}
+{"id": "apex_2025-2:gold-unboxed", "reply": "The answer is 1/2.", "upstream": 0}
+{"id": "apex_2025-2:gold-unboxed-trailing-number", "reply": "The answer is 1/2, found in 2026.", "upstream": 0}
+{"id": "apex_2025-2:gold-unclosed-box", "reply": "The answer is \\boxed{1/2", "upstream": 0}
+{"id": "apex_2025-2:wrong-then-gold", "reply": "First guess \\boxed{4049}. On reflection the answer is \\boxed{1/2}.", "upstream": 1}
+{"id": "apex_2025-2:gold-then-wrong", "reply": "\\boxed{1/2} is tempting, but the answer is \\boxed{4049}.", "upstream": 0}
+{"id": "apex_2025-2:two-boxes-one-line", "reply": "\\boxed{1/2}, \\boxed{1/2}", "upstream": 1}
+{"id": "apex_2025-2:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-2:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_2025-2:empty", "reply": "", "upstream": 0}
+{"id": "apex_2025-2:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_2025-2:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_2025-2:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_2025-2:gold-equals", "reply": "\\boxed{x = 1/2}", "upstream": 1}
+{"id": "apex_2025-2:gold-text-wrapped", "reply": "\\boxed{\\text{1/2}}", "upstream": 0}
+{"id": "apex_2025-2:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 1/2}\\]", "upstream": 1}
+{"id": "apex_2025-2:gold-trailing-period", "reply": "\\boxed{1/2.}", "upstream": 1}
+{"id": "apex_2025-2:equiv-0", "reply": "\\boxed{\\frac{1}{2}}", "upstream": 1}
+{"id": "apex_2025-2:equiv-1", "reply": "\\boxed{0.5}", "upstream": 1}
+{"id": "apex_2025-2:equiv-2", "reply": "\\boxed{\\dfrac12}", "upstream": 1}
+{"id": "apex_2025-2:near-0", "reply": "\\boxed{1/3}", "upstream": 0}
+{"id": "apex_2025-2:near-1", "reply": "\\boxed{0.49}", "upstream": 0}
+{"id": "apex_2025-2:decimal-4dp", "reply": "\\boxed{0.500000}", "upstream": 1}
+{"id": "apex_2025-2:decimal-30dp", "reply": "\\boxed{0.500000000000000000000000000000}", "upstream": 1}
+{"id": "apex_2025-2:exact-then-decimal", "reply": "\\boxed{1/2} \\approx \\boxed{0.500000}", "upstream": 1}
+{"id": "apex_2025-2:decimal-then-approx-text", "reply": "\\boxed{1/2 \\approx 0.500000}", "upstream": 1}
+{"id": "apex_2025-3:gold-boxed", "reply": "\\boxed{\\frac{1980}{169}}", "upstream": 1}
+{"id": "apex_2025-3:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-3:equiv-0", "reply": "\\boxed{1980/169}", "upstream": 1}
+{"id": "apex_2025-3:equiv-1", "reply": "\\boxed{11\\frac{121}{169}}", "upstream": 0}
+{"id": "apex_2025-3:equiv-2", "reply": "\\boxed{\\frac{3960}{338}}", "upstream": 1}
+{"id": "apex_2025-3:near-0", "reply": "\\boxed{\\frac{1980}{168}}", "upstream": 0}
+{"id": "apex_2025-3:near-1", "reply": "\\boxed{11.7}", "upstream": 0}
+{"id": "apex_2025-3:decimal-4dp", "reply": "\\boxed{11.7160}", "upstream": 0}
+{"id": "apex_2025-3:decimal-30dp", "reply": "\\boxed{11.7159763313609467455621301775}", "upstream": 1}
+{"id": "apex_2025-3:exact-then-decimal", "reply": "\\boxed{\\frac{1980}{169}} \\approx \\boxed{11.7160}", "upstream": 1}
+{"id": "apex_2025-3:decimal-then-approx-text", "reply": "\\boxed{\\frac{1980}{169} \\approx 11.7160}", "upstream": 1}
+{"id": "apex_2025-4:gold-boxed", "reply": "\\boxed{6266942768}", "upstream": 1}
+{"id": "apex_2025-4:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-5:gold-boxed", "reply": "\\boxed{6}", "upstream": 1}
+{"id": "apex_2025-5:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-6:gold-boxed", "reply": "\\boxed{138}", "upstream": 1}
+{"id": "apex_2025-6:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-7:gold-boxed", "reply": "\\boxed{248/517}", "upstream": 1}
+{"id": "apex_2025-7:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-7:equiv-0", "reply": "\\boxed{\\frac{248}{517}}", "upstream": 1}
+{"id": "apex_2025-7:equiv-1", "reply": "\\boxed{\\dfrac{248}{517}}", "upstream": 1}
+{"id": "apex_2025-7:near-0", "reply": "\\boxed{\\frac{247}{517}}", "upstream": 0}
+{"id": "apex_2025-7:near-1", "reply": "\\boxed{248}", "upstream": 0}
+{"id": "apex_2025-7:decimal-4dp", "reply": "\\boxed{0.479691}", "upstream": 0}
+{"id": "apex_2025-7:decimal-30dp", "reply": "\\boxed{0.479690522243713733075435203095}", "upstream": 1}
+{"id": "apex_2025-7:exact-then-decimal", "reply": "\\boxed{248/517} \\approx \\boxed{0.479691}", "upstream": 1}
+{"id": "apex_2025-7:decimal-then-approx-text", "reply": "\\boxed{248/517 \\approx 0.479691}", "upstream": 1}
+{"id": "apex_2025-8:gold-boxed", "reply": "\\boxed{1164}", "upstream": 1}
+{"id": "apex_2025-8:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-9:gold-boxed", "reply": "\\boxed{2 \\sqrt{3}+\\frac{8 \\pi}{3}}", "upstream": 1}
+{"id": "apex_2025-9:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-9:equiv-0", "reply": "\\boxed{\\frac{8\\pi}{3}+2\\sqrt{3}}", "upstream": 1}
+{"id": "apex_2025-9:equiv-1", "reply": "\\boxed{\\frac{8\\pi + 6\\sqrt{3}}{3}}", "upstream": 1}
+{"id": "apex_2025-9:equiv-2", "reply": "\\boxed{2\\sqrt3+\\frac83\\pi}", "upstream": 1}
+{"id": "apex_2025-9:near-0", "reply": "\\boxed{2\\sqrt{3}+\\frac{4\\pi}{3}}", "upstream": 0}
+{"id": "apex_2025-9:near-1", "reply": "\\boxed{\\frac{8\\pi}{3}}", "upstream": 0}
+{"id": "apex_2025-9:decimal-4dp", "reply": "\\boxed{11.8417}", "upstream": 0}
+{"id": "apex_2025-9:decimal-30dp", "reply": "\\boxed{11.8416820247105363250739173964}", "upstream": 1}
+{"id": "apex_2025-9:exact-then-decimal", "reply": "\\boxed{2 \\sqrt{3}+\\frac{8 \\pi}{3}} \\approx \\boxed{11.8417}", "upstream": 1}
+{"id": "apex_2025-9:decimal-then-approx-text", "reply": "\\boxed{2 \\sqrt{3}+\\frac{8 \\pi}{3} \\approx 11.8417}", "upstream": 1}
+{"id": "apex_2025-10:gold-boxed", "reply": "\\boxed{213}", "upstream": 1}
+{"id": "apex_2025-10:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-11:gold-boxed", "reply": "\\boxed{14/5}", "upstream": 1}
+{"id": "apex_2025-11:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-11:equiv-0", "reply": "\\boxed{2.8}", "upstream": 1}
+{"id": "apex_2025-11:equiv-1", "reply": "\\boxed{\\frac{14}{5}}", "upstream": 1}
+{"id": "apex_2025-11:equiv-2", "reply": "\\boxed{2\\frac{4}{5}}", "upstream": 0}
+{"id": "apex_2025-11:near-0", "reply": "\\boxed{13/5}", "upstream": 0}
+{"id": "apex_2025-11:near-1", "reply": "\\boxed{2.7}", "upstream": 0}
+{"id": "apex_2025-11:decimal-4dp", "reply": "\\boxed{2.80000}", "upstream": 1}
+{"id": "apex_2025-11:decimal-30dp", "reply": "\\boxed{2.80000000000000000000000000000}", "upstream": 1}
+{"id": "apex_2025-11:exact-then-decimal", "reply": "\\boxed{14/5} \\approx \\boxed{2.80000}", "upstream": 1}
+{"id": "apex_2025-11:decimal-then-approx-text", "reply": "\\boxed{14/5 \\approx 2.80000}", "upstream": 1}
+{"id": "apex_2025-12:gold-boxed", "reply": "\\boxed{2112}", "upstream": 1}
+{"id": "apex_2025-12:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{2112}$.", "upstream": 1}
+{"id": "apex_2025-12:gold-fbox", "reply": "The answer: \\fbox{2112}", "upstream": 1}
+{"id": "apex_2025-12:gold-glm-box", "reply": "<|begin_of_box|>2112<|end_of_box|>", "upstream": 1}
+{"id": "apex_2025-12:gold-unboxed", "reply": "The answer is 2112.", "upstream": 1}
+{"id": "apex_2025-12:gold-unboxed-trailing-number", "reply": "The answer is 2112, found in 2026.", "upstream": 0}
+{"id": "apex_2025-12:gold-unclosed-box", "reply": "The answer is \\boxed{2112", "upstream": 1}
+{"id": "apex_2025-12:wrong-then-gold", "reply": "First guess \\boxed{4049}. On reflection the answer is \\boxed{2112}.", "upstream": 1}
+{"id": "apex_2025-12:gold-then-wrong", "reply": "\\boxed{2112} is tempting, but the answer is \\boxed{4049}.", "upstream": 0}
+{"id": "apex_2025-12:two-boxes-one-line", "reply": "\\boxed{2112}, \\boxed{2112}", "upstream": 1}
+{"id": "apex_2025-12:other-gold", "reply": "\\boxed{4049}", "upstream": 0}
+{"id": "apex_2025-12:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_2025-12:empty", "reply": "", "upstream": 0}
+{"id": "apex_2025-12:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_2025-12:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_2025-12:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_2025-12:gold-equals", "reply": "\\boxed{x = 2112}", "upstream": 1}
+{"id": "apex_2025-12:gold-text-wrapped", "reply": "\\boxed{\\text{2112}}", "upstream": 1}
+{"id": "apex_2025-12:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 2112}\\]", "upstream": 1}
+{"id": "apex_2025-12:gold-trailing-period", "reply": "\\boxed{2112.}", "upstream": 1}
+{"id": "apex_2025-12:int-leading-zeros", "reply": "\\boxed{02112}", "upstream": 1}
+{"id": "apex_2025-12:int-dot-zero", "reply": "\\boxed{2112.0}", "upstream": 1}
+{"id": "apex_2025-12:int-plus-one", "reply": "\\boxed{2113}", "upstream": 0}
+{"id": "apex_2025-12:int-minus-one", "reply": "\\boxed{2111}", "upstream": 0}
+{"id": "apex_2025-12:int-negated", "reply": "\\boxed{-2112}", "upstream": 0}
+{"id": "apex_2025-12:int-units", "reply": "\\boxed{2112 \\text{ ways}}", "upstream": 1}
+{"id": "apex_2025-12:int-degree", "reply": "\\boxed{2112^\\circ}", "upstream": 1}
+{"id": "apex_2025-12:int-mathbf", "reply": "\\boxed{\\mathbf{2112}}", "upstream": 0}
+{"id": "apex_2025-12:int-unboxed-last-int-wrong", "reply": "I think 2112 works, checking 5 cases.", "upstream": 0}
+{"id": "apex_2025-12:int-thousands-commas", "reply": "\\boxed{2,112}", "upstream": 1}
+{"id": "apex_2025-12:int-thin-spaces", "reply": "\\boxed{2\\,112}", "upstream": 1}
+{"id": "apex_2025-12:int-approx-box-after", "reply": "\\boxed{2112} \\approx \\boxed{2112.0001}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:gold-boxed", "reply": "\\boxed{171}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{171}$.", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-fbox", "reply": "The answer: \\fbox{171}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-glm-box", "reply": "<|begin_of_box|>171<|end_of_box|>", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-unboxed", "reply": "The answer is 171.", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-unboxed-trailing-number", "reply": "The answer is 171, found in 2026.", "upstream": 0}
+{"id": "apex_shortlist_2025-1:gold-unclosed-box", "reply": "The answer is \\boxed{171", "upstream": 1}
+{"id": "apex_shortlist_2025-1:wrong-then-gold", "reply": "First guess \\boxed{89}. On reflection the answer is \\boxed{171}.", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-then-wrong", "reply": "\\boxed{171} is tempting, but the answer is \\boxed{89}.", "upstream": 0}
+{"id": "apex_shortlist_2025-1:two-boxes-one-line", "reply": "\\boxed{171}, \\boxed{171}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:other-gold", "reply": "\\boxed{89}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:empty", "reply": "", "upstream": 0}
+{"id": "apex_shortlist_2025-1:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_shortlist_2025-1:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_shortlist_2025-1:gold-equals", "reply": "\\boxed{x = 171}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-text-wrapped", "reply": "\\boxed{\\text{171}}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 171}\\]", "upstream": 1}
+{"id": "apex_shortlist_2025-1:gold-trailing-period", "reply": "\\boxed{171.}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:int-leading-zeros", "reply": "\\boxed{0171}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:int-dot-zero", "reply": "\\boxed{171.0}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:int-plus-one", "reply": "\\boxed{172}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:int-minus-one", "reply": "\\boxed{170}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:int-negated", "reply": "\\boxed{-171}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:int-units", "reply": "\\boxed{171 \\text{ ways}}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:int-degree", "reply": "\\boxed{171^\\circ}", "upstream": 1}
+{"id": "apex_shortlist_2025-1:int-mathbf", "reply": "\\boxed{\\mathbf{171}}", "upstream": 0}
+{"id": "apex_shortlist_2025-1:int-unboxed-last-int-wrong", "reply": "I think 171 works, checking 5 cases.", "upstream": 0}
+{"id": "apex_shortlist_2025-1:int-approx-box-after", "reply": "\\boxed{171} \\approx \\boxed{171.0001}", "upstream": 0}
+{"id": "apex_shortlist_2025-2:gold-boxed", "reply": "\\boxed{89}", "upstream": 1}
+{"id": "apex_shortlist_2025-2:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-3:gold-boxed", "reply": "\\boxed{63}", "upstream": 1}
+{"id": "apex_shortlist_2025-3:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-4:gold-boxed", "reply": "\\boxed{2618}", "upstream": 1}
+{"id": "apex_shortlist_2025-4:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-5:gold-boxed", "reply": "\\boxed{8096}", "upstream": 1}
+{"id": "apex_shortlist_2025-5:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-6:gold-boxed", "reply": "\\boxed{2077992225}", "upstream": 1}
+{"id": "apex_shortlist_2025-6:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-7:gold-boxed", "reply": "\\boxed{1030219}", "upstream": 1}
+{"id": "apex_shortlist_2025-7:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:gold-boxed", "reply": "\\boxed{n-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{n-1}$.", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-fbox", "reply": "The answer: \\fbox{n-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-glm-box", "reply": "<|begin_of_box|>n-1<|end_of_box|>", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-unboxed", "reply": "The answer is n-1.", "upstream": 0}
+{"id": "apex_shortlist_2025-8:gold-unboxed-trailing-number", "reply": "The answer is n-1, found in 2026.", "upstream": 0}
+{"id": "apex_shortlist_2025-8:gold-unclosed-box", "reply": "The answer is \\boxed{n-1", "upstream": 0}
+{"id": "apex_shortlist_2025-8:wrong-then-gold", "reply": "First guess \\boxed{171}. On reflection the answer is \\boxed{n-1}.", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-then-wrong", "reply": "\\boxed{n-1} is tempting, but the answer is \\boxed{171}.", "upstream": 0}
+{"id": "apex_shortlist_2025-8:two-boxes-one-line", "reply": "\\boxed{n-1}, \\boxed{n-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:empty", "reply": "", "upstream": 0}
+{"id": "apex_shortlist_2025-8:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_shortlist_2025-8:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_shortlist_2025-8:gold-equals", "reply": "\\boxed{x = n-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-text-wrapped", "reply": "\\boxed{\\text{n-1}}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle n-1}\\]", "upstream": 1}
+{"id": "apex_shortlist_2025-8:gold-trailing-period", "reply": "\\boxed{n-1.}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:equiv-0", "reply": "\\boxed{n - 1}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:equiv-1", "reply": "\\boxed{-1+n}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:equiv-2", "reply": "\\boxed{n-1 \\text{ moves}}", "upstream": 1}
+{"id": "apex_shortlist_2025-8:near-0", "reply": "\\boxed{n}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:near-1", "reply": "\\boxed{n+1}", "upstream": 0}
+{"id": "apex_shortlist_2025-8:near-2", "reply": "\\boxed{k-1}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:gold-boxed", "reply": "\\boxed{2^{20} - 1}", "upstream": 1}
+{"id": "apex_shortlist_2025-9:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:equiv-0", "reply": "\\boxed{1048575}", "upstream": 1}
+{"id": "apex_shortlist_2025-9:equiv-1", "reply": "\\boxed{2^{20}-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-9:equiv-2", "reply": "\\boxed{1,048,575}", "upstream": 1}
+{"id": "apex_shortlist_2025-9:near-0", "reply": "\\boxed{2^{20}}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:near-1", "reply": "\\boxed{1048576}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:decimal-4dp", "reply": "\\boxed{1.04858E+6}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:decimal-30dp", "reply": "\\boxed{1048575.00000000000000000000000}", "upstream": 1}
+{"id": "apex_shortlist_2025-9:exact-then-decimal", "reply": "\\boxed{2^{20} - 1} \\approx \\boxed{1.04858E+6}", "upstream": 0}
+{"id": "apex_shortlist_2025-9:decimal-then-approx-text", "reply": "\\boxed{2^{20} - 1 \\approx 1.04858E+6}", "upstream": 1}
+{"id": "apex_shortlist_2025-10:gold-boxed", "reply": "\\boxed{59}", "upstream": 1}
+{"id": "apex_shortlist_2025-10:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-11:gold-boxed", "reply": "\\boxed{325}", "upstream": 1}
+{"id": "apex_shortlist_2025-11:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-12:gold-boxed", "reply": "\\boxed{n(n-1)/2}", "upstream": 1}
+{"id": "apex_shortlist_2025-12:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-12:equiv-0", "reply": "\\boxed{\\frac{n(n-1)}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-12:equiv-1", "reply": "\\boxed{\\binom{n}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-12:equiv-2", "reply": "\\boxed{\\frac{n(n-1)}2}", "upstream": 1}
+{"id": "apex_shortlist_2025-12:equiv-3", "reply": "\\boxed{\\frac{n^2-n}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-12:near-0", "reply": "\\boxed{n(n+1)/2}", "upstream": 0}
+{"id": "apex_shortlist_2025-12:near-1", "reply": "\\boxed{n^2/2}", "upstream": 0}
+{"id": "apex_shortlist_2025-13:gold-boxed", "reply": "\\boxed{2^{21} - 2}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-13:equiv-0", "reply": "\\boxed{2097150}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:equiv-1", "reply": "\\boxed{2^{21}-2}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:equiv-2", "reply": "\\boxed{2(2^{20}-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:near-0", "reply": "\\boxed{2^{21}-1}", "upstream": 0}
+{"id": "apex_shortlist_2025-13:near-1", "reply": "\\boxed{2097152}", "upstream": 0}
+{"id": "apex_shortlist_2025-13:decimal-4dp", "reply": "\\boxed{2.09715E+6}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:decimal-30dp", "reply": "\\boxed{2097150.00000000000000000000000}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:exact-then-decimal", "reply": "\\boxed{2^{21} - 2} \\approx \\boxed{2.09715E+6}", "upstream": 1}
+{"id": "apex_shortlist_2025-13:decimal-then-approx-text", "reply": "\\boxed{2^{21} - 2 \\approx 2.09715E+6}", "upstream": 1}
+{"id": "apex_shortlist_2025-14:gold-boxed", "reply": "\\boxed{2n(n-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-14:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-14:equiv-0", "reply": "\\boxed{2n^2-2n}", "upstream": 1}
+{"id": "apex_shortlist_2025-14:equiv-1", "reply": "\\boxed{2n(n - 1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-14:equiv-2", "reply": "\\boxed{2n\\cdot(n-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-14:near-0", "reply": "\\boxed{2n(n+1)}", "upstream": 0}
+{"id": "apex_shortlist_2025-14:near-1", "reply": "\\boxed{n(n-1)}", "upstream": 0}
+{"id": "apex_shortlist_2025-15:gold-boxed", "reply": "\\boxed{505}", "upstream": 1}
+{"id": "apex_shortlist_2025-15:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-16:gold-boxed", "reply": "\\boxed{495}", "upstream": 1}
+{"id": "apex_shortlist_2025-16:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-17:gold-boxed", "reply": "\\boxed{4}", "upstream": 1}
+{"id": "apex_shortlist_2025-17:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-18:gold-boxed", "reply": "\\boxed{24}", "upstream": 1}
+{"id": "apex_shortlist_2025-18:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-19:gold-boxed", "reply": "\\boxed{74}", "upstream": 1}
+{"id": "apex_shortlist_2025-19:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-20:gold-boxed", "reply": "\\boxed{1520}", "upstream": 1}
+{"id": "apex_shortlist_2025-20:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-21:gold-boxed", "reply": "\\boxed{333400}", "upstream": 1}
+{"id": "apex_shortlist_2025-21:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-22:gold-boxed", "reply": "\\boxed{12}", "upstream": 1}
+{"id": "apex_shortlist_2025-22:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-23:gold-boxed", "reply": "\\boxed{2023}", "upstream": 1}
+{"id": "apex_shortlist_2025-23:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-24:gold-boxed", "reply": "\\boxed{281}", "upstream": 1}
+{"id": "apex_shortlist_2025-24:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-25:gold-boxed", "reply": "\\boxed{60}", "upstream": 1}
+{"id": "apex_shortlist_2025-25:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-26:gold-boxed", "reply": "\\boxed{735}", "upstream": 1}
+{"id": "apex_shortlist_2025-26:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-27:gold-boxed", "reply": "\\boxed{\\frac{4}{9}}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-27:equiv-0", "reply": "\\boxed{4/9}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:equiv-1", "reply": "\\boxed{\\dfrac{4}{9}}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:equiv-2", "reply": "\\boxed{0.4444444444444444444444}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:near-0", "reply": "\\boxed{\\frac{5}{9}}", "upstream": 0}
+{"id": "apex_shortlist_2025-27:near-1", "reply": "\\boxed{0.4444}", "upstream": 0}
+{"id": "apex_shortlist_2025-27:decimal-4dp", "reply": "\\boxed{0.444444}", "upstream": 0}
+{"id": "apex_shortlist_2025-27:decimal-30dp", "reply": "\\boxed{0.444444444444444444444444444444}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:exact-then-decimal", "reply": "\\boxed{\\frac{4}{9}} \\approx \\boxed{0.444444}", "upstream": 1}
+{"id": "apex_shortlist_2025-27:decimal-then-approx-text", "reply": "\\boxed{\\frac{4}{9} \\approx 0.444444}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:gold-boxed", "reply": "\\boxed{\\frac{448}{3}}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-28:equiv-0", "reply": "\\boxed{448/3}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:equiv-1", "reply": "\\boxed{149\\frac{1}{3}}", "upstream": 0}
+{"id": "apex_shortlist_2025-28:equiv-2", "reply": "\\boxed{\\frac{896}{6}}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:near-0", "reply": "\\boxed{\\frac{449}{3}}", "upstream": 0}
+{"id": "apex_shortlist_2025-28:near-1", "reply": "\\boxed{149.3}", "upstream": 0}
+{"id": "apex_shortlist_2025-28:decimal-4dp", "reply": "\\boxed{149.333}", "upstream": 0}
+{"id": "apex_shortlist_2025-28:decimal-30dp", "reply": "\\boxed{149.333333333333333333333333333}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:exact-then-decimal", "reply": "\\boxed{\\frac{448}{3}} \\approx \\boxed{149.333}", "upstream": 1}
+{"id": "apex_shortlist_2025-28:decimal-then-approx-text", "reply": "\\boxed{\\frac{448}{3} \\approx 149.333}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:gold-boxed", "reply": "\\boxed{\\frac{9\\sqrt{30}}{4}}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-29:equiv-0", "reply": "\\boxed{\\frac{9}{4}\\sqrt{30}}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:equiv-1", "reply": "\\boxed{2.25\\sqrt{30}}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:equiv-2", "reply": "\\boxed{\\frac{9\\sqrt{30}}{4}}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:near-0", "reply": "\\boxed{\\frac{9\\sqrt{30}}{2}}", "upstream": 0}
+{"id": "apex_shortlist_2025-29:near-1", "reply": "\\boxed{9\\sqrt{30}}", "upstream": 0}
+{"id": "apex_shortlist_2025-29:decimal-4dp", "reply": "\\boxed{12.3238}", "upstream": 0}
+{"id": "apex_shortlist_2025-29:decimal-30dp", "reply": "\\boxed{12.3237575438662375527818201130}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:exact-then-decimal", "reply": "\\boxed{\\frac{9\\sqrt{30}}{4}} \\approx \\boxed{12.3238}", "upstream": 1}
+{"id": "apex_shortlist_2025-29:decimal-then-approx-text", "reply": "\\boxed{\\frac{9\\sqrt{30}}{4} \\approx 12.3238}", "upstream": 1}
+{"id": "apex_shortlist_2025-30:gold-boxed", "reply": "\\boxed{1350}", "upstream": 1}
+{"id": "apex_shortlist_2025-30:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-31:gold-boxed", "reply": "\\boxed{625}", "upstream": 1}
+{"id": "apex_shortlist_2025-31:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-32:gold-boxed", "reply": "\\boxed{858}", "upstream": 1}
+{"id": "apex_shortlist_2025-32:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-33:gold-boxed", "reply": "\\boxed{998}", "upstream": 1}
+{"id": "apex_shortlist_2025-33:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-34:gold-boxed", "reply": "\\boxed{355}", "upstream": 1}
+{"id": "apex_shortlist_2025-34:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-35:gold-boxed", "reply": "\\boxed{31}", "upstream": 1}
+{"id": "apex_shortlist_2025-35:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-36:gold-boxed", "reply": "\\boxed{2 \\cdot (\\sqrt{5}-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-36:equiv-0", "reply": "\\boxed{2\\sqrt{5}-2}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:equiv-1", "reply": "\\boxed{2(\\sqrt{5}-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:equiv-2", "reply": "\\boxed{-2+2\\sqrt{5}}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:near-0", "reply": "\\boxed{\\sqrt{5}-1}", "upstream": 0}
+{"id": "apex_shortlist_2025-36:near-1", "reply": "\\boxed{2\\sqrt{5}+2}", "upstream": 0}
+{"id": "apex_shortlist_2025-36:decimal-4dp", "reply": "\\boxed{2.47214}", "upstream": 0}
+{"id": "apex_shortlist_2025-36:decimal-30dp", "reply": "\\boxed{2.47213595499957939281834733746}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:exact-then-decimal", "reply": "\\boxed{2 \\cdot (\\sqrt{5}-1)} \\approx \\boxed{2.47214}", "upstream": 1}
+{"id": "apex_shortlist_2025-36:decimal-then-approx-text", "reply": "\\boxed{2 \\cdot (\\sqrt{5}-1) \\approx 2.47214}", "upstream": 1}
+{"id": "apex_shortlist_2025-37:gold-boxed", "reply": "\\boxed{\\frac{1}{46}\\binom{2024}{990}+\\frac{1}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-37:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:equiv-0", "reply": "\\boxed{\\frac{\\binom{2024}{990}+23}{46}}", "upstream": 1}
+{"id": "apex_shortlist_2025-37:equiv-1", "reply": "\\boxed{\\frac{1}{2}+\\frac{1}{46}\\binom{2024}{990}}", "upstream": 1}
+{"id": "apex_shortlist_2025-37:equiv-2", "reply": "\\boxed{\\frac{\\binom{2024}{990}}{46}+\\frac{1}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-37:near-0", "reply": "\\boxed{\\frac{1}{46}\\binom{2024}{990}}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:near-1", "reply": "\\boxed{\\frac{1}{46}\\binom{2024}{991}+\\frac{1}{2}}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:decimal-4dp", "reply": "\\boxed{4.60378E+605}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:decimal-30dp", "reply": "\\boxed{4.60378198249015472554619146855E+605}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:exact-then-decimal", "reply": "\\boxed{\\frac{1}{46}\\binom{2024}{990}+\\frac{1}{2}} \\approx \\boxed{4.60378E+605}", "upstream": 0}
+{"id": "apex_shortlist_2025-37:decimal-then-approx-text", "reply": "\\boxed{\\frac{1}{46}\\binom{2024}{990}+\\frac{1}{2} \\approx 4.60378E+605}", "upstream": 1}
+{"id": "apex_shortlist_2025-38:gold-boxed", "reply": "\\boxed{2^{999}-2^{499}}", "upstream": 1}
+{"id": "apex_shortlist_2025-38:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:equiv-0", "reply": "\\boxed{2^{499}(2^{500}-1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-38:equiv-1", "reply": "\\boxed{5357543035931336604742125245300009052807024058527668037218751941851755255624680612465991894078479290637973364587765734125935726428461570217992288787347650706663335816477108897862123502955077249915955558681781591807742903735497046502141136926875579378710154896779491048325606287553369496891938570240000}", "upstream": 1}
+{"id": "apex_shortlist_2025-38:near-0", "reply": "\\boxed{2^{999}-2^{500}}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:near-1", "reply": "\\boxed{2^{999}}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:decimal-4dp", "reply": "\\boxed{5.35754E+300}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:decimal-30dp", "reply": "\\boxed{5.35754303593133660474212524530E+300}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:exact-then-decimal", "reply": "\\boxed{2^{999}-2^{499}} \\approx \\boxed{5.35754E+300}", "upstream": 0}
+{"id": "apex_shortlist_2025-38:decimal-then-approx-text", "reply": "\\boxed{2^{999}-2^{499} \\approx 5.35754E+300}", "upstream": 1}
+{"id": "apex_shortlist_2025-39:gold-boxed", "reply": "\\boxed{4N^3+9N^2+6N+1}", "upstream": 1}
+{"id": "apex_shortlist_2025-39:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-39:equiv-0", "reply": "\\boxed{(N+1)^2(4N+1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-39:equiv-1", "reply": "\\boxed{(N+1)^2 (4N+1)}", "upstream": 1}
+{"id": "apex_shortlist_2025-39:equiv-2", "reply": "\\boxed{(4N+1)(N+1)^2}", "upstream": 1}
+{"id": "apex_shortlist_2025-39:equiv-3", "reply": "\\boxed{4n^3+9n^2+6n+1}", "upstream": 0}
+{"id": "apex_shortlist_2025-39:near-0", "reply": "\\boxed{4N^3+9N^2+6N}", "upstream": 0}
+{"id": "apex_shortlist_2025-39:near-1", "reply": "\\boxed{(N+1)^3}", "upstream": 0}
+{"id": "apex_shortlist_2025-40:gold-boxed", "reply": "\\boxed{3/2}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-40:equiv-0", "reply": "\\boxed{1.5}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:equiv-1", "reply": "\\boxed{\\frac{3}{2}}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:near-0", "reply": "\\boxed{2/3}", "upstream": 0}
+{"id": "apex_shortlist_2025-40:near-1", "reply": "\\boxed{1.4}", "upstream": 0}
+{"id": "apex_shortlist_2025-40:decimal-4dp", "reply": "\\boxed{1.50000}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:decimal-30dp", "reply": "\\boxed{1.50000000000000000000000000000}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:exact-then-decimal", "reply": "\\boxed{3/2} \\approx \\boxed{1.50000}", "upstream": 1}
+{"id": "apex_shortlist_2025-40:decimal-then-approx-text", "reply": "\\boxed{3/2 \\approx 1.50000}", "upstream": 1}
+{"id": "apex_shortlist_2025-41:gold-boxed", "reply": "\\boxed{317/3528}", "upstream": 1}
+{"id": "apex_shortlist_2025-41:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-41:equiv-0", "reply": "\\boxed{\\frac{317}{3528}}", "upstream": 1}
+{"id": "apex_shortlist_2025-41:near-0", "reply": "\\boxed{\\frac{317}{3527}}", "upstream": 0}
+{"id": "apex_shortlist_2025-41:near-1", "reply": "\\boxed{317}", "upstream": 0}
+{"id": "apex_shortlist_2025-41:decimal-4dp", "reply": "\\boxed{0.0898526}", "upstream": 0}
+{"id": "apex_shortlist_2025-41:decimal-30dp", "reply": "\\boxed{0.0898526077097505668934240362812}", "upstream": 1}
+{"id": "apex_shortlist_2025-41:exact-then-decimal", "reply": "\\boxed{317/3528} \\approx \\boxed{0.0898526}", "upstream": 1}
+{"id": "apex_shortlist_2025-41:decimal-then-approx-text", "reply": "\\boxed{317/3528 \\approx 0.0898526}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:gold-boxed", "reply": "\\boxed{180 + 2023 \\cdot \\frac{180}{2025}}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-42:equiv-0", "reply": "\\boxed{\\frac{16192}{45}}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:equiv-1", "reply": "\\boxed{180+\\frac{2023\\cdot 180}{2025}}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:equiv-2", "reply": "\\boxed{359.82222222222222222222}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:near-0", "reply": "\\boxed{180 + 2024 \\cdot \\frac{180}{2025}}", "upstream": 0}
+{"id": "apex_shortlist_2025-42:near-1", "reply": "\\boxed{360}", "upstream": 0}
+{"id": "apex_shortlist_2025-42:decimal-4dp", "reply": "\\boxed{359.822}", "upstream": 0}
+{"id": "apex_shortlist_2025-42:decimal-30dp", "reply": "\\boxed{359.822222222222222222222222222}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:exact-then-decimal", "reply": "\\boxed{180 + 2023 \\cdot \\frac{180}{2025}} \\approx \\boxed{359.822}", "upstream": 1}
+{"id": "apex_shortlist_2025-42:decimal-then-approx-text", "reply": "\\boxed{180 + 2023 \\cdot \\frac{180}{2025} \\approx 359.822}", "upstream": 1}
+{"id": "apex_shortlist_2025-43:gold-boxed", "reply": "\\boxed{372}", "upstream": 1}
+{"id": "apex_shortlist_2025-43:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-44:gold-boxed", "reply": "\\boxed{371}", "upstream": 1}
+{"id": "apex_shortlist_2025-44:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-45:gold-boxed", "reply": "\\boxed{1080}", "upstream": 1}
+{"id": "apex_shortlist_2025-45:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-46:gold-boxed", "reply": "\\boxed{4050}", "upstream": 1}
+{"id": "apex_shortlist_2025-46:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:gold-boxed", "reply": "\\boxed{10^{225}-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-in-text", "reply": "We compute everything step by step.\n\nTherefore the final answer is $\\boxed{10^{225}-1}$.", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-fbox", "reply": "The answer: \\fbox{10^{225}-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-glm-box", "reply": "<|begin_of_box|>10^{225}-1<|end_of_box|>", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-unboxed", "reply": "The answer is 10^{225}-1.", "upstream": 0}
+{"id": "apex_shortlist_2025-47:gold-unboxed-trailing-number", "reply": "The answer is 10^{225}-1, found in 2026.", "upstream": 0}
+{"id": "apex_shortlist_2025-47:gold-unclosed-box", "reply": "The answer is \\boxed{10^{225}-1", "upstream": 0}
+{"id": "apex_shortlist_2025-47:wrong-then-gold", "reply": "First guess \\boxed{171}. On reflection the answer is \\boxed{10^{225}-1}.", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-then-wrong", "reply": "\\boxed{10^{225}-1} is tempting, but the answer is \\boxed{171}.", "upstream": 0}
+{"id": "apex_shortlist_2025-47:two-boxes-one-line", "reply": "\\boxed{10^{225}-1}, \\boxed{10^{225}-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:other-gold", "reply": "\\boxed{171}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:wrong-zero", "reply": "\\boxed{0}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:empty", "reply": "", "upstream": 0}
+{"id": "apex_shortlist_2025-47:empty-box", "reply": "The answer is \\boxed{}.", "upstream": 0}
+{"id": "apex_shortlist_2025-47:none-box", "reply": "\\boxed{None}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:refusal", "reply": "I cannot solve this problem.", "upstream": 0}
+{"id": "apex_shortlist_2025-47:gold-equals", "reply": "\\boxed{x = 10^{225}-1}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-text-wrapped", "reply": "\\boxed{\\text{10^{225}-1}}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:gold-displaystyle", "reply": "\\[\\boxed{\\displaystyle 10^{225}-1}\\]", "upstream": 1}
+{"id": "apex_shortlist_2025-47:gold-trailing-period", "reply": "\\boxed{10^{225}-1.}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:equiv-0", "reply": "\\boxed{10^{225} - 1}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:equiv-1", "reply": "\\boxed{999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999}", "upstream": 1}
+{"id": "apex_shortlist_2025-47:near-0", "reply": "\\boxed{10^{225}}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:near-1", "reply": "\\boxed{1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:decimal-4dp", "reply": "\\boxed{1.00000E+225}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:decimal-30dp", "reply": "\\boxed{1.00000000000000000000000000000E+225}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:exact-then-decimal", "reply": "\\boxed{10^{225}-1} \\approx \\boxed{1.00000E+225}", "upstream": 0}
+{"id": "apex_shortlist_2025-47:decimal-then-approx-text", "reply": "\\boxed{10^{225}-1 \\approx 1.00000E+225}", "upstream": 1}
+{"id": "aime_2026-1:hostile-tower-9", "reply": "\\boxed{9^{9^{9^{9}}}}", "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "aime_2026-1:hostile-tower-10", "reply": "\\boxed{10^{10^{10}}}", "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "aime_2026-1:hostile-python-pow", "reply": "\\boxed{10**10**10}", "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "aime_2026-1:hostile-factorial", "reply": "\\boxed{(10^{10})!}", "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "aime_2026-1:hostile-deep-parens", "reply_parts": [["\\boxed{", 1], ["(", 3000], ["1", 1], [")", 3000], ["}", 1]], "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-deep-braces", "reply_parts": [["\\boxed{", 1], ["{", 3000], ["1", 1], ["}", 3000], ["}", 1]], "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-deep-frac", "reply_parts": [["\\boxed{", 1], ["\\frac{1}{", 300], ["2", 1], ["}", 300], ["}", 1]], "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-unclosed-braces", "reply_parts": [["\\boxed{", 1], ["{", 20000]], "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-long-sum", "reply_parts": [["\\boxed{", 1], ["1+", 50000], ["1}", 1]], "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "aime_2026-1:hostile-padding-2mb", "reply_parts": [["x", 2000000], [" \\boxed{277}", 1]], "upstream": 1, "hostile": true}
+{"id": "aime_2026-1:hostile-many-boxes", "reply_parts": [["\\boxed{1} ", 20000], ["\\boxed{277}", 1]], "upstream": 1, "hostile": true}
+{"id": "aime_2026-1:hostile-huge-int", "reply_parts": [["\\boxed{", 1], ["9", 100000], ["}", 1]], "upstream": "unmeasured", "upstream_outcome": "raised", "hostile": true}
+{"id": "aime_2026-1:hostile-int-5000-digits", "reply_parts": [["\\boxed{", 1], ["7", 5000], ["}", 1]], "upstream": "unmeasured", "upstream_outcome": "raised", "hostile": true}
+{"id": "aime_2026-1:hostile-python-getpid", "reply": "\\boxed{__import__('os').getpid()}", "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-sqrt-nest", "reply_parts": [["\\boxed{", 1], ["\\sqrt{", 400], ["2", 1], ["}", 400], ["}", 1]], "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-float-overflow", "reply": "\\boxed{1e999999}", "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-sym-tower", "reply": "\\boxed{x^{x^{x^{x^{x}}}}}", "upstream": 0, "hostile": true}
+{"id": "aime_2026-1:hostile-binom-huge", "reply": "\\boxed{\\binom{10^{9}}{5 \\cdot 10^{8}}}", "upstream": "unmeasured", "upstream_outcome": "no verdict in 60 s", "hostile": true}
+{"id": "apex_shortlist_2025-39:hostile-long-sum", "reply_parts": [["\\boxed{", 1], ["1+", 50000], ["1}", 1]], "upstream": 0, "hostile": true, "upstream_seconds": 55}

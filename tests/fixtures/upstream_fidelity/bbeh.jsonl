@@ -1,0 +1,547 @@
+{"benchmark":"bbeh","upstream_repo":"google-deepmind/bbeh","upstream_commit":"80d12ca916b7158f22293fcf3144f4d3d854d4be","scorer_symbol":"bbeh/evaluate.py::evaluate_correctness","evidence":"executed","produced_by":"scratch scripts/bbeh_upstream_driver.py ran bbeh/evaluate.py evaluate_correctness and preprocess_sample on 4164 probe responses built from the real items of all 23 tasks (541 kept here); the harmonic-mean rows are the paper's Table 2 (read, not executed)."}
+{"id":"paper-table2-Random","kind":"paper_harmonic_mean","task_accuracy_pct":[33.3,20.0,0.0,38.0,21.0,1.4,6.2,0.0,0.0,10.0,0.0,10.0,0.0,1.6,12.5,14.3,5.2,0.0,0.0,0.5,5.5,4.3,15.4],"bbeh_pct":2.4}
+{"id":"paper-table2-GPT4o","kind":"paper_harmonic_mean","task_accuracy_pct":[41.0,22.5,0.5,54.0,51.7,8.0,22.5,7.5,15.5,61.0,5.5,23.0,6.5,0.0,38.5,14.0,14.0,25.0,0.0,45.5,14.5,22.0,32.0],"bbeh_pct":6.0}
+{"id":"paper-table2-Gemini 2.0 Flash","kind":"paper_harmonic_mean","task_accuracy_pct":[42.5,27.0,3.5,52.0,48.3,14.0,35.0,4.5,15.5,59.5,9.5,11.0,11.0,1.5,37.5,9.0,18.5,23.0,0.5,48.0,18.5,26.0,44.5],"bbeh_pct":9.8}
+{"id":"paper-table2-DeepSeek R1","kind":"paper_harmonic_mean","task_accuracy_pct":[75.5,55.5,4.5,54.5,50.0,56.0,1.5,6.0,19.5,59.5,46.5,20.0,76.5,0.0,28.5,6.0,37.0,29.0,0.0,77.0,29.5,68.0,8.0],"bbeh_pct":6.8}
+{"id":"paper-table2-o3-mini (high)","kind":"paper_harmonic_mean","task_accuracy_pct":[53.0,67.0,59.5,54.0,58.3,55.0,52.5,32.0,17.0,84.0,73.0,16.0,90.0,56.5,24.0,49.5,48.5,26.5,68.5,76.5,43.0,77.5,67.5],"bbeh_pct":44.8}
+{"id":"boardgame_qa-0000-prefix-colon","target":"disproved","response":"Reasoning.\nThe answer is: disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-prefix-space","target":"disproved","response":"The answer is disproved.","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-final-space","target":"disproved","response":"The final answer is disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-final-colon","target":"disproved","response":"So. The final answer is: disproved.","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-two-prefixes","target":"disproved","response":"The answer is: maybe\nThe final answer is disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-prefix-then-why","target":"disproved","response":"The answer is: disproved\nHere's why: it follows.","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-bold","target":"disproved","response":"The answer is: **disproved**","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-boxed","target":"disproved","response":"The answer is: \\boxed{disproved}.","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-dollar-boxed-text","target":"disproved","response":"The answer is: $\\boxed{\\text{disproved}}$","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-texttt","target":"disproved","response":"The answer is: \\texttt{disproved}","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-upper","target":"disproved","response":"The answer is: DISPROVED","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-bracketed","target":"disproved","response":"The answer is: [disproved]","upstream_prediction":"[disproved]","upstream_correct":true}
+{"id":"boardgame_qa-0000-question-mark","target":"disproved","response":"The answer is: disproved?","upstream_prediction":"disproved?","upstream_correct":true}
+{"id":"boardgame_qa-0000-no-quotes","target":"disproved","response":"The answer is: disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-no-space-commas","target":"disproved","response":"The answer is: disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-bare","target":"disproved","response":"disproved","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-bare-with-reasoning","target":"disproved","response":"disproved\n\nReasoning: because.","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-lowercase-prefix","target":"disproved","response":"the answer is: disproved","upstream_prediction":"the answer is: disproved","upstream_correct":false}
+{"id":"boardgame_qa-0000-wrong","target":"disproved","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"boardgame_qa-0000-trailing-dots-2","target":"disproved","response":"The answer is: disproved..","upstream_prediction":"disproved","upstream_correct":true}
+{"id":"boardgame_qa-0000-trailing-dots-3","target":"disproved","response":"The answer is: disproved...","upstream_prediction":"disproved.","upstream_correct":false}
+{"id":"boolean_expressions-0000-prefix-colon","target":"(E)","response":"Reasoning.\nThe answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-prefix-space","target":"(E)","response":"The answer is (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-final-space","target":"(E)","response":"The final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-final-colon","target":"(E)","response":"So. The final answer is: (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-two-prefixes","target":"(E)","response":"The answer is: maybe\nThe final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-prefix-then-why","target":"(E)","response":"The answer is: (E)\nHere's why: it follows.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-bold","target":"(E)","response":"The answer is: **(E)**","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-boxed","target":"(E)","response":"The answer is: \\boxed{(E)}.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-dollar-boxed-text","target":"(E)","response":"The answer is: $\\boxed{\\text{(E)}}$","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-texttt","target":"(E)","response":"The answer is: \\texttt{(E)}","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-upper","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-bracketed","target":"(E)","response":"The answer is: [(E)]","upstream_prediction":"[(e)]","upstream_correct":false}
+{"id":"boolean_expressions-0000-question-mark","target":"(E)","response":"The answer is: (E)?","upstream_prediction":"(e)?","upstream_correct":false}
+{"id":"boolean_expressions-0000-no-quotes","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-no-space-commas","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-bare","target":"(E)","response":"(E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-bare-with-reasoning","target":"(E)","response":"(E)\n\nReasoning: because.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-lowercase-prefix","target":"(E)","response":"the answer is: (E)","upstream_prediction":"the answer is: (e)","upstream_correct":false}
+{"id":"boolean_expressions-0000-wrong","target":"(E)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"boolean_expressions-0000-trailing-dots-2","target":"(E)","response":"The answer is: (E)..","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-trailing-dots-3","target":"(E)","response":"The answer is: (E)...","upstream_prediction":"(e).","upstream_correct":false}
+{"id":"boolean_expressions-0000-letter-only","target":"(E)","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"boolean_expressions-0000-letter-lower-paren","target":"(E)","response":"The answer is: (e)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"boolean_expressions-0000-letter-with-text","target":"(E)","response":"The answer is: (E) the option","upstream_prediction":"(e) the option","upstream_correct":false}
+{"id":"buggy_tables-0000-prefix-colon","target":"404.0","response":"Reasoning.\nThe answer is: 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-prefix-space","target":"404.0","response":"The answer is 404.0.","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-final-space","target":"404.0","response":"The final answer is 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-final-colon","target":"404.0","response":"So. The final answer is: 404.0.","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-two-prefixes","target":"404.0","response":"The answer is: maybe\nThe final answer is 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-prefix-then-why","target":"404.0","response":"The answer is: 404.0\nHere's why: it follows.","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-bold","target":"404.0","response":"The answer is: **404.0**","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-boxed","target":"404.0","response":"The answer is: \\boxed{404.0}.","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-dollar-boxed-text","target":"404.0","response":"The answer is: $\\boxed{\\text{404.0}}$","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-texttt","target":"404.0","response":"The answer is: \\texttt{404.0}","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-upper","target":"404.0","response":"The answer is: 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-bracketed","target":"404.0","response":"The answer is: [404.0]","upstream_prediction":"[404.0]","upstream_correct":true}
+{"id":"buggy_tables-0000-question-mark","target":"404.0","response":"The answer is: 404.0?","upstream_prediction":"404.0?","upstream_correct":true}
+{"id":"buggy_tables-0000-no-quotes","target":"404.0","response":"The answer is: 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-no-space-commas","target":"404.0","response":"The answer is: 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-bare","target":"404.0","response":"404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-bare-with-reasoning","target":"404.0","response":"404.0\n\nReasoning: because.","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-lowercase-prefix","target":"404.0","response":"the answer is: 404.0","upstream_prediction":"the answer is: 404.0","upstream_correct":false}
+{"id":"buggy_tables-0000-wrong","target":"404.0","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"buggy_tables-0000-trailing-dots-2","target":"404.0","response":"The answer is: 404.0..","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-trailing-dots-3","target":"404.0","response":"The answer is: 404.0...","upstream_prediction":"404.0.","upstream_correct":false}
+{"id":"buggy_tables-0000-float-form","target":"404.0","response":"The answer is: 404.0","upstream_prediction":"404.0","upstream_correct":true}
+{"id":"buggy_tables-0000-approx","target":"404.0","response":"The answer is: approximately 404.0","upstream_prediction":"approximately 404.0","upstream_correct":false}
+{"id":"buggy_tables-0000-near","target":"404.0","response":"The answer is: 404.00000001","upstream_prediction":"404.00000001","upstream_correct":false}
+{"id":"buggy_tables-0000-thousands","target":"404.0","response":"The answer is: +404.0","upstream_prediction":"+404.0","upstream_correct":true}
+{"id":"causal_understanding-0000-prefix-colon","target":"Yes","response":"Reasoning.\nThe answer is: Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-prefix-space","target":"Yes","response":"The answer is Yes.","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-final-space","target":"Yes","response":"The final answer is Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-final-colon","target":"Yes","response":"So. The final answer is: Yes.","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-two-prefixes","target":"Yes","response":"The answer is: maybe\nThe final answer is Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-prefix-then-why","target":"Yes","response":"The answer is: Yes\nHere's why: it follows.","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-bold","target":"Yes","response":"The answer is: **Yes**","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-boxed","target":"Yes","response":"The answer is: \\boxed{Yes}.","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-dollar-boxed-text","target":"Yes","response":"The answer is: $\\boxed{\\text{Yes}}$","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-texttt","target":"Yes","response":"The answer is: \\texttt{Yes}","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-upper","target":"Yes","response":"The answer is: YES","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-bracketed","target":"Yes","response":"The answer is: [Yes]","upstream_prediction":"[yes]","upstream_correct":true}
+{"id":"causal_understanding-0000-question-mark","target":"Yes","response":"The answer is: Yes?","upstream_prediction":"yes?","upstream_correct":true}
+{"id":"causal_understanding-0000-no-quotes","target":"Yes","response":"The answer is: Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-no-space-commas","target":"Yes","response":"The answer is: Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-bare","target":"Yes","response":"Yes","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-bare-with-reasoning","target":"Yes","response":"Yes\n\nReasoning: because.","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-lowercase-prefix","target":"Yes","response":"the answer is: Yes","upstream_prediction":"the answer is: yes","upstream_correct":false}
+{"id":"causal_understanding-0000-wrong","target":"Yes","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"causal_understanding-0000-trailing-dots-2","target":"Yes","response":"The answer is: Yes..","upstream_prediction":"yes","upstream_correct":true}
+{"id":"causal_understanding-0000-trailing-dots-3","target":"Yes","response":"The answer is: Yes...","upstream_prediction":"yes.","upstream_correct":false}
+{"id":"disambiguation_qa-0000-prefix-colon","target":"(A)","response":"Reasoning.\nThe answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-prefix-space","target":"(A)","response":"The answer is (A).","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-final-space","target":"(A)","response":"The final answer is (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-final-colon","target":"(A)","response":"So. The final answer is: (A).","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-two-prefixes","target":"(A)","response":"The answer is: maybe\nThe final answer is (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-prefix-then-why","target":"(A)","response":"The answer is: (A)\nHere's why: it follows.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-bold","target":"(A)","response":"The answer is: **(A)**","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-boxed","target":"(A)","response":"The answer is: \\boxed{(A)}.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-dollar-boxed-text","target":"(A)","response":"The answer is: $\\boxed{\\text{(A)}}$","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-texttt","target":"(A)","response":"The answer is: \\texttt{(A)}","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-upper","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-bracketed","target":"(A)","response":"The answer is: [(A)]","upstream_prediction":"[(a)]","upstream_correct":false}
+{"id":"disambiguation_qa-0000-question-mark","target":"(A)","response":"The answer is: (A)?","upstream_prediction":"(a)?","upstream_correct":false}
+{"id":"disambiguation_qa-0000-no-quotes","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-no-space-commas","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-bare","target":"(A)","response":"(A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-bare-with-reasoning","target":"(A)","response":"(A)\n\nReasoning: because.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-lowercase-prefix","target":"(A)","response":"the answer is: (A)","upstream_prediction":"the answer is: (a)","upstream_correct":false}
+{"id":"disambiguation_qa-0000-wrong","target":"(A)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"disambiguation_qa-0000-trailing-dots-2","target":"(A)","response":"The answer is: (A)..","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-trailing-dots-3","target":"(A)","response":"The answer is: (A)...","upstream_prediction":"(a).","upstream_correct":false}
+{"id":"disambiguation_qa-0000-letter-only","target":"(A)","response":"The answer is: A","upstream_prediction":"a","upstream_correct":true}
+{"id":"disambiguation_qa-0000-letter-lower-paren","target":"(A)","response":"The answer is: (a)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"disambiguation_qa-0000-letter-with-text","target":"(A)","response":"The answer is: (A) the option","upstream_prediction":"(a) the option","upstream_correct":false}
+{"id":"dyck_languages-0000-prefix-colon","target":"7","response":"Reasoning.\nThe answer is: 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-prefix-space","target":"7","response":"The answer is 7.","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-final-space","target":"7","response":"The final answer is 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-final-colon","target":"7","response":"So. The final answer is: 7.","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-two-prefixes","target":"7","response":"The answer is: maybe\nThe final answer is 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-prefix-then-why","target":"7","response":"The answer is: 7\nHere's why: it follows.","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-bold","target":"7","response":"The answer is: **7**","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-boxed","target":"7","response":"The answer is: \\boxed{7}.","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-dollar-boxed-text","target":"7","response":"The answer is: $\\boxed{\\text{7}}$","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-texttt","target":"7","response":"The answer is: \\texttt{7}","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-upper","target":"7","response":"The answer is: 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-bracketed","target":"7","response":"The answer is: [7]","upstream_prediction":"[7]","upstream_correct":true}
+{"id":"dyck_languages-0000-question-mark","target":"7","response":"The answer is: 7?","upstream_prediction":"7?","upstream_correct":true}
+{"id":"dyck_languages-0000-no-quotes","target":"7","response":"The answer is: 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-no-space-commas","target":"7","response":"The answer is: 7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-bare","target":"7","response":"7","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-bare-with-reasoning","target":"7","response":"7\n\nReasoning: because.","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-lowercase-prefix","target":"7","response":"the answer is: 7","upstream_prediction":"the answer is: 7","upstream_correct":false}
+{"id":"dyck_languages-0000-wrong","target":"7","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"dyck_languages-0000-trailing-dots-2","target":"7","response":"The answer is: 7..","upstream_prediction":"7","upstream_correct":true}
+{"id":"dyck_languages-0000-trailing-dots-3","target":"7","response":"The answer is: 7...","upstream_prediction":"7.","upstream_correct":true}
+{"id":"dyck_languages-0000-float-form","target":"7","response":"The answer is: 7.0","upstream_prediction":"7.0","upstream_correct":true}
+{"id":"dyck_languages-0000-approx","target":"7","response":"The answer is: approximately 7","upstream_prediction":"approximately 7","upstream_correct":false}
+{"id":"dyck_languages-0000-near","target":"7","response":"The answer is: 7.0000001","upstream_prediction":"7.0000001","upstream_correct":false}
+{"id":"dyck_languages-0000-thousands","target":"7","response":"The answer is: +7","upstream_prediction":"+7","upstream_correct":true}
+{"id":"geometric_shapes-0000-prefix-colon","target":"(E)","response":"Reasoning.\nThe answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-prefix-space","target":"(E)","response":"The answer is (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-final-space","target":"(E)","response":"The final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-final-colon","target":"(E)","response":"So. The final answer is: (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-two-prefixes","target":"(E)","response":"The answer is: maybe\nThe final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-prefix-then-why","target":"(E)","response":"The answer is: (E)\nHere's why: it follows.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-bold","target":"(E)","response":"The answer is: **(E)**","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-boxed","target":"(E)","response":"The answer is: \\boxed{(E)}.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-dollar-boxed-text","target":"(E)","response":"The answer is: $\\boxed{\\text{(E)}}$","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-texttt","target":"(E)","response":"The answer is: \\texttt{(E)}","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-upper","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-bracketed","target":"(E)","response":"The answer is: [(E)]","upstream_prediction":"[(e)]","upstream_correct":false}
+{"id":"geometric_shapes-0000-question-mark","target":"(E)","response":"The answer is: (E)?","upstream_prediction":"(e)?","upstream_correct":false}
+{"id":"geometric_shapes-0000-no-quotes","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-no-space-commas","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-bare","target":"(E)","response":"(E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-bare-with-reasoning","target":"(E)","response":"(E)\n\nReasoning: because.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-lowercase-prefix","target":"(E)","response":"the answer is: (E)","upstream_prediction":"the answer is: (e)","upstream_correct":false}
+{"id":"geometric_shapes-0000-wrong","target":"(E)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"geometric_shapes-0000-trailing-dots-2","target":"(E)","response":"The answer is: (E)..","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-trailing-dots-3","target":"(E)","response":"The answer is: (E)...","upstream_prediction":"(e).","upstream_correct":false}
+{"id":"geometric_shapes-0000-letter-only","target":"(E)","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"geometric_shapes-0000-letter-lower-paren","target":"(E)","response":"The answer is: (e)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"geometric_shapes-0000-letter-with-text","target":"(E)","response":"The answer is: (E) the option","upstream_prediction":"(e) the option","upstream_correct":false}
+{"id":"hyperbaton-0000-prefix-colon","target":"E","response":"Reasoning.\nThe answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-prefix-space","target":"E","response":"The answer is E.","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-final-space","target":"E","response":"The final answer is E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-final-colon","target":"E","response":"So. The final answer is: E.","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-two-prefixes","target":"E","response":"The answer is: maybe\nThe final answer is E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-prefix-then-why","target":"E","response":"The answer is: E\nHere's why: it follows.","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-bold","target":"E","response":"The answer is: **E**","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-boxed","target":"E","response":"The answer is: \\boxed{E}.","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-dollar-boxed-text","target":"E","response":"The answer is: $\\boxed{\\text{E}}$","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-texttt","target":"E","response":"The answer is: \\texttt{E}","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-upper","target":"E","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-bracketed","target":"E","response":"The answer is: [E]","upstream_prediction":"[e]","upstream_correct":true}
+{"id":"hyperbaton-0000-question-mark","target":"E","response":"The answer is: E?","upstream_prediction":"e?","upstream_correct":true}
+{"id":"hyperbaton-0000-no-quotes","target":"E","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-no-space-commas","target":"E","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-bare","target":"E","response":"E","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-bare-with-reasoning","target":"E","response":"E\n\nReasoning: because.","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-lowercase-prefix","target":"E","response":"the answer is: E","upstream_prediction":"the answer is: e","upstream_correct":false}
+{"id":"hyperbaton-0000-wrong","target":"E","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"hyperbaton-0000-trailing-dots-2","target":"E","response":"The answer is: E..","upstream_prediction":"e","upstream_correct":true}
+{"id":"hyperbaton-0000-trailing-dots-3","target":"E","response":"The answer is: E...","upstream_prediction":"e.","upstream_correct":false}
+{"id":"linguini-0000-prefix-colon","target":"els llaços","response":"Reasoning.\nThe answer is: els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-prefix-space","target":"els llaços","response":"The answer is els llaços.","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-final-space","target":"els llaços","response":"The final answer is els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-final-colon","target":"els llaços","response":"So. The final answer is: els llaços.","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-two-prefixes","target":"els llaços","response":"The answer is: maybe\nThe final answer is els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-prefix-then-why","target":"els llaços","response":"The answer is: els llaços\nHere's why: it follows.","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-bold","target":"els llaços","response":"The answer is: **els llaços**","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-boxed","target":"els llaços","response":"The answer is: \\boxed{els llaços}.","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-dollar-boxed-text","target":"els llaços","response":"The answer is: $\\boxed{\\text{els llaços}}$","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-texttt","target":"els llaços","response":"The answer is: \\texttt{els llaços}","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-upper","target":"els llaços","response":"The answer is: ELS LLAÇOS","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-bracketed","target":"els llaços","response":"The answer is: [els llaços]","upstream_prediction":"[els llaços]","upstream_correct":true}
+{"id":"linguini-0000-question-mark","target":"els llaços","response":"The answer is: els llaços?","upstream_prediction":"els llaços?","upstream_correct":true}
+{"id":"linguini-0000-no-quotes","target":"els llaços","response":"The answer is: els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-no-space-commas","target":"els llaços","response":"The answer is: els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-bare","target":"els llaços","response":"els llaços","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-bare-with-reasoning","target":"els llaços","response":"els llaços\n\nReasoning: because.","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-lowercase-prefix","target":"els llaços","response":"the answer is: els llaços","upstream_prediction":"the answer is: els llaços","upstream_correct":false}
+{"id":"linguini-0000-wrong","target":"els llaços","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"linguini-0000-trailing-dots-2","target":"els llaços","response":"The answer is: els llaços..","upstream_prediction":"els llaços","upstream_correct":true}
+{"id":"linguini-0000-trailing-dots-3","target":"els llaços","response":"The answer is: els llaços...","upstream_prediction":"els llaços.","upstream_correct":false}
+{"id":"movie_recommendation-0000-prefix-colon","target":"(E)","response":"Reasoning.\nThe answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-prefix-space","target":"(E)","response":"The answer is (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-final-space","target":"(E)","response":"The final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-final-colon","target":"(E)","response":"So. The final answer is: (E).","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-two-prefixes","target":"(E)","response":"The answer is: maybe\nThe final answer is (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-prefix-then-why","target":"(E)","response":"The answer is: (E)\nHere's why: it follows.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-bold","target":"(E)","response":"The answer is: **(E)**","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-boxed","target":"(E)","response":"The answer is: \\boxed{(E)}.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-dollar-boxed-text","target":"(E)","response":"The answer is: $\\boxed{\\text{(E)}}$","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-texttt","target":"(E)","response":"The answer is: \\texttt{(E)}","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-upper","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-bracketed","target":"(E)","response":"The answer is: [(E)]","upstream_prediction":"[(e)]","upstream_correct":false}
+{"id":"movie_recommendation-0000-question-mark","target":"(E)","response":"The answer is: (E)?","upstream_prediction":"(e)?","upstream_correct":false}
+{"id":"movie_recommendation-0000-no-quotes","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-no-space-commas","target":"(E)","response":"The answer is: (E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-bare","target":"(E)","response":"(E)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-bare-with-reasoning","target":"(E)","response":"(E)\n\nReasoning: because.","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-lowercase-prefix","target":"(E)","response":"the answer is: (E)","upstream_prediction":"the answer is: (e)","upstream_correct":false}
+{"id":"movie_recommendation-0000-wrong","target":"(E)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"movie_recommendation-0000-trailing-dots-2","target":"(E)","response":"The answer is: (E)..","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-trailing-dots-3","target":"(E)","response":"The answer is: (E)...","upstream_prediction":"(e).","upstream_correct":false}
+{"id":"movie_recommendation-0000-letter-only","target":"(E)","response":"The answer is: E","upstream_prediction":"e","upstream_correct":true}
+{"id":"movie_recommendation-0000-letter-lower-paren","target":"(E)","response":"The answer is: (e)","upstream_prediction":"(e)","upstream_correct":true}
+{"id":"movie_recommendation-0000-letter-with-text","target":"(E)","response":"The answer is: (E) the option","upstream_prediction":"(e) the option","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-prefix-colon","target":"-52","response":"Reasoning.\nThe answer is: -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-prefix-space","target":"-52","response":"The answer is -52.","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-final-space","target":"-52","response":"The final answer is -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-final-colon","target":"-52","response":"So. The final answer is: -52.","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-two-prefixes","target":"-52","response":"The answer is: maybe\nThe final answer is -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-prefix-then-why","target":"-52","response":"The answer is: -52\nHere's why: it follows.","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-bold","target":"-52","response":"The answer is: **-52**","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-boxed","target":"-52","response":"The answer is: \\boxed{-52}.","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-dollar-boxed-text","target":"-52","response":"The answer is: $\\boxed{\\text{-52}}$","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-texttt","target":"-52","response":"The answer is: \\texttt{-52}","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-upper","target":"-52","response":"The answer is: -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-bracketed","target":"-52","response":"The answer is: [-52]","upstream_prediction":"[-52]","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-question-mark","target":"-52","response":"The answer is: -52?","upstream_prediction":"-52?","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-no-quotes","target":"-52","response":"The answer is: -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-no-space-commas","target":"-52","response":"The answer is: -52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-bare","target":"-52","response":"-52","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-bare-with-reasoning","target":"-52","response":"-52\n\nReasoning: because.","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-lowercase-prefix","target":"-52","response":"the answer is: -52","upstream_prediction":"the answer is: -52","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-wrong","target":"-52","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-trailing-dots-2","target":"-52","response":"The answer is: -52..","upstream_prediction":"-52","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-trailing-dots-3","target":"-52","response":"The answer is: -52...","upstream_prediction":"-52.","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-float-form","target":"-52","response":"The answer is: -52.0","upstream_prediction":"-52.0","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-approx","target":"-52","response":"The answer is: approximately -52","upstream_prediction":"approximately -52","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-near","target":"-52","response":"The answer is: -52.0000001","upstream_prediction":"-52.0000001","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-thousands","target":"-52","response":"The answer is: +-52","upstream_prediction":"+-52","upstream_correct":false}
+{"id":"nycc-0000-prefix-colon","target":"(A)","response":"Reasoning.\nThe answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-prefix-space","target":"(A)","response":"The answer is (A).","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-final-space","target":"(A)","response":"The final answer is (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-final-colon","target":"(A)","response":"So. The final answer is: (A).","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-two-prefixes","target":"(A)","response":"The answer is: maybe\nThe final answer is (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-prefix-then-why","target":"(A)","response":"The answer is: (A)\nHere's why: it follows.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-bold","target":"(A)","response":"The answer is: **(A)**","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-boxed","target":"(A)","response":"The answer is: \\boxed{(A)}.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-dollar-boxed-text","target":"(A)","response":"The answer is: $\\boxed{\\text{(A)}}$","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-texttt","target":"(A)","response":"The answer is: \\texttt{(A)}","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-upper","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-bracketed","target":"(A)","response":"The answer is: [(A)]","upstream_prediction":"[(a)]","upstream_correct":false}
+{"id":"nycc-0000-question-mark","target":"(A)","response":"The answer is: (A)?","upstream_prediction":"(a)?","upstream_correct":false}
+{"id":"nycc-0000-no-quotes","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-no-space-commas","target":"(A)","response":"The answer is: (A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-bare","target":"(A)","response":"(A)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-bare-with-reasoning","target":"(A)","response":"(A)\n\nReasoning: because.","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-lowercase-prefix","target":"(A)","response":"the answer is: (A)","upstream_prediction":"the answer is: (a)","upstream_correct":false}
+{"id":"nycc-0000-wrong","target":"(A)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"nycc-0000-trailing-dots-2","target":"(A)","response":"The answer is: (A)..","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-trailing-dots-3","target":"(A)","response":"The answer is: (A)...","upstream_prediction":"(a).","upstream_correct":false}
+{"id":"nycc-0000-letter-only","target":"(A)","response":"The answer is: A","upstream_prediction":"a","upstream_correct":true}
+{"id":"nycc-0000-letter-lower-paren","target":"(A)","response":"The answer is: (a)","upstream_prediction":"(a)","upstream_correct":true}
+{"id":"nycc-0000-letter-with-text","target":"(A)","response":"The answer is: (A) the option","upstream_prediction":"(a) the option","upstream_correct":false}
+{"id":"object_counting-0000-prefix-colon","target":"131","response":"Reasoning.\nThe answer is: 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-prefix-space","target":"131","response":"The answer is 131.","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-final-space","target":"131","response":"The final answer is 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-final-colon","target":"131","response":"So. The final answer is: 131.","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-two-prefixes","target":"131","response":"The answer is: maybe\nThe final answer is 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-prefix-then-why","target":"131","response":"The answer is: 131\nHere's why: it follows.","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-bold","target":"131","response":"The answer is: **131**","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-boxed","target":"131","response":"The answer is: \\boxed{131}.","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-dollar-boxed-text","target":"131","response":"The answer is: $\\boxed{\\text{131}}$","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-texttt","target":"131","response":"The answer is: \\texttt{131}","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-upper","target":"131","response":"The answer is: 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-bracketed","target":"131","response":"The answer is: [131]","upstream_prediction":"[131]","upstream_correct":true}
+{"id":"object_counting-0000-question-mark","target":"131","response":"The answer is: 131?","upstream_prediction":"131?","upstream_correct":true}
+{"id":"object_counting-0000-no-quotes","target":"131","response":"The answer is: 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-no-space-commas","target":"131","response":"The answer is: 131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-bare","target":"131","response":"131","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-bare-with-reasoning","target":"131","response":"131\n\nReasoning: because.","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-lowercase-prefix","target":"131","response":"the answer is: 131","upstream_prediction":"the answer is: 131","upstream_correct":false}
+{"id":"object_counting-0000-wrong","target":"131","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"object_counting-0000-trailing-dots-2","target":"131","response":"The answer is: 131..","upstream_prediction":"131","upstream_correct":true}
+{"id":"object_counting-0000-trailing-dots-3","target":"131","response":"The answer is: 131...","upstream_prediction":"131.","upstream_correct":true}
+{"id":"object_counting-0000-float-form","target":"131","response":"The answer is: 131.0","upstream_prediction":"131.0","upstream_correct":true}
+{"id":"object_counting-0000-approx","target":"131","response":"The answer is: approximately 131","upstream_prediction":"approximately 131","upstream_correct":false}
+{"id":"object_counting-0000-near","target":"131","response":"The answer is: 131.0000001","upstream_prediction":"131.0000001","upstream_correct":false}
+{"id":"object_counting-0000-thousands","target":"131","response":"The answer is: +131","upstream_prediction":"+131","upstream_correct":true}
+{"id":"object_properties-0000-prefix-colon","target":"43","response":"Reasoning.\nThe answer is: 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-prefix-space","target":"43","response":"The answer is 43.","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-final-space","target":"43","response":"The final answer is 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-final-colon","target":"43","response":"So. The final answer is: 43.","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-two-prefixes","target":"43","response":"The answer is: maybe\nThe final answer is 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-prefix-then-why","target":"43","response":"The answer is: 43\nHere's why: it follows.","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-bold","target":"43","response":"The answer is: **43**","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-boxed","target":"43","response":"The answer is: \\boxed{43}.","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-dollar-boxed-text","target":"43","response":"The answer is: $\\boxed{\\text{43}}$","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-texttt","target":"43","response":"The answer is: \\texttt{43}","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-upper","target":"43","response":"The answer is: 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-bracketed","target":"43","response":"The answer is: [43]","upstream_prediction":"[43]","upstream_correct":true}
+{"id":"object_properties-0000-question-mark","target":"43","response":"The answer is: 43?","upstream_prediction":"43?","upstream_correct":true}
+{"id":"object_properties-0000-no-quotes","target":"43","response":"The answer is: 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-no-space-commas","target":"43","response":"The answer is: 43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-bare","target":"43","response":"43","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-bare-with-reasoning","target":"43","response":"43\n\nReasoning: because.","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-lowercase-prefix","target":"43","response":"the answer is: 43","upstream_prediction":"the answer is: 43","upstream_correct":false}
+{"id":"object_properties-0000-wrong","target":"43","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"object_properties-0000-trailing-dots-2","target":"43","response":"The answer is: 43..","upstream_prediction":"43","upstream_correct":true}
+{"id":"object_properties-0000-trailing-dots-3","target":"43","response":"The answer is: 43...","upstream_prediction":"43.","upstream_correct":true}
+{"id":"object_properties-0000-float-form","target":"43","response":"The answer is: 43.0","upstream_prediction":"43.0","upstream_correct":true}
+{"id":"object_properties-0000-approx","target":"43","response":"The answer is: approximately 43","upstream_prediction":"approximately 43","upstream_correct":false}
+{"id":"object_properties-0000-near","target":"43","response":"The answer is: 43.0000001","upstream_prediction":"43.0000001","upstream_correct":false}
+{"id":"object_properties-0000-thousands","target":"43","response":"The answer is: +43","upstream_prediction":"+43","upstream_correct":true}
+{"id":"sarc_triples-0000-prefix-colon","target":"1,1,0","response":"Reasoning.\nThe answer is: 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-prefix-space","target":"1,1,0","response":"The answer is 1,1,0.","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-final-space","target":"1,1,0","response":"The final answer is 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-final-colon","target":"1,1,0","response":"So. The final answer is: 1,1,0.","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-two-prefixes","target":"1,1,0","response":"The answer is: maybe\nThe final answer is 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-prefix-then-why","target":"1,1,0","response":"The answer is: 1,1,0\nHere's why: it follows.","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-bold","target":"1,1,0","response":"The answer is: **1,1,0**","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-boxed","target":"1,1,0","response":"The answer is: \\boxed{1,1,0}.","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-dollar-boxed-text","target":"1,1,0","response":"The answer is: $\\boxed{\\text{1,1,0}}$","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-texttt","target":"1,1,0","response":"The answer is: \\texttt{1,1,0}","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-upper","target":"1,1,0","response":"The answer is: 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-bracketed","target":"1,1,0","response":"The answer is: [1,1,0]","upstream_prediction":"[1,1,0]","upstream_correct":true}
+{"id":"sarc_triples-0000-question-mark","target":"1,1,0","response":"The answer is: 1,1,0?","upstream_prediction":"1,1,0?","upstream_correct":true}
+{"id":"sarc_triples-0000-no-quotes","target":"1,1,0","response":"The answer is: 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-no-space-commas","target":"1,1,0","response":"The answer is: 1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-bare","target":"1,1,0","response":"1,1,0","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-bare-with-reasoning","target":"1,1,0","response":"1,1,0\n\nReasoning: because.","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-lowercase-prefix","target":"1,1,0","response":"the answer is: 1,1,0","upstream_prediction":"the answer is: 1,1,0","upstream_correct":false}
+{"id":"sarc_triples-0000-wrong","target":"1,1,0","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"sarc_triples-0000-trailing-dots-2","target":"1,1,0","response":"The answer is: 1,1,0..","upstream_prediction":"1,1,0","upstream_correct":true}
+{"id":"sarc_triples-0000-trailing-dots-3","target":"1,1,0","response":"The answer is: 1,1,0...","upstream_prediction":"1,1,0.","upstream_correct":false}
+{"id":"shuffled_objects-0000-prefix-colon","target":"(F)","response":"Reasoning.\nThe answer is: (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-prefix-space","target":"(F)","response":"The answer is (F).","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-final-space","target":"(F)","response":"The final answer is (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-final-colon","target":"(F)","response":"So. The final answer is: (F).","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-two-prefixes","target":"(F)","response":"The answer is: maybe\nThe final answer is (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-prefix-then-why","target":"(F)","response":"The answer is: (F)\nHere's why: it follows.","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-bold","target":"(F)","response":"The answer is: **(F)**","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-boxed","target":"(F)","response":"The answer is: \\boxed{(F)}.","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-dollar-boxed-text","target":"(F)","response":"The answer is: $\\boxed{\\text{(F)}}$","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-texttt","target":"(F)","response":"The answer is: \\texttt{(F)}","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-upper","target":"(F)","response":"The answer is: (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-bracketed","target":"(F)","response":"The answer is: [(F)]","upstream_prediction":"[(f)]","upstream_correct":false}
+{"id":"shuffled_objects-0000-question-mark","target":"(F)","response":"The answer is: (F)?","upstream_prediction":"(f)?","upstream_correct":false}
+{"id":"shuffled_objects-0000-no-quotes","target":"(F)","response":"The answer is: (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-no-space-commas","target":"(F)","response":"The answer is: (F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-bare","target":"(F)","response":"(F)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-bare-with-reasoning","target":"(F)","response":"(F)\n\nReasoning: because.","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-lowercase-prefix","target":"(F)","response":"the answer is: (F)","upstream_prediction":"the answer is: (f)","upstream_correct":false}
+{"id":"shuffled_objects-0000-wrong","target":"(F)","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"shuffled_objects-0000-trailing-dots-2","target":"(F)","response":"The answer is: (F)..","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-trailing-dots-3","target":"(F)","response":"The answer is: (F)...","upstream_prediction":"(f).","upstream_correct":false}
+{"id":"shuffled_objects-0000-letter-only","target":"(F)","response":"The answer is: F","upstream_prediction":"f","upstream_correct":true}
+{"id":"shuffled_objects-0000-letter-lower-paren","target":"(F)","response":"The answer is: (f)","upstream_prediction":"(f)","upstream_correct":true}
+{"id":"shuffled_objects-0000-letter-with-text","target":"(F)","response":"The answer is: (F) the option","upstream_prediction":"(f) the option","upstream_correct":false}
+{"id":"spatial_reasoning-0000-prefix-colon","target":"southern black widow","response":"Reasoning.\nThe answer is: southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-prefix-space","target":"southern black widow","response":"The answer is southern black widow.","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-final-space","target":"southern black widow","response":"The final answer is southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-final-colon","target":"southern black widow","response":"So. The final answer is: southern black widow.","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-two-prefixes","target":"southern black widow","response":"The answer is: maybe\nThe final answer is southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-prefix-then-why","target":"southern black widow","response":"The answer is: southern black widow\nHere's why: it follows.","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-bold","target":"southern black widow","response":"The answer is: **southern black widow**","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-boxed","target":"southern black widow","response":"The answer is: \\boxed{southern black widow}.","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-dollar-boxed-text","target":"southern black widow","response":"The answer is: $\\boxed{\\text{southern black widow}}$","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-texttt","target":"southern black widow","response":"The answer is: \\texttt{southern black widow}","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-upper","target":"southern black widow","response":"The answer is: SOUTHERN BLACK WIDOW","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-bracketed","target":"southern black widow","response":"The answer is: [southern black widow]","upstream_prediction":"[southern black widow]","upstream_correct":true}
+{"id":"spatial_reasoning-0000-question-mark","target":"southern black widow","response":"The answer is: southern black widow?","upstream_prediction":"southern black widow?","upstream_correct":true}
+{"id":"spatial_reasoning-0000-no-quotes","target":"southern black widow","response":"The answer is: southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-no-space-commas","target":"southern black widow","response":"The answer is: southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-bare","target":"southern black widow","response":"southern black widow","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-bare-with-reasoning","target":"southern black widow","response":"southern black widow\n\nReasoning: because.","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-lowercase-prefix","target":"southern black widow","response":"the answer is: southern black widow","upstream_prediction":"the answer is: southern black widow","upstream_correct":false}
+{"id":"spatial_reasoning-0000-wrong","target":"southern black widow","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"spatial_reasoning-0000-trailing-dots-2","target":"southern black widow","response":"The answer is: southern black widow..","upstream_prediction":"southern black widow","upstream_correct":true}
+{"id":"spatial_reasoning-0000-trailing-dots-3","target":"southern black widow","response":"The answer is: southern black widow...","upstream_prediction":"southern black widow.","upstream_correct":false}
+{"id":"sportqa-0000-prefix-colon","target":"A, A, A","response":"Reasoning.\nThe answer is: A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-prefix-space","target":"A, A, A","response":"The answer is A, A, A.","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-final-space","target":"A, A, A","response":"The final answer is A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-final-colon","target":"A, A, A","response":"So. The final answer is: A, A, A.","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-two-prefixes","target":"A, A, A","response":"The answer is: maybe\nThe final answer is A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-prefix-then-why","target":"A, A, A","response":"The answer is: A, A, A\nHere's why: it follows.","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-bold","target":"A, A, A","response":"The answer is: **A, A, A**","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-boxed","target":"A, A, A","response":"The answer is: \\boxed{A, A, A}.","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-dollar-boxed-text","target":"A, A, A","response":"The answer is: $\\boxed{\\text{A, A, A}}$","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-texttt","target":"A, A, A","response":"The answer is: \\texttt{A, A, A}","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-upper","target":"A, A, A","response":"The answer is: A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-bracketed","target":"A, A, A","response":"The answer is: [A, A, A]","upstream_prediction":"[a,a,a]","upstream_correct":true}
+{"id":"sportqa-0000-question-mark","target":"A, A, A","response":"The answer is: A, A, A?","upstream_prediction":"a,a,a?","upstream_correct":true}
+{"id":"sportqa-0000-no-quotes","target":"A, A, A","response":"The answer is: A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-no-space-commas","target":"A, A, A","response":"The answer is: A,A,A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-bare","target":"A, A, A","response":"A, A, A","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-bare-with-reasoning","target":"A, A, A","response":"A, A, A\n\nReasoning: because.","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-lowercase-prefix","target":"A, A, A","response":"the answer is: A, A, A","upstream_prediction":"the answer is: a,a,a","upstream_correct":false}
+{"id":"sportqa-0000-wrong","target":"A, A, A","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"sportqa-0000-trailing-dots-2","target":"A, A, A","response":"The answer is: A, A, A..","upstream_prediction":"a,a,a","upstream_correct":true}
+{"id":"sportqa-0000-trailing-dots-3","target":"A, A, A","response":"The answer is: A, A, A...","upstream_prediction":"a,a,a.","upstream_correct":false}
+{"id":"temporal_sequence-0000-prefix-colon","target":"150, 2","response":"Reasoning.\nThe answer is: 150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-prefix-space","target":"150, 2","response":"The answer is 150, 2.","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-final-space","target":"150, 2","response":"The final answer is 150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-final-colon","target":"150, 2","response":"So. The final answer is: 150, 2.","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-two-prefixes","target":"150, 2","response":"The answer is: maybe\nThe final answer is 150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-prefix-then-why","target":"150, 2","response":"The answer is: 150, 2\nHere's why: it follows.","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-bold","target":"150, 2","response":"The answer is: **150, 2**","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-boxed","target":"150, 2","response":"The answer is: \\boxed{150, 2}.","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-dollar-boxed-text","target":"150, 2","response":"The answer is: $\\boxed{\\text{150, 2}}$","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-texttt","target":"150, 2","response":"The answer is: \\texttt{150, 2}","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-upper","target":"150, 2","response":"The answer is: 150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-bracketed","target":"150, 2","response":"The answer is: [150, 2]","upstream_prediction":"[150,2]","upstream_correct":true}
+{"id":"temporal_sequence-0000-question-mark","target":"150, 2","response":"The answer is: 150, 2?","upstream_prediction":"150,2?","upstream_correct":true}
+{"id":"temporal_sequence-0000-no-quotes","target":"150, 2","response":"The answer is: 150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-no-space-commas","target":"150, 2","response":"The answer is: 150,2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-bare","target":"150, 2","response":"150, 2","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-bare-with-reasoning","target":"150, 2","response":"150, 2\n\nReasoning: because.","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-lowercase-prefix","target":"150, 2","response":"the answer is: 150, 2","upstream_prediction":"the answer is: 150,2","upstream_correct":false}
+{"id":"temporal_sequence-0000-wrong","target":"150, 2","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"temporal_sequence-0000-trailing-dots-2","target":"150, 2","response":"The answer is: 150, 2..","upstream_prediction":"150,2","upstream_correct":true}
+{"id":"temporal_sequence-0000-trailing-dots-3","target":"150, 2","response":"The answer is: 150, 2...","upstream_prediction":"150,2.","upstream_correct":false}
+{"id":"time_arithmetic-0000-prefix-colon","target":"[emma, lily]","response":"Reasoning.\nThe answer is: [emma, lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-prefix-space","target":"[emma, lily]","response":"The answer is [emma, lily].","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-final-space","target":"[emma, lily]","response":"The final answer is [emma, lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-final-colon","target":"[emma, lily]","response":"So. The final answer is: [emma, lily].","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-two-prefixes","target":"[emma, lily]","response":"The answer is: maybe\nThe final answer is [emma, lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-prefix-then-why","target":"[emma, lily]","response":"The answer is: [emma, lily]\nHere's why: it follows.","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-bold","target":"[emma, lily]","response":"The answer is: **[emma, lily]**","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-boxed","target":"[emma, lily]","response":"The answer is: \\boxed{[emma, lily]}.","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-dollar-boxed-text","target":"[emma, lily]","response":"The answer is: $\\boxed{\\text{[emma, lily]}}$","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-texttt","target":"[emma, lily]","response":"The answer is: \\texttt{[emma, lily]}","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-upper","target":"[emma, lily]","response":"The answer is: [EMMA, LILY]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-bracketed","target":"[emma, lily]","response":"The answer is: [[emma, lily]]","upstream_prediction":"[[emma,lily]]","upstream_correct":true}
+{"id":"time_arithmetic-0000-question-mark","target":"[emma, lily]","response":"The answer is: [emma, lily]?","upstream_prediction":"[emma,lily]?","upstream_correct":true}
+{"id":"time_arithmetic-0000-no-quotes","target":"[emma, lily]","response":"The answer is: [emma, lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-no-space-commas","target":"[emma, lily]","response":"The answer is: [emma,lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-bare","target":"[emma, lily]","response":"[emma, lily]","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-bare-with-reasoning","target":"[emma, lily]","response":"[emma, lily]\n\nReasoning: because.","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-lowercase-prefix","target":"[emma, lily]","response":"the answer is: [emma, lily]","upstream_prediction":"the answer is: [emma,lily]","upstream_correct":false}
+{"id":"time_arithmetic-0000-wrong","target":"[emma, lily]","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"time_arithmetic-0000-trailing-dots-2","target":"[emma, lily]","response":"The answer is: [emma, lily]..","upstream_prediction":"[emma,lily]","upstream_correct":true}
+{"id":"time_arithmetic-0000-trailing-dots-3","target":"[emma, lily]","response":"The answer is: [emma, lily]...","upstream_prediction":"[emma,lily].","upstream_correct":false}
+{"id":"web_of_lies-0000-prefix-colon","target":"no, no, no","response":"Reasoning.\nThe answer is: no, no, no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-prefix-space","target":"no, no, no","response":"The answer is no, no, no.","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-final-space","target":"no, no, no","response":"The final answer is no, no, no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-final-colon","target":"no, no, no","response":"So. The final answer is: no, no, no.","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-two-prefixes","target":"no, no, no","response":"The answer is: maybe\nThe final answer is no, no, no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-prefix-then-why","target":"no, no, no","response":"The answer is: no, no, no\nHere's why: it follows.","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-bold","target":"no, no, no","response":"The answer is: **no, no, no**","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-boxed","target":"no, no, no","response":"The answer is: \\boxed{no, no, no}.","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-dollar-boxed-text","target":"no, no, no","response":"The answer is: $\\boxed{\\text{no, no, no}}$","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-texttt","target":"no, no, no","response":"The answer is: \\texttt{no, no, no}","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-upper","target":"no, no, no","response":"The answer is: NO, NO, NO","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-bracketed","target":"no, no, no","response":"The answer is: [no, no, no]","upstream_prediction":"[no,no,no]","upstream_correct":true}
+{"id":"web_of_lies-0000-question-mark","target":"no, no, no","response":"The answer is: no, no, no?","upstream_prediction":"no,no,no?","upstream_correct":true}
+{"id":"web_of_lies-0000-no-quotes","target":"no, no, no","response":"The answer is: no, no, no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-no-space-commas","target":"no, no, no","response":"The answer is: no,no,no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-bare","target":"no, no, no","response":"no, no, no","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-bare-with-reasoning","target":"no, no, no","response":"no, no, no\n\nReasoning: because.","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-lowercase-prefix","target":"no, no, no","response":"the answer is: no, no, no","upstream_prediction":"the answer is: no,no,no","upstream_correct":false}
+{"id":"web_of_lies-0000-wrong","target":"no, no, no","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"web_of_lies-0000-trailing-dots-2","target":"no, no, no","response":"The answer is: no, no, no..","upstream_prediction":"no,no,no","upstream_correct":true}
+{"id":"web_of_lies-0000-trailing-dots-3","target":"no, no, no","response":"The answer is: no, no, no...","upstream_prediction":"no,no,no.","upstream_correct":false}
+{"id":"word_sorting-0000-prefix-colon","target":"2","response":"Reasoning.\nThe answer is: 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-prefix-space","target":"2","response":"The answer is 2.","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-final-space","target":"2","response":"The final answer is 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-final-colon","target":"2","response":"So. The final answer is: 2.","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-two-prefixes","target":"2","response":"The answer is: maybe\nThe final answer is 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-prefix-then-why","target":"2","response":"The answer is: 2\nHere's why: it follows.","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-bold","target":"2","response":"The answer is: **2**","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-boxed","target":"2","response":"The answer is: \\boxed{2}.","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-dollar-boxed-text","target":"2","response":"The answer is: $\\boxed{\\text{2}}$","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-texttt","target":"2","response":"The answer is: \\texttt{2}","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-upper","target":"2","response":"The answer is: 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-bracketed","target":"2","response":"The answer is: [2]","upstream_prediction":"[2]","upstream_correct":true}
+{"id":"word_sorting-0000-question-mark","target":"2","response":"The answer is: 2?","upstream_prediction":"2?","upstream_correct":true}
+{"id":"word_sorting-0000-no-quotes","target":"2","response":"The answer is: 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-no-space-commas","target":"2","response":"The answer is: 2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-bare","target":"2","response":"2","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-bare-with-reasoning","target":"2","response":"2\n\nReasoning: because.","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-lowercase-prefix","target":"2","response":"the answer is: 2","upstream_prediction":"the answer is: 2","upstream_correct":false}
+{"id":"word_sorting-0000-wrong","target":"2","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"word_sorting-0000-trailing-dots-2","target":"2","response":"The answer is: 2..","upstream_prediction":"2","upstream_correct":true}
+{"id":"word_sorting-0000-trailing-dots-3","target":"2","response":"The answer is: 2...","upstream_prediction":"2.","upstream_correct":true}
+{"id":"word_sorting-0000-float-form","target":"2","response":"The answer is: 2.0","upstream_prediction":"2.0","upstream_correct":true}
+{"id":"word_sorting-0000-approx","target":"2","response":"The answer is: approximately 2","upstream_prediction":"approximately 2","upstream_correct":false}
+{"id":"word_sorting-0000-near","target":"2","response":"The answer is: 2.0000001","upstream_prediction":"2.0000001","upstream_correct":false}
+{"id":"word_sorting-0000-thousands","target":"2","response":"The answer is: +2","upstream_prediction":"+2","upstream_correct":true}
+{"id":"zebra_puzzles-0000-prefix-colon","target":"6","response":"Reasoning.\nThe answer is: 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-prefix-space","target":"6","response":"The answer is 6.","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-final-space","target":"6","response":"The final answer is 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-final-colon","target":"6","response":"So. The final answer is: 6.","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-two-prefixes","target":"6","response":"The answer is: maybe\nThe final answer is 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-prefix-then-why","target":"6","response":"The answer is: 6\nHere's why: it follows.","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-bold","target":"6","response":"The answer is: **6**","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-boxed","target":"6","response":"The answer is: \\boxed{6}.","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-dollar-boxed-text","target":"6","response":"The answer is: $\\boxed{\\text{6}}$","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-texttt","target":"6","response":"The answer is: \\texttt{6}","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-upper","target":"6","response":"The answer is: 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-bracketed","target":"6","response":"The answer is: [6]","upstream_prediction":"[6]","upstream_correct":true}
+{"id":"zebra_puzzles-0000-question-mark","target":"6","response":"The answer is: 6?","upstream_prediction":"6?","upstream_correct":true}
+{"id":"zebra_puzzles-0000-no-quotes","target":"6","response":"The answer is: 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-no-space-commas","target":"6","response":"The answer is: 6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-bare","target":"6","response":"6","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-bare-with-reasoning","target":"6","response":"6\n\nReasoning: because.","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-lowercase-prefix","target":"6","response":"the answer is: 6","upstream_prediction":"the answer is: 6","upstream_correct":false}
+{"id":"zebra_puzzles-0000-wrong","target":"6","response":"The answer is: zzz","upstream_prediction":"zzz","upstream_correct":false}
+{"id":"zebra_puzzles-0000-trailing-dots-2","target":"6","response":"The answer is: 6..","upstream_prediction":"6","upstream_correct":true}
+{"id":"zebra_puzzles-0000-trailing-dots-3","target":"6","response":"The answer is: 6...","upstream_prediction":"6.","upstream_correct":true}
+{"id":"zebra_puzzles-0000-float-form","target":"6","response":"The answer is: 6.0","upstream_prediction":"6.0","upstream_correct":true}
+{"id":"zebra_puzzles-0000-approx","target":"6","response":"The answer is: approximately 6","upstream_prediction":"approximately 6","upstream_correct":false}
+{"id":"zebra_puzzles-0000-near","target":"6","response":"The answer is: 6.0000001","upstream_prediction":"6.0000001","upstream_correct":false}
+{"id":"zebra_puzzles-0000-thousands","target":"6","response":"The answer is: +6","upstream_prediction":"+6","upstream_correct":true}
+{"id":"boolean_expressions-0000-empty","target":"(E)","response":"","upstream_prediction":"","upstream_correct":false}
+{"id":"boolean_expressions-0000-refusal","target":"(E)","response":"I cannot answer this.","upstream_prediction":"i cannot answer this","upstream_correct":false}
+{"id":"boolean_expressions-0000-nan","target":"(E)","response":"The answer is: nan","upstream_prediction":"nan","upstream_correct":false}
+{"id":"boolean_expressions-0000-inf","target":"(E)","response":"The answer is: inf","upstream_prediction":"inf","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-nan-gold","target":"nan","response":"The answer is: nan","upstream_prediction":"nan","upstream_correct":true}
+{"id":"multistep_arithmetic-0000-huge-number","target":"-52","response_spec":[["The answer is: ",1],["1",1000000]],"upstream_prediction":{"len":1000000},"upstream_correct":false}
+{"id":"multistep_arithmetic-0000-prefix-flood","target":"-52","response_spec":[["The answer is: ",100000]],"upstream_prediction":"","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-final-prefix-flood","target":"-52","response_spec":[["The final answer is ",100000]],"upstream_prediction":"the final answer is","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-boxed-flood","target":"-52","response_spec":[["The answer is: ",1],["boxed{",100000],["}",1]],"upstream_prediction":"","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-newline-flood","target":"-52","response_spec":[["The answer is: x",1],["\n",1000000]],"upstream_prediction":"x","upstream_correct":false}
+{"id":"multistep_arithmetic-0000-dot-flood","target":"-52","response_spec":[["The answer is: 1",1],[".",1000000]],"upstream_prediction":{"len":999999},"upstream_correct":false}
+{"id":"multistep_arithmetic-0000-space-flood","target":"-52","response_spec":[[" ",1000000],["The answer is: 1",1]],"upstream_prediction":"1","upstream_correct":false}

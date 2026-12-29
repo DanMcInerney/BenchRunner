@@ -1,0 +1,303 @@
+name: CI
+
+# Budget: every job finishes inside one minute, so a pull request has its answer in about that long. The jobs run in
+# parallel; a test marked `slow` (code execution, simulator processes, CLI subprocesses) is left out of them and runs
+# with a plain `pytest` on a developer machine, or here on request: Actions -> CI -> Run workflow -> "slow".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      slow:
+        description: Also run the tests marked slow (takes several minutes)
+        type: boolean
+        default: false
+
+# A newer push to a pull request replaces the run in progress; every commit on main is checked to the end.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: echo "JOB_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check lockfile
+        run: uv lock --check
+
+      - name: Lint
+        run: uvx ruff check . .agents/skills/add-benchmark
+
+      - name: Build and verify core wheel in isolated venv
+        run: |
+          scratch=$(mktemp -d)
+          uv build --out-dir "$scratch/dist"
+          uv venv --python 3.12 "$scratch/core"
+          uv pip install --python "$scratch/core/bin/python" "$scratch"/dist/*.whl
+          "$scratch/core/bin/python" .agents/skills/add-benchmark/scripts/sync_catalog.py --check
+          "$scratch/core/bin/benchrunner" list --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" ingest planted --data "$scratch/data"
+          test -f "$scratch/data/planted/RELIABILITY.md"
+          test -f "$scratch/data/planted/reliability.json"
+          "$scratch/core/bin/benchrunner" info planted --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" check planted --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" save "$scratch/suite.yaml" "planted" --limit 6 --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" run "$scratch/suite.yaml" --solver uninformed --tag before --out-dir "$scratch/runs" --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" run "$scratch/suite.yaml" --solver first --tag after --out-dir "$scratch/runs" --data "$scratch/data"
+          "$scratch/core/bin/benchrunner" compare "$scratch/runs/before" "$scratch/runs/after" --diff --data "$scratch/data"
+
+      - name: Report time against the one-minute budget
+        if: always()
+        run: |
+          elapsed=$(( $(date +%s) - JOB_STARTED ))
+          echo "job took ${elapsed}s"
+          if [ "$elapsed" -gt 60 ]; then echo "::warning title=CI budget::package took ${elapsed}s; the budget is 60s"; fi
+
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "JOB_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install core dependencies, scorer libs, and pytest
+        run: uv sync --locked --no-dev --extra scorers && uv pip install pytest pytest-xdist
+
+      - name: Verify live macOS Seatbelt sandbox and Darwin telemetry
+        run: |
+          uv run --no-sync python -c '
+          import os, subprocess, sys, tempfile
+          from pathlib import Path
+          from benchrunner import parallelism
+          from benchrunner.sandbox import ExecutionRoot, clean_env, isolate_command
+
+          # 1. Verify live Darwin sysctlbyname memory, RSS, and pressure telemetry.
+          mem = list(parallelism._memory())
+          assert mem and mem[0][0] > 0 and mem[0][1] >= mem[0][0], f"bad darwin _memory(): {mem}"
+          assert parallelism._self_rss_bytes() > 0, "darwin _self_rss_bytes() must be positive"
+          assert parallelism._stalled("memory") >= 0.0
+
+          # 2. Verify live Seatbelt sandbox-exec blocks network, blocks reads of data_root/key.jsonl,
+          #    blocks writes outside ExecutionRoot, and allows normal execution inside ExecutionRoot.
+          with tempfile.TemporaryDirectory() as td:
+              base = Path(td).resolve()
+              fake_data = base / "bench_data"
+              fake_data.mkdir()
+              secret_key = fake_data / "key.jsonl"
+              secret_key.write_text("{\"id\":\"secret\"}\n", encoding="utf-8")
+              outside_file = base / "outside.txt"
+              os.environ["BENCHRUNNER_DATA_DIR"] = str(fake_data)
+
+              root = ExecutionRoot.create(base / "roots", prefix="ci-mac")
+              try:
+                  probe = f"""
+          import os, socket, sys
+          from pathlib import Path
+          # Allowed: write inside root.scratch
+          (Path(os.environ["TMPDIR"]) / "ok.txt").write_text("ok")
+          # Blocked: outbound network
+          try:
+              s = socket.create_connection(("1.1.1.1", 80), timeout=1)
+              s.close()
+              sys.exit("FAIL: network was allowed")
+          except OSError:
+              pass
+          # Blocked: read data_root/key.jsonl
+          try:
+              Path({str(secret_key)!r}).read_text()
+              sys.exit("FAIL: key.jsonl read was allowed")
+          except PermissionError:
+              pass
+          # Blocked: write outside ExecutionRoot
+          try:
+              Path({str(outside_file)!r}).write_text("escape")
+              sys.exit("FAIL: outside write was allowed")
+          except PermissionError:
+              pass
+          print("MACOS_SEATBELT_OK")
+          """
+                  cmd = isolate_command([sys.executable, "-c", probe], root=root)
+                  res = subprocess.run(cmd, env=clean_env(root), capture_output=True, text=True, timeout=15)
+                  assert res.returncode == 0 and "MACOS_SEATBELT_OK" in res.stdout, (res.returncode, res.stdout, res.stderr)
+              finally:
+                  root.cleanup()
+          print("Live macOS hardware verification PASSED:", mem)
+          '
+
+      - name: Run macOS portability, sandbox, and core harness tests
+        env:
+          BENCHRUNNER_DATA_DIR: ${{ runner.temp }}/clean-data
+        run: |
+          uv run --no-sync pytest -ra --tb=short -m "not slow" \
+            tests/test_world_class_architecture.py \
+            tests/test_frankenstein_suites_and_resilience.py \
+            tests/test_adaptive_parallelism.py \
+            tests/test_server_and_cli.py \
+            tests/test_standalone.py
+
+      - name: Report time against the one-minute budget
+        if: always()
+        run: |
+          elapsed=$(( $(date +%s) - JOB_STARTED ))
+          echo "job took ${elapsed}s"
+          if [ "$elapsed" -gt 60 ]; then echo "::warning title=CI budget::macos took ${elapsed}s; the budget is 60s"; fi
+
+  tests:
+    name: tests (${{ matrix.group }})
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.slow && 30 || 3 }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # Each group must fit the budget on its own. A new `tests/test_upstream_fidelity_*.py` or `tests/test_batch*.py`
+        # is picked up by its glob; any other new test file is added to `harness` (or to a new group once that is full).
+        # Test files that need simulator extras or ingested data are in no group: they run locally.
+        include:
+          - group: harness
+            paths: >-
+              tests/test_world_class_architecture.py
+              tests/test_frankenstein_suites_and_resilience.py
+              tests/test_scoring_elegance.py
+              tests/test_adaptive_parallelism.py
+              tests/test_parallel_elegance.py
+              tests/test_suite_cli_elegance.py
+              tests/test_standalone.py
+              tests/test_integrity_regressions.py
+              tests/test_server_and_cli.py
+              tests/test_pool_and_concurrency.py
+              tests/test_universal_architecture_e2e.py
+              tests/test_comparison_integrity.py
+              tests/test_native.py
+              tests/test_frozen_grading.py
+              tests/test_portfolio_stats.py
+              tests/test_curation_and_diagnostics.py
+              tests/test_closed_contract.py
+              tests/test_metric_references.py
+              tests/test_trial_fairness.py
+              tests/test_release_polish.py
+              tests/test_roles_and_declarative.py
+              tests/test_swe_verification.py
+              tests/test_resources_and_fsm.py
+              tests/test_engine_and_integration.py
+              tests/test_browser_driver.py
+              tests/test_artifact_store.py
+              tests/test_docker_lifecycle.py
+              tests/test_operational_contracts.py
+              tests/test_runner_boundary.py
+              tests/test_trial_context.py
+          - group: adapters
+            paths: tests/test_batch*.py tests/test_benchmark_conformance_e2e.py
+          - group: fidelity a-i
+            paths: tests/test_upstream_fidelity_[a-i]*.py
+          - group: fidelity j-z
+            paths: tests/test_upstream_fidelity_[j-z]*.py
+    steps:
+      - run: echo "JOB_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      # The `scorers` extra holds the libraries upstream evaluators import (sympy, nltk, tree-sitter, ...): without
+      # them an adapter refuses to grade rather than approximate, so the scoring tests need them. Simulators stay out.
+      - name: Install core dependencies, upstream scorer libraries and test tools
+        run: uv sync --locked --no-dev --extra scorers && uv pip install pytest pytest-xdist
+
+      - name: Install episode engines for the full suite
+        if: inputs.slow
+        run: |
+          command -v bwrap || sudo apt-get install -y bubblewrap
+          uv run --no-sync python -m benchrunner.native setup tau2 clembench social sotopia workbench
+
+      # No ingested data: a test that quietly needs some shows up here. `-n auto` comes from `addopts`.
+      - name: Run tests (clean data dir)
+        env:
+          BENCHRUNNER_DATA_DIR: ${{ runner.temp }}/clean-data
+          MARKERS: ${{ inputs.slow && 'slow or not slow' || 'not slow' }}
+        run: |
+          echo "$(nproc) cores"
+          uv run --no-sync pytest -ra --tb=short --durations=8 -m "$MARKERS" ${{ matrix.paths }}
+
+      - name: Report time against the one-minute budget
+        if: always() && !inputs.slow
+        run: |
+          elapsed=$(( $(date +%s) - JOB_STARTED ))
+          echo "job took ${elapsed}s"
+          if [ "$elapsed" -gt 60 ]; then echo "::warning title=CI budget::tests (${{ matrix.group }}) took ${elapsed}s; the budget is 60s: mark the slow test or add a group"; fi
+
+  engines:
+    name: upstream (${{ matrix.group || matrix.family }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - family: social
+            paths: tests/test_upstream_fidelity_social.py -k 'calendar or marketplace'
+          - family: sotopia
+            workers: 2
+            paths: tests/test_upstream_fidelity_social.py tests/test_batch4_social.py -k sotopia
+          - family: clembench
+            group: clembench gameplay
+            paths: tests/test_upstream_fidelity_social.py tests/test_batch4_social.py -k '(taboo or strict_privacy) and not simpool'
+          - family: clembench
+            group: clembench workers
+            paths: tests/test_batch4_social.py -k 'taboo and simpool'
+          - family: workbench
+            paths: tests/test_workbench.py tests/test_parallel_elegance.py tests/test_native.py -k 'workbench or worker_isolation'
+          - family: tau2
+            group: tau2 airline
+            paths: tests/test_batch4_agents.py -k tau2_airline
+          - family: tau2
+            group: tau2 telecom
+            paths: tests/test_batch4_agents.py -k tau2_telecom
+          - family: tau2
+            group: tau2 calculators
+            paths: tests/test_upstream_fidelity_tau2.py -k live_calculator
+          - family: alfworld
+            paths: tests/test_upstream_fidelity_alfworld.py -k 'header or inadmissible or episode_grade'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          # Keep wheels built from source (e.g. Fast Downward) separate from the core-only cache.
+          cache-dependency-glob: |
+            uv.lock
+            src/benchrunner/_engines/sources.json
+            src/benchrunner/_engines/${{ matrix.family }}_trial.py
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/benchrunner/runtimes/episodes/downloads
+          key: engines-${{ matrix.family }}-${{ hashFiles('src/benchrunner/_engines/sources.json') }}
+      - name: Exercise pinned engines
+        env:
+          BENCHRUNNER_DATA_DIR: ${{ runner.temp }}/engine-data
+        run: |
+          command -v bwrap || sudo apt-get install -y bubblewrap
+          uv sync --locked --no-dev --extra scorers
+          uv pip install pytest pytest-xdist
+          uv run --no-sync python -m benchrunner.native setup ${{ matrix.family }}
+          if [ "${{ matrix.family }}" = alfworld ]; then
+            uv run --no-sync benchrunner ingest alfworld --fetch
+          fi
+          uv run --no-sync pytest -n ${{ matrix.workers || 0 }} -ra --tb=short --durations=5 ${{ matrix.paths }}

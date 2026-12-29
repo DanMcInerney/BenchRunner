@@ -1,0 +1,135 @@
+[project]
+name = "benchrunner"
+version = "0.1.0"
+description = "Universal parallel benchmark runner: compose custom multi-benchmark suites in YAML/JSON and compare solvers with paired scores, costs, and uncertainty."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Dan McInerney", email = "danhmcinerney@gmail.com" }
+]
+requires-python = ">=3.12"
+keywords = ["benchmark", "evaluation", "llm", "agents", "parallel", "statistics"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pyarrow>=20.0.0",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.2",
+    "scipy>=1.14.0",
+    "typer>=0.29.3",
+]
+
+[project.urls]
+Documentation = "https://github.com/DanMcInerney/BenchRunner#readme"
+Repository = "https://github.com/DanMcInerney/BenchRunner"
+
+[project.optional-dependencies]
+simulators = [
+    "highway-env>=1.12.2",
+    "python-chess>=1.999",
+    "pyvrp>=0.14.1",
+]
+browser = [
+    "playwright>=1.50.0",
+]
+games = [
+    "crafter>=1.8.3",
+    "open-spiel>=2.0.2",
+]
+security = [
+    # The adapter runs AgentDojo's own task suites and pipeline; any other release changes tasks and verdicts.
+    "agentdojo==0.1.35",
+]
+science = [
+    "scienceworld>=1.2.3",
+    "textworld-express==1.1.0",
+]
+robotics = [
+    "dm-control>=1.0.28,<1.0.30",
+    "gymnasium-robotics>=1.4.2",
+    "metaworld>=3.1.2",
+    "mujoco==3.3.0",
+]
+episodes = [
+    "benchrunner[games,security,science]",
+]
+# Libraries the official upstream scorers import. An adapter that reproduces an upstream evaluator uses the same
+# tokenizer, parser or statistics routine upstream does, and refuses to grade without it (sets/_scorer_deps.py).
+scorers = [
+    # math500, olympiadbench: sympy's LaTeX parser as upstream pins it (sympy 1.12 needs the ANTLR 4.11 runtime
+    # and predates mpmath 1.4).
+    "antlr4-python3-runtime==4.11.0",
+    "sympy==1.12",
+    "mpmath==1.3.0",
+    "pylatexenc==2.10",
+    # matharena: upstream's answer parser matches nested braces with the `regex` library (and shares the sympy pins above)
+    "regex>=2026.12.10",
+    # ifeval, ifbench, spider, clembench_taboo
+    "nltk>=3.10.4",
+    "langdetect>=1.0.9",
+    "emoji==2.15.0",  # the emoji table decides ifbench's emoji counts
+    "syllapy>=0.8.0",
+    # harmbench
+    "spacy>=3.8.21",
+    "tokenizers>=0.21.0",
+    # spider
+    "sqlparse>=0.6.1",
+    # humaneval_plus, mbpp_plus, bigcodebench
+    "tree-sitter>=0.27.0",
+    "tree-sitter-python>=0.25.0",
+    # alpacaeval_2: upstream's length-controlled win rate passes arguments scikit-learn 1.10 removed.
+    "scikit-learn>=1.7.2,<1.8",
+    # sotopia
+    "json-repair==0.35.0",
+    "lxml>=6.2.1",
+    # workbench, travelplanner, ds1000, bigcodebench, videogamebench_dos, visualwebarena, online_mind2web
+    "pandas>=2.2.0",
+    "matplotlib>=3.9.0",
+    "pillow>=10.0.0",
+    # visualwebarena: upstream PageImageEvaluator computes image SSIM with skimage.metrics.structural_similarity
+    "scikit-image>=0.24.0",
+]
+
+[project.scripts]
+benchrunner = "benchrunner.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<1.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-xdist>=3.8.0",
+    "ruff>=0.17.6",
+    "benchrunner[simulators,episodes,robotics,scorers]",
+]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/benchrunner/__init__.py" = ["I001"]
+"src/benchrunner/cli.py" = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --basetemp=.pytest_tmp -p no:cacheprovider -n auto --dist loadgroup"
+markers = [
+    "slow: takes more than about half a second on a developer machine (code execution, simulator processes, CLI subprocesses). A plain `pytest` runs these; the CI gate leaves them out with `-m 'not slow'`.",
+]

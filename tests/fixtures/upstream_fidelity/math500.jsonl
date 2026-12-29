@@ -1,0 +1,1055 @@
+{"benchmark": "math500", "upstream_repo": "openai/prm800k", "upstream_commit": "7ecc794703b2877f63226f2477a49b34f9b25163", "scorer_symbol": "prm800k/grading/grader.py::grade_answer", "evidence": "executed", "produced_by": "scripts/run_math500_upstream.py ran the pinned, unmodified prm800k/grading/grader.py::grade_answer (sympy 1.12, pylatexenc 2.10, env -i) on text after the last '# Answer' against math_normalize._strip_string(answer), over every MATH-500 gold, the review's probes, hostile inputs and a sample of OpenAI's released scored-test-samples.jsonl answers (kind released: upstream also equals the released is_correct on each)."}
+{"id": "math500-precalculus-807", "kind": "gold", "answer": "\\left( 3, \\frac{\\pi}{2} \\right)", "ground_truth_answer": "(3,\\frac{\\pi}{2})", "upstream": true}
+{"id": "math500-intermediate_algebra-1994", "kind": "gold", "answer": "p - q", "ground_truth_answer": "p-q", "upstream": true}
+{"id": "math500-algebra-2584", "kind": "gold", "answer": "\\frac{14}{3}", "ground_truth_answer": "\\frac{14}{3}", "upstream": true}
+{"id": "math500-number_theory-572", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-algebra-1349", "kind": "gold", "answer": "\\text{Evelyn}", "ground_truth_answer": "\\text{Evelyn}", "upstream": true}
+{"id": "math500-prealgebra-1622", "kind": "gold", "answer": "42", "ground_truth_answer": "42", "upstream": true}
+{"id": "math500-number_theory-515", "kind": "gold", "answer": "27", "ground_truth_answer": "27", "upstream": true}
+{"id": "math500-precalculus-927", "kind": "gold", "answer": "90^\\circ", "ground_truth_answer": "90", "upstream": true}
+{"id": "math500-algebra-2036", "kind": "gold", "answer": "3\\sqrt{13}", "ground_truth_answer": "3\\sqrt{13}", "upstream": true}
+{"id": "math500-prealgebra-1139", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-number_theory-1032", "kind": "gold", "answer": "2220", "ground_truth_answer": "2220", "upstream": true}
+{"id": "math500-intermediate_algebra-1197", "kind": "gold", "answer": "\\frac{3}{56}", "ground_truth_answer": "\\frac{3}{56}", "upstream": true}
+{"id": "math500-number_theory-737", "kind": "gold", "answer": "284", "ground_truth_answer": "284", "upstream": true}
+{"id": "math500-geometry-248", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-precalculus-1303", "kind": "gold", "answer": "\\sqrt{51}", "ground_truth_answer": "\\sqrt{51}", "upstream": true}
+{"id": "math500-precalculus-990", "kind": "gold", "answer": "6 - 5i", "ground_truth_answer": "6-5i", "upstream": true}
+{"id": "math500-intermediate_algebra-134", "kind": "gold", "answer": "-50", "ground_truth_answer": "-50", "upstream": true}
+{"id": "math500-precalculus-1199", "kind": "gold", "answer": "\\pi", "ground_truth_answer": "\\pi", "upstream": true}
+{"id": "math500-geometry-434", "kind": "gold", "answer": "28", "ground_truth_answer": "28", "upstream": true}
+{"id": "math500-intermediate_algebra-1000", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-1098", "kind": "gold", "answer": "6+9i", "ground_truth_answer": "6+9i", "upstream": true}
+{"id": "math500-intermediate_algebra-607", "kind": "gold", "answer": "13535", "ground_truth_answer": "13535", "upstream": true}
+{"id": "math500-algebra-1837", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-algebra-2193", "kind": "gold", "answer": "x=5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-algebra-2427", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-intermediate_algebra-1388", "kind": "gold", "answer": "1,-2", "ground_truth_answer": "1,-2", "upstream": true}
+{"id": "math500-counting_and_probability-525", "kind": "gold", "answer": "144", "ground_truth_answer": "144", "upstream": true}
+{"id": "math500-prealgebra-1840", "kind": "gold", "answer": "78", "ground_truth_answer": "78", "upstream": true}
+{"id": "math500-precalculus-779", "kind": "gold", "answer": "-2 + 7i", "ground_truth_answer": "-2+7i", "upstream": true}
+{"id": "math500-counting_and_probability-666", "kind": "gold", "answer": "225", "ground_truth_answer": "225", "upstream": true}
+{"id": "math500-number_theory-864", "kind": "gold", "answer": "52_8", "ground_truth_answer": "52_8", "upstream": true}
+{"id": "math500-prealgebra-1302", "kind": "gold", "answer": "11\\sqrt2", "ground_truth_answer": "11\\sqrt{2}", "upstream": true}
+{"id": "math500-counting_and_probability-134", "kind": "gold", "answer": "720", "ground_truth_answer": "720", "upstream": true}
+{"id": "math500-algebra-1072", "kind": "gold", "answer": "\\frac{243}{625}", "ground_truth_answer": "\\frac{243}{625}", "upstream": true}
+{"id": "math500-counting_and_probability-119", "kind": "gold", "answer": "-125", "ground_truth_answer": "-125", "upstream": true}
+{"id": "math500-number_theory-627", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-intermediate_algebra-428", "kind": "gold", "answer": "3, 5, 7", "ground_truth_answer": "3,5,7", "upstream": true}
+{"id": "math500-geometry-967", "kind": "gold", "answer": "72", "ground_truth_answer": "72", "upstream": true}
+{"id": "math500-algebra-24", "kind": "gold", "answer": "2000", "ground_truth_answer": "2000", "upstream": true}
+{"id": "math500-number_theory-45", "kind": "gold", "answer": "23", "ground_truth_answer": "23", "upstream": true}
+{"id": "math500-prealgebra-930", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-geometry-627", "kind": "gold", "answer": "17", "ground_truth_answer": "17", "upstream": true}
+{"id": "math500-algebra-2214", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-1454", "kind": "gold", "answer": "70 \\sqrt{2}", "ground_truth_answer": "70\\sqrt{2}", "upstream": true}
+{"id": "math500-prealgebra-1558", "kind": "gold", "answer": "1.25", "ground_truth_answer": "1.25", "upstream": true}
+{"id": "math500-geometry-178", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-precalculus-285", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-algebra-305", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-algebra-1265", "kind": "gold", "answer": "\\frac{3}{2}", "ground_truth_answer": "\\frac{3}{2}", "upstream": true}
+{"id": "math500-prealgebra-1388", "kind": "gold", "answer": "83", "ground_truth_answer": "83", "upstream": true}
+{"id": "math500-number_theory-1055", "kind": "gold", "answer": "203", "ground_truth_answer": "203", "upstream": true}
+{"id": "math500-intermediate_algebra-1217", "kind": "gold", "answer": "x^5 - x^4 + x^3 - x^2 + x - 1", "ground_truth_answer": "x^5-x^4+x^3-x^2+x-1", "upstream": true}
+{"id": "math500-prealgebra-951", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-precalculus-1105", "kind": "gold", "answer": "-\\frac{\\pi}{6}", "ground_truth_answer": "-\\frac{\\pi}{6}", "upstream": true}
+{"id": "math500-prealgebra-572", "kind": "gold", "answer": "0.15", "ground_truth_answer": "0.15", "upstream": true}
+{"id": "math500-algebra-187", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-769", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-intermediate_algebra-1168", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-algebra-722", "kind": "gold", "answer": "9901", "ground_truth_answer": "9901", "upstream": true}
+{"id": "math500-prealgebra-1247", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-intermediate_algebra-956", "kind": "gold", "answer": "(6,31,-1)", "ground_truth_answer": "(6,31,-1)", "upstream": true}
+{"id": "math500-intermediate_algebra-1247", "kind": "gold", "answer": "-256", "ground_truth_answer": "-256", "upstream": true}
+{"id": "math500-precalculus-675", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-279", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-precalculus-1146", "kind": "gold", "answer": "\\frac{35}{64}", "ground_truth_answer": "\\frac{35}{64}", "upstream": true}
+{"id": "math500-prealgebra-1747", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-algebra-2046", "kind": "gold", "answer": "x^3+3x-6", "ground_truth_answer": "x^3+3x-6", "upstream": true}
+{"id": "math500-prealgebra-1233", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-precalculus-1313", "kind": "gold", "answer": "46", "ground_truth_answer": "46", "upstream": true}
+{"id": "math500-intermediate_algebra-207", "kind": "gold", "answer": "-1", "ground_truth_answer": "-1", "upstream": true}
+{"id": "math500-number_theory-46", "kind": "gold", "answer": "40_9", "ground_truth_answer": "40_9", "upstream": true}
+{"id": "math500-number_theory-516", "kind": "gold", "answer": "2516_8", "ground_truth_answer": "2516_8", "upstream": true}
+{"id": "math500-geometry-456", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-2253", "kind": "gold", "answer": "\\frac{3\\sqrt{3}}{4}", "ground_truth_answer": "\\frac{3\\sqrt{3}}{4}", "upstream": true}
+{"id": "math500-precalculus-24313", "kind": "gold", "answer": "\\cot x", "ground_truth_answer": "\\cotx", "upstream": true}
+{"id": "math500-counting_and_probability-1114", "kind": "gold", "answer": "\\frac{11}{36}", "ground_truth_answer": "\\frac{11}{36}", "upstream": true}
+{"id": "math500-intermediate_algebra-623", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-algebra-1004", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-47", "kind": "gold", "answer": "(-2,1)", "ground_truth_answer": "(-2,1)", "upstream": true}
+{"id": "math500-prealgebra-192", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-1849", "kind": "gold", "answer": "501", "ground_truth_answer": "501", "upstream": true}
+{"id": "math500-algebra-1035", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-2700", "kind": "gold", "answer": "\\frac{3}{2}", "ground_truth_answer": "\\frac{3}{2}", "upstream": true}
+{"id": "math500-intermediate_algebra-2046", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-algebra-893", "kind": "gold", "answer": "-1", "ground_truth_answer": "-1", "upstream": true}
+{"id": "math500-geometry-353", "kind": "gold", "answer": "\\sqrt{5}", "ground_truth_answer": "\\sqrt{5}", "upstream": true}
+{"id": "math500-prealgebra-307", "kind": "gold", "answer": "240", "ground_truth_answer": "240", "upstream": true}
+{"id": "math500-algebra-567", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-algebra-892", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-number_theory-357", "kind": "gold", "answer": "21", "ground_truth_answer": "21", "upstream": true}
+{"id": "math500-prealgebra-1761", "kind": "gold", "answer": "\\frac{3}{2}", "ground_truth_answer": "\\frac{3}{2}", "upstream": true}
+{"id": "math500-algebra-2023", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-counting_and_probability-377", "kind": "gold", "answer": "\\frac{448}{15625}", "ground_truth_answer": "\\frac{448}{15625}", "upstream": true}
+{"id": "math500-algebra-873", "kind": "gold", "answer": "33", "ground_truth_answer": "33", "upstream": true}
+{"id": "math500-prealgebra-1646", "kind": "gold", "answer": "80", "ground_truth_answer": "80", "upstream": true}
+{"id": "math500-precalculus-34", "kind": "gold", "answer": "-4", "ground_truth_answer": "-4", "upstream": true}
+{"id": "math500-intermediate_algebra-662", "kind": "gold", "answer": "1 \\pm \\sqrt{19}", "ground_truth_answer": "1\\pm\\sqrt{19}", "upstream": true}
+{"id": "math500-prealgebra-105", "kind": "gold", "answer": "\\text{east}", "ground_truth_answer": "\\text{east}", "upstream": true}
+{"id": "math500-prealgebra-1924", "kind": "gold", "answer": "2k+2", "ground_truth_answer": "2k+2", "upstream": true}
+{"id": "math500-precalculus-1300", "kind": "gold", "answer": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}-1/3\\2/3\\5/3\\end{pmatrix}", "upstream": true}
+{"id": "math500-geometry-183", "kind": "gold", "answer": "145^\\circ", "ground_truth_answer": "145", "upstream": true}
+{"id": "math500-intermediate_algebra-582", "kind": "gold", "answer": "850", "ground_truth_answer": "850", "upstream": true}
+{"id": "math500-intermediate_algebra-431", "kind": "gold", "answer": "(a+5)(b+2)", "ground_truth_answer": "(a+5)(b+2)", "upstream": true}
+{"id": "math500-intermediate_algebra-558", "kind": "gold", "answer": "(3,4]", "ground_truth_answer": "(3,4]", "upstream": true}
+{"id": "math500-intermediate_algebra-362", "kind": "gold", "answer": "40", "ground_truth_answer": "40", "upstream": true}
+{"id": "math500-prealgebra-1804", "kind": "gold", "answer": "29", "ground_truth_answer": "29", "upstream": true}
+{"id": "math500-intermediate_algebra-515", "kind": "gold", "answer": "\\frac43", "ground_truth_answer": "\\frac{4}{3}", "upstream": true}
+{"id": "math500-number_theory-914", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-intermediate_algebra-894", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-precalculus-44", "kind": "gold", "answer": "120^\\circ", "ground_truth_answer": "120", "upstream": true}
+{"id": "math500-intermediate_algebra-345", "kind": "gold", "answer": "504", "ground_truth_answer": "504", "upstream": true}
+{"id": "math500-counting_and_probability-23957", "kind": "gold", "answer": "210", "ground_truth_answer": "210", "upstream": true}
+{"id": "math500-algebra-2058", "kind": "gold", "answer": "13", "ground_truth_answer": "13", "upstream": true}
+{"id": "math500-algebra-2593", "kind": "gold", "answer": "8000", "ground_truth_answer": "8000", "upstream": true}
+{"id": "math500-intermediate_algebra-1898", "kind": "gold", "answer": "-5", "ground_truth_answer": "-5", "upstream": true}
+{"id": "math500-counting_and_probability-1060", "kind": "gold", "answer": "1260", "ground_truth_answer": "1260", "upstream": true}
+{"id": "math500-algebra-2157", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-algebra-2251", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-intermediate_algebra-232", "kind": "gold", "answer": "81", "ground_truth_answer": "81", "upstream": true}
+{"id": "math500-prealgebra-1733", "kind": "gold", "answer": "-9", "ground_truth_answer": "-9", "upstream": true}
+{"id": "math500-intermediate_algebra-128", "kind": "gold", "answer": "\\text{even}", "ground_truth_answer": "\\text{even}", "upstream": true}
+{"id": "math500-prealgebra-505", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-algebra-1332", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-geometry-283", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-algebra-972", "kind": "gold", "answer": "\\frac{11}{2}", "ground_truth_answer": "\\frac{11}{2}", "upstream": true}
+{"id": "math500-algebra-2232", "kind": "gold", "answer": "-3", "ground_truth_answer": "-3", "upstream": true}
+{"id": "math500-intermediate_algebra-1063", "kind": "gold", "answer": "1+274i", "ground_truth_answer": "1+274i", "upstream": true}
+{"id": "math500-number_theory-847", "kind": "gold", "answer": "4210_{5}", "ground_truth_answer": "4210_{5}", "upstream": true}
+{"id": "math500-algebra-661", "kind": "gold", "answer": "36", "ground_truth_answer": "36", "upstream": true}
+{"id": "math500-geometry-1140", "kind": "gold", "answer": "\\frac{3840}{289}", "ground_truth_answer": "\\frac{3840}{289}", "upstream": true}
+{"id": "math500-number_theory-753", "kind": "gold", "answer": "13", "ground_truth_answer": "13", "upstream": true}
+{"id": "math500-algebra-246", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-prealgebra-1686", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-prealgebra-1807", "kind": "gold", "answer": "120", "ground_truth_answer": "120", "upstream": true}
+{"id": "math500-intermediate_algebra-1126", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-prealgebra-1297", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-intermediate_algebra-2022", "kind": "gold", "answer": "64", "ground_truth_answer": "64", "upstream": true}
+{"id": "math500-number_theory-1257", "kind": "gold", "answer": "204_5", "ground_truth_answer": "204_5", "upstream": true}
+{"id": "math500-counting_and_probability-430", "kind": "gold", "answer": "\\frac{1}{3}", "ground_truth_answer": "\\frac{1}{3}", "upstream": true}
+{"id": "math500-intermediate_algebra-1151", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-number_theory-156", "kind": "gold", "answer": "13", "ground_truth_answer": "13", "upstream": true}
+{"id": "math500-number_theory-612", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-counting_and_probability-159", "kind": "gold", "answer": "28800", "ground_truth_answer": "28800", "upstream": true}
+{"id": "math500-precalculus-477", "kind": "gold", "answer": "3 \\sqrt{5}", "ground_truth_answer": "3\\sqrt{5}", "upstream": true}
+{"id": "math500-precalculus-43", "kind": "gold", "answer": "(15,-29)", "ground_truth_answer": "(15,-29)", "upstream": true}
+{"id": "math500-intermediate_algebra-1408", "kind": "gold", "answer": "-2", "ground_truth_answer": "-2", "upstream": true}
+{"id": "math500-algebra-1519", "kind": "gold", "answer": "\\frac{\\sqrt{3}}{3}", "ground_truth_answer": "\\frac{\\sqrt{3}}{3}", "upstream": true}
+{"id": "math500-intermediate_algebra-966", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-algebra-988", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-number_theory-931", "kind": "gold", "answer": "49", "ground_truth_answer": "49", "upstream": true}
+{"id": "math500-intermediate_algebra-964", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-precalculus-986", "kind": "gold", "answer": "144", "ground_truth_answer": "144", "upstream": true}
+{"id": "math500-geometry-172", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-counting_and_probability-230", "kind": "gold", "answer": "\\frac{2}{21}", "ground_truth_answer": "\\frac{2}{21}", "upstream": true}
+{"id": "math500-geometry-880", "kind": "gold", "answer": "2\\sqrt{113}", "ground_truth_answer": "2\\sqrt{113}", "upstream": true}
+{"id": "math500-counting_and_probability-803", "kind": "gold", "answer": "\\frac{1}{4}", "ground_truth_answer": "\\frac{1}{4}", "upstream": true}
+{"id": "math500-precalculus-117", "kind": "gold", "answer": "30^\\circ", "ground_truth_answer": "30", "upstream": true}
+{"id": "math500-intermediate_algebra-1410", "kind": "gold", "answer": "\\frac65", "ground_truth_answer": "\\frac{6}{5}", "upstream": true}
+{"id": "math500-algebra-2570", "kind": "gold", "answer": "2107", "ground_truth_answer": "2107", "upstream": true}
+{"id": "math500-algebra-621", "kind": "gold", "answer": "3.21", "ground_truth_answer": "3.21", "upstream": true}
+{"id": "math500-number_theory-521", "kind": "gold", "answer": "18", "ground_truth_answer": "18", "upstream": true}
+{"id": "math500-algebra-1255", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-prealgebra-1655", "kind": "gold", "answer": "\\dfrac{17}{50}", "ground_truth_answer": "\\frac{17}{50}", "upstream": true}
+{"id": "math500-algebra-2517", "kind": "gold", "answer": "-\\frac{35}{9}", "ground_truth_answer": "-\\frac{35}{9}", "upstream": true}
+{"id": "math500-precalculus-697", "kind": "gold", "answer": "-\\sqrt{3}", "ground_truth_answer": "-\\sqrt{3}", "upstream": true}
+{"id": "math500-prealgebra-1356", "kind": "gold", "answer": "\\frac{4}{9}", "ground_truth_answer": "\\frac{4}{9}", "upstream": true}
+{"id": "math500-prealgebra-1003", "kind": "gold", "answer": "\\frac{270}7\\text{ degrees}", "ground_truth_answer": "\\frac{270}7", "upstream": true}
+{"id": "math500-algebra-478", "kind": "gold", "answer": "65", "ground_truth_answer": "65", "upstream": true}
+{"id": "math500-counting_and_probability-181", "kind": "gold", "answer": "19", "ground_truth_answer": "19", "upstream": true}
+{"id": "math500-geometry-802", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-algebra-297", "kind": "gold", "answer": "1736", "ground_truth_answer": "1736", "upstream": true}
+{"id": "math500-prealgebra-1272", "kind": "gold", "answer": "\\frac{13}{15}", "ground_truth_answer": "\\frac{13}{15}", "upstream": true}
+{"id": "math500-algebra-841", "kind": "gold", "answer": "350", "ground_truth_answer": "350", "upstream": true}
+{"id": "math500-algebra-686", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-algebra-351", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-991", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-number_theory-598", "kind": "gold", "answer": ".0000672", "ground_truth_answer": "0.0000672", "upstream": true}
+{"id": "math500-geometry-65", "kind": "gold", "answer": "30^\\circ", "ground_truth_answer": "30", "upstream": true}
+{"id": "math500-prealgebra-1113", "kind": "gold", "answer": "60", "ground_truth_answer": "60", "upstream": true}
+{"id": "math500-precalculus-659", "kind": "gold", "answer": "5x - 7y + 11z + 4 = 0", "ground_truth_answer": "5x-7y+11z+4=0", "upstream": true}
+{"id": "math500-prealgebra-1908", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-1275", "kind": "gold", "answer": "\\frac{\\sqrt{3}}{3}", "ground_truth_answer": "\\frac{\\sqrt{3}}{3}", "upstream": true}
+{"id": "math500-prealgebra-1922", "kind": "gold", "answer": "1251", "ground_truth_answer": "1251", "upstream": true}
+{"id": "math500-algebra-1082", "kind": "gold", "answer": "23", "ground_truth_answer": "23", "upstream": true}
+{"id": "math500-intermediate_algebra-183", "kind": "gold", "answer": "(2,\\infty)", "ground_truth_answer": "(2,\\infty)", "upstream": true}
+{"id": "math500-algebra-1214", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-number_theory-978", "kind": "gold", "answer": "7", "ground_truth_answer": "7", "upstream": true}
+{"id": "math500-algebra-2199", "kind": "gold", "answer": "7", "ground_truth_answer": "7", "upstream": true}
+{"id": "math500-algebra-733", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-geometry-702", "kind": "gold", "answer": "160", "ground_truth_answer": "160", "upstream": true}
+{"id": "math500-counting_and_probability-51", "kind": "gold", "answer": "\\frac{13}{18}", "ground_truth_answer": "\\frac{13}{18}", "upstream": true}
+{"id": "math500-algebra-109", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-geometry-221", "kind": "gold", "answer": "30", "ground_truth_answer": "30", "upstream": true}
+{"id": "math500-intermediate_algebra-1422", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-2196", "kind": "gold", "answer": "\\frac{1}{4}", "ground_truth_answer": "\\frac{1}{4}", "upstream": true}
+{"id": "math500-intermediate_algebra-591", "kind": "gold", "answer": "24", "ground_truth_answer": "24", "upstream": true}
+{"id": "math500-algebra-1937", "kind": "gold", "answer": "1600", "ground_truth_answer": "1600", "upstream": true}
+{"id": "math500-number_theory-838", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-counting_and_probability-508", "kind": "gold", "answer": "10,\\!080", "ground_truth_answer": "10,080", "upstream": true}
+{"id": "math500-prealgebra-1907", "kind": "gold", "answer": "17", "ground_truth_answer": "17", "upstream": true}
+{"id": "math500-prealgebra-2086", "kind": "gold", "answer": "40", "ground_truth_answer": "40", "upstream": true}
+{"id": "math500-number_theory-149", "kind": "gold", "answer": "66", "ground_truth_answer": "66", "upstream": true}
+{"id": "math500-algebra-291", "kind": "gold", "answer": "\\frac{2}{3}", "ground_truth_answer": "\\frac{2}{3}", "upstream": true}
+{"id": "math500-intermediate_algebra-1555", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-intermediate_algebra-1510", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-precalculus-263", "kind": "gold", "answer": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}-2\\-14\\-7\\end{pmatrix}", "upstream": true}
+{"id": "math500-precalculus-541", "kind": "gold", "answer": "\\left( \\frac{3}{2}, -13 \\right)", "ground_truth_answer": "(\\frac{3}{2},-13)", "upstream": true}
+{"id": "math500-counting_and_probability-389", "kind": "gold", "answer": "28", "ground_truth_answer": "28", "upstream": true}
+{"id": "math500-number_theory-1201", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-number_theory-234", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-prealgebra-378", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-prealgebra-1555", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-algebra-2102", "kind": "gold", "answer": "56", "ground_truth_answer": "56", "upstream": true}
+{"id": "math500-intermediate_algebra-102", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-counting_and_probability-765", "kind": "gold", "answer": "110", "ground_truth_answer": "110", "upstream": true}
+{"id": "math500-algebra-907", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-prealgebra-1436", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-number_theory-417", "kind": "gold", "answer": "11,\\! 111,\\! 111,\\! 100", "ground_truth_answer": "11,111,111,100", "upstream": true}
+{"id": "math500-algebra-864", "kind": "gold", "answer": "(-1,6)", "ground_truth_answer": "(-1,6)", "upstream": true}
+{"id": "math500-counting_and_probability-282", "kind": "gold", "answer": "\\frac{1}{2}", "ground_truth_answer": "\\frac{1}{2}", "upstream": true}
+{"id": "math500-prealgebra-1961", "kind": "gold", "answer": "\\frac{16}{27}", "ground_truth_answer": "\\frac{16}{27}", "upstream": true}
+{"id": "math500-number_theory-89", "kind": "gold", "answer": "900", "ground_truth_answer": "900", "upstream": true}
+{"id": "math500-geometry-547", "kind": "gold", "answer": "54", "ground_truth_answer": "54", "upstream": true}
+{"id": "math500-number_theory-183", "kind": "gold", "answer": "14", "ground_truth_answer": "14", "upstream": true}
+{"id": "math500-precalculus-190", "kind": "gold", "answer": "\\frac{9}{256}", "ground_truth_answer": "\\frac{9}{256}", "upstream": true}
+{"id": "math500-algebra-2159", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-counting_and_probability-71", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-precalculus-819", "kind": "gold", "answer": "\\text{(C)}", "ground_truth_answer": "\\text{(C)}", "upstream": true}
+{"id": "math500-precalculus-1056", "kind": "gold", "answer": "288 \\pi", "ground_truth_answer": "288\\pi", "upstream": true}
+{"id": "math500-prealgebra-2057", "kind": "gold", "answer": "90", "ground_truth_answer": "90", "upstream": true}
+{"id": "math500-intermediate_algebra-986", "kind": "gold", "answer": "\\frac{16}{5}", "ground_truth_answer": "\\frac{16}{5}", "upstream": true}
+{"id": "math500-algebra-1578", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-intermediate_algebra-1354", "kind": "gold", "answer": "\\frac{1997}{2}", "ground_truth_answer": "\\frac{1997}{2}", "upstream": true}
+{"id": "math500-precalculus-441", "kind": "gold", "answer": "30^\\circ", "ground_truth_answer": "30", "upstream": true}
+{"id": "math500-intermediate_algebra-1837", "kind": "gold", "answer": "34", "ground_truth_answer": "34", "upstream": true}
+{"id": "math500-prealgebra-153", "kind": "gold", "answer": "\\frac 59", "ground_truth_answer": "\\frac{5}{9}", "upstream": true}
+{"id": "math500-precalculus-989", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-intermediate_algebra-337", "kind": "gold", "answer": "22", "ground_truth_answer": "22", "upstream": true}
+{"id": "math500-algebra-975", "kind": "gold", "answer": "-4", "ground_truth_answer": "-4", "upstream": true}
+{"id": "math500-geometry-229", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-prealgebra-874", "kind": "gold", "answer": "116", "ground_truth_answer": "116", "upstream": true}
+{"id": "math500-algebra-1143", "kind": "gold", "answer": "17", "ground_truth_answer": "17", "upstream": true}
+{"id": "math500-algebra-2626", "kind": "gold", "answer": "\\$32,\\!348", "ground_truth_answer": "32,348", "upstream": true}
+{"id": "math500-geometry-254", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-prealgebra-1251", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-intermediate_algebra-1210", "kind": "gold", "answer": "-13x+3", "ground_truth_answer": "-13x+3", "upstream": true}
+{"id": "math500-algebra-1787", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-intermediate_algebra-1123", "kind": "gold", "answer": "\\frac{10}{11}", "ground_truth_answer": "\\frac{10}{11}", "upstream": true}
+{"id": "math500-precalculus-920", "kind": "gold", "answer": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}-1&0\\0&-1\\end{pmatrix}", "upstream": true}
+{"id": "math500-number_theory-1065", "kind": "gold", "answer": "17", "ground_truth_answer": "17", "upstream": true}
+{"id": "math500-algebra-1934", "kind": "gold", "answer": "13", "ground_truth_answer": "13", "upstream": true}
+{"id": "math500-counting_and_probability-894", "kind": "gold", "answer": "540", "ground_truth_answer": "540", "upstream": true}
+{"id": "math500-algebra-2064", "kind": "gold", "answer": "81", "ground_truth_answer": "81", "upstream": true}
+{"id": "math500-prealgebra-1458", "kind": "gold", "answer": "\\frac{1}{8}", "ground_truth_answer": "\\frac{1}{8}", "upstream": true}
+{"id": "math500-counting_and_probability-1009", "kind": "gold", "answer": "28", "ground_truth_answer": "28", "upstream": true}
+{"id": "math500-precalculus-452", "kind": "gold", "answer": "\\text{(E)}", "ground_truth_answer": "\\text{(E)}", "upstream": true}
+{"id": "math500-prealgebra-1995", "kind": "gold", "answer": "\\frac{8}{21}", "ground_truth_answer": "\\frac{8}{21}", "upstream": true}
+{"id": "math500-geometry-473", "kind": "gold", "answer": "864 \\mbox{ inches}^2", "ground_truth_answer": "864\\mbox{inches}^2", "upstream": true}
+{"id": "math500-algebra-694", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-intermediate_algebra-149", "kind": "gold", "answer": "22", "ground_truth_answer": "22", "upstream": true}
+{"id": "math500-precalculus-580", "kind": "gold", "answer": "120^\\circ", "ground_truth_answer": "120", "upstream": true}
+{"id": "math500-geometry-347", "kind": "gold", "answer": "76^\\circ", "ground_truth_answer": "76", "upstream": true}
+{"id": "math500-prealgebra-1317", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-geometry-483", "kind": "gold", "answer": "15", "ground_truth_answer": "15", "upstream": true}
+{"id": "math500-geometry-826", "kind": "gold", "answer": "1\\frac{4}{5}", "ground_truth_answer": "1\\frac{4}{5}", "upstream": true}
+{"id": "math500-algebra-524", "kind": "gold", "answer": "4005", "ground_truth_answer": "4005", "upstream": true}
+{"id": "math500-prealgebra-1742", "kind": "gold", "answer": "\\dfrac{33}{100}", "ground_truth_answer": "\\frac{33}{100}", "upstream": true}
+{"id": "math500-geometry-226", "kind": "gold", "answer": "180^\\circ", "ground_truth_answer": "180", "upstream": true}
+{"id": "math500-number_theory-466", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-counting_and_probability-913", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-algebra-2551", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-number_theory-634", "kind": "gold", "answer": "333", "ground_truth_answer": "333", "upstream": true}
+{"id": "math500-number_theory-533", "kind": "gold", "answer": "1030", "ground_truth_answer": "1030", "upstream": true}
+{"id": "math500-prealgebra-993", "kind": "gold", "answer": "1250", "ground_truth_answer": "1250", "upstream": true}
+{"id": "math500-geometry-686", "kind": "gold", "answer": "18+2\\pi", "ground_truth_answer": "18+2\\pi", "upstream": true}
+{"id": "math500-algebra-346", "kind": "gold", "answer": "7", "ground_truth_answer": "7", "upstream": true}
+{"id": "math500-algebra-1282", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-prealgebra-1834", "kind": "gold", "answer": "\\sqrt{53}", "ground_truth_answer": "\\sqrt{53}", "upstream": true}
+{"id": "math500-number_theory-691", "kind": "gold", "answer": "255", "ground_truth_answer": "255", "upstream": true}
+{"id": "math500-prealgebra-1512", "kind": "gold", "answer": "7\\pi", "ground_truth_answer": "7\\pi", "upstream": true}
+{"id": "math500-number_theory-1287", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-prealgebra-260", "kind": "gold", "answer": "36^\\circ", "ground_truth_answer": "36", "upstream": true}
+{"id": "math500-algebra-1184", "kind": "gold", "answer": "129", "ground_truth_answer": "129", "upstream": true}
+{"id": "math500-prealgebra-1787", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-precalculus-768", "kind": "gold", "answer": "3 \\pm 2 \\sqrt{2}", "ground_truth_answer": "3\\pm2\\sqrt{2}", "upstream": true}
+{"id": "math500-intermediate_algebra-1411", "kind": "gold", "answer": "440", "ground_truth_answer": "440", "upstream": true}
+{"id": "math500-intermediate_algebra-960", "kind": "gold", "answer": "\\frac{17}{21}", "ground_truth_answer": "\\frac{17}{21}", "upstream": true}
+{"id": "math500-number_theory-631", "kind": "gold", "answer": "36", "ground_truth_answer": "36", "upstream": true}
+{"id": "math500-precalculus-1172", "kind": "gold", "answer": "7", "ground_truth_answer": "7", "upstream": true}
+{"id": "math500-intermediate_algebra-1300", "kind": "gold", "answer": "16", "ground_truth_answer": "16", "upstream": true}
+{"id": "math500-algebra-634", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-counting_and_probability-25149", "kind": "gold", "answer": "63", "ground_truth_answer": "63", "upstream": true}
+{"id": "math500-intermediate_algebra-90", "kind": "gold", "answer": "898", "ground_truth_answer": "898", "upstream": true}
+{"id": "math500-algebra-2486", "kind": "gold", "answer": "\\left(\\frac{3}{5},\\frac{8}{3}\\right]", "ground_truth_answer": "(\\frac{3}{5},\\frac{8}{3}]", "upstream": true}
+{"id": "math500-number_theory-488", "kind": "gold", "answer": "58", "ground_truth_answer": "58", "upstream": true}
+{"id": "math500-precalculus-1201", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-intermediate_algebra-754", "kind": "gold", "answer": "\\text{(B)}", "ground_truth_answer": "\\text{(B)}", "upstream": true}
+{"id": "math500-number_theory-1172", "kind": "gold", "answer": "103", "ground_truth_answer": "103", "upstream": true}
+{"id": "math500-precalculus-881", "kind": "gold", "answer": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}-18\\-49\\96\\end{pmatrix}", "upstream": true}
+{"id": "math500-geometry-1097", "kind": "gold", "answer": "63", "ground_truth_answer": "63", "upstream": true}
+{"id": "math500-counting_and_probability-339", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-prealgebra-1044", "kind": "gold", "answer": "5.4 \\text{ cents}", "ground_truth_answer": "5.4", "upstream": true}
+{"id": "math500-prealgebra-465", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-geometry-965", "kind": "gold", "answer": "28", "ground_truth_answer": "28", "upstream": true}
+{"id": "math500-intermediate_algebra-446", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-algebra-2257", "kind": "gold", "answer": "\\frac9{19}", "ground_truth_answer": "\\frac{9}{19}", "upstream": true}
+{"id": "math500-intermediate_algebra-1544", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-precalculus-695", "kind": "gold", "answer": "(-\\infty, 0]", "ground_truth_answer": "(-\\infty,0]", "upstream": true}
+{"id": "math500-geometry-711", "kind": "gold", "answer": "1+2\\sqrt{3}", "ground_truth_answer": "1+2\\sqrt{3}", "upstream": true}
+{"id": "math500-number_theory-203", "kind": "gold", "answer": "14", "ground_truth_answer": "14", "upstream": true}
+{"id": "math500-algebra-1842", "kind": "gold", "answer": "49", "ground_truth_answer": "49", "upstream": true}
+{"id": "math500-number_theory-911", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-intermediate_algebra-1714", "kind": "gold", "answer": "(5,\\infty)", "ground_truth_answer": "(5,\\infty)", "upstream": true}
+{"id": "math500-prealgebra-1423", "kind": "gold", "answer": "12\\pi", "ground_truth_answer": "12\\pi", "upstream": true}
+{"id": "math500-geometry-1108", "kind": "gold", "answer": "(2,4)", "ground_truth_answer": "(2,4)", "upstream": true}
+{"id": "math500-algebra-791", "kind": "gold", "answer": "41", "ground_truth_answer": "41", "upstream": true}
+{"id": "math500-algebra-276", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-intermediate_algebra-2152", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-algebra-2735", "kind": "gold", "answer": "\\frac{11+9a}{20}", "ground_truth_answer": "\\frac{11+9a}{20}", "upstream": true}
+{"id": "math500-algebra-425", "kind": "gold", "answer": "-128", "ground_truth_answer": "-128", "upstream": true}
+{"id": "math500-geometry-947", "kind": "gold", "answer": "-\\frac{24}{25}", "ground_truth_answer": "-\\frac{24}{25}", "upstream": true}
+{"id": "math500-prealgebra-954", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-algebra-1936", "kind": "gold", "answer": "-1", "ground_truth_answer": "-1", "upstream": true}
+{"id": "math500-counting_and_probability-870", "kind": "gold", "answer": "\\frac{1}{3}", "ground_truth_answer": "\\frac{1}{3}", "upstream": true}
+{"id": "math500-geometry-465", "kind": "gold", "answer": "120", "ground_truth_answer": "120", "upstream": true}
+{"id": "math500-geometry-73", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-precalculus-742", "kind": "gold", "answer": "\\frac{9}{100}", "ground_truth_answer": "\\frac{9}{100}", "upstream": true}
+{"id": "math500-intermediate_algebra-117", "kind": "gold", "answer": "15", "ground_truth_answer": "15", "upstream": true}
+{"id": "math500-algebra-2176", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-prealgebra-1973", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-counting_and_probability-216", "kind": "gold", "answer": "1940", "ground_truth_answer": "1940", "upstream": true}
+{"id": "math500-algebra-509", "kind": "gold", "answer": "\\frac{13}{6}", "ground_truth_answer": "\\frac{13}{6}", "upstream": true}
+{"id": "math500-intermediate_algebra-190", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-776", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-1457", "kind": "gold", "answer": "-120", "ground_truth_answer": "-120", "upstream": true}
+{"id": "math500-number_theory-483", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-algebra-2592", "kind": "gold", "answer": "26000", "ground_truth_answer": "26000", "upstream": true}
+{"id": "math500-prealgebra-1730", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-number_theory-368", "kind": "gold", "answer": "4343_6", "ground_truth_answer": "4343_6", "upstream": true}
+{"id": "math500-intermediate_algebra-1566", "kind": "gold", "answer": "2k", "ground_truth_answer": "2k", "upstream": true}
+{"id": "math500-precalculus-801", "kind": "gold", "answer": "55^\\circ", "ground_truth_answer": "55", "upstream": true}
+{"id": "math500-algebra-858", "kind": "gold", "answer": "-2", "ground_truth_answer": "-2", "upstream": true}
+{"id": "math500-prealgebra-1238", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-counting_and_probability-737", "kind": "gold", "answer": "58,500", "ground_truth_answer": "58,500", "upstream": true}
+{"id": "math500-intermediate_algebra-1572", "kind": "gold", "answer": "5", "ground_truth_answer": "5", "upstream": true}
+{"id": "math500-algebra-1529", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-algebra-1338", "kind": "gold", "answer": "66", "ground_truth_answer": "66", "upstream": true}
+{"id": "math500-algebra-1547", "kind": "gold", "answer": "6r^2-4r-24", "ground_truth_answer": "6r^2-4r-24", "upstream": true}
+{"id": "math500-counting_and_probability-116", "kind": "gold", "answer": "4495", "ground_truth_answer": "4495", "upstream": true}
+{"id": "math500-counting_and_probability-238", "kind": "gold", "answer": "10080", "ground_truth_answer": "10080", "upstream": true}
+{"id": "math500-number_theory-686", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-precalculus-826", "kind": "gold", "answer": "\\frac{1}{16}", "ground_truth_answer": "\\frac{1}{16}", "upstream": true}
+{"id": "math500-precalculus-1281", "kind": "gold", "answer": "11 \\sqrt{5} + 11", "ground_truth_answer": "11\\sqrt{5}+11", "upstream": true}
+{"id": "math500-counting_and_probability-1014", "kind": "gold", "answer": "480", "ground_truth_answer": "480", "upstream": true}
+{"id": "math500-algebra-529", "kind": "gold", "answer": "81", "ground_truth_answer": "81", "upstream": true}
+{"id": "math500-intermediate_algebra-1166", "kind": "gold", "answer": "100", "ground_truth_answer": "100", "upstream": true}
+{"id": "math500-algebra-1078", "kind": "gold", "answer": "(-\\sqrt{3}, \\sqrt{3})", "ground_truth_answer": "(-\\sqrt{3},\\sqrt{3})", "upstream": true}
+{"id": "math500-prealgebra-1353", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-860", "kind": "gold", "answer": "\\text{ellipse}", "ground_truth_answer": "\\text{ellipse}", "upstream": true}
+{"id": "math500-intermediate_algebra-1407", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-precalculus-96", "kind": "gold", "answer": "\\frac{7}{4}", "ground_truth_answer": "\\frac{7}{4}", "upstream": true}
+{"id": "math500-intermediate_algebra-1405", "kind": "gold", "answer": "16 \\sqrt{3}", "ground_truth_answer": "16\\sqrt{3}", "upstream": true}
+{"id": "math500-counting_and_probability-14", "kind": "gold", "answer": "\\frac14", "ground_truth_answer": "\\frac{1}{4}", "upstream": true}
+{"id": "math500-algebra-251", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-690", "kind": "gold", "answer": "(1,-16,-4,43)", "ground_truth_answer": "(1,-16,-4,43)", "upstream": true}
+{"id": "math500-number_theory-820", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-number_theory-109", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-algebra-1199", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-geometry-106", "kind": "gold", "answer": "31", "ground_truth_answer": "31", "upstream": true}
+{"id": "math500-prealgebra-1187", "kind": "gold", "answer": "21", "ground_truth_answer": "21", "upstream": true}
+{"id": "math500-precalculus-1289", "kind": "gold", "answer": "-41", "ground_truth_answer": "-41", "upstream": true}
+{"id": "math500-intermediate_algebra-955", "kind": "gold", "answer": "17", "ground_truth_answer": "17", "upstream": true}
+{"id": "math500-geometry-846", "kind": "gold", "answer": "90^\\circ", "ground_truth_answer": "90", "upstream": true}
+{"id": "math500-algebra-2264", "kind": "gold", "answer": "1+2i", "ground_truth_answer": "1+2i", "upstream": true}
+{"id": "math500-algebra-1303", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-number_theory-427", "kind": "gold", "answer": "25", "ground_truth_answer": "25", "upstream": true}
+{"id": "math500-geometry-538", "kind": "gold", "answer": "(8,-2)", "ground_truth_answer": "(8,-2)", "upstream": true}
+{"id": "math500-number_theory-1185", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-prealgebra-1743", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-prealgebra-1865", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-intermediate_algebra-1992", "kind": "gold", "answer": "(0,9) \\cup (9,36)", "ground_truth_answer": "(0,9)\\cup(9,36)", "upstream": true}
+{"id": "math500-counting_and_probability-188", "kind": "gold", "answer": "\\frac{1}{2}", "ground_truth_answer": "\\frac{1}{2}", "upstream": true}
+{"id": "math500-intermediate_algebra-1111", "kind": "gold", "answer": "\\frac{20000}{\\pi}", "ground_truth_answer": "\\frac{20000}{\\pi}", "upstream": true}
+{"id": "math500-algebra-101", "kind": "gold", "answer": "x \\in [-2,7]", "ground_truth_answer": "x\\in[-2,7]", "upstream": true}
+{"id": "math500-prealgebra-1298", "kind": "gold", "answer": "15x - 80", "ground_truth_answer": "15x-80", "upstream": true}
+{"id": "math500-prealgebra-2066", "kind": "gold", "answer": "22", "ground_truth_answer": "22", "upstream": true}
+{"id": "math500-algebra-170", "kind": "gold", "answer": "11", "ground_truth_answer": "11", "upstream": true}
+{"id": "math500-algebra-849", "kind": "gold", "answer": "18", "ground_truth_answer": "18", "upstream": true}
+{"id": "math500-algebra-1031", "kind": "gold", "answer": "\\frac{11}{2}", "ground_truth_answer": "\\frac{11}{2}", "upstream": true}
+{"id": "math500-geometry-795", "kind": "gold", "answer": "\\frac{\\sqrt{21}}{5}", "ground_truth_answer": "\\frac{\\sqrt{21}}{5}", "upstream": true}
+{"id": "math500-algebra-853", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-algebra-2277", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-precalculus-902", "kind": "gold", "answer": "\\sqrt{66}", "ground_truth_answer": "\\sqrt{66}", "upstream": true}
+{"id": "math500-algebra-518", "kind": "gold", "answer": "\\frac 34", "ground_truth_answer": "\\frac{3}{4}", "upstream": true}
+{"id": "math500-intermediate_algebra-1791", "kind": "gold", "answer": "-\\frac{3}{8}", "ground_truth_answer": "-\\frac{3}{8}", "upstream": true}
+{"id": "math500-algebra-114", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-prealgebra-631", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-prealgebra-977", "kind": "gold", "answer": "23", "ground_truth_answer": "23", "upstream": true}
+{"id": "math500-prealgebra-1991", "kind": "gold", "answer": "\\text{Navin}", "ground_truth_answer": "\\text{Navin}", "upstream": true}
+{"id": "math500-prealgebra-1784", "kind": "gold", "answer": "326.5", "ground_truth_answer": "326.5", "upstream": true}
+{"id": "math500-geometry-817", "kind": "gold", "answer": "\\frac{14}{3}", "ground_truth_answer": "\\frac{14}{3}", "upstream": true}
+{"id": "math500-intermediate_algebra-1806", "kind": "gold", "answer": "\\frac{13}{4}", "ground_truth_answer": "\\frac{13}{4}", "upstream": true}
+{"id": "math500-precalculus-1291", "kind": "gold", "answer": "1 - 12i", "ground_truth_answer": "1-12i", "upstream": true}
+{"id": "math500-number_theory-928", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-counting_and_probability-761", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-prealgebra-1572", "kind": "gold", "answer": "60", "ground_truth_answer": "60", "upstream": true}
+{"id": "math500-number_theory-132", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-algebra-1960", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-precalculus-398", "kind": "gold", "answer": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}1/5\\-18/5\\end{pmatrix}", "upstream": true}
+{"id": "math500-intermediate_algebra-1797", "kind": "gold", "answer": "2 \\sqrt{5}", "ground_truth_answer": "2\\sqrt{5}", "upstream": true}
+{"id": "math500-prealgebra-65", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-prealgebra-1227", "kind": "gold", "answer": "60", "ground_truth_answer": "60", "upstream": true}
+{"id": "math500-intermediate_algebra-2146", "kind": "gold", "answer": "406", "ground_truth_answer": "406", "upstream": true}
+{"id": "math500-algebra-2680", "kind": "gold", "answer": "5r^5", "ground_truth_answer": "5r^5", "upstream": true}
+{"id": "math500-algebra-2391", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-number_theory-769", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-precalculus-681", "kind": "gold", "answer": "\\frac{1}{8}", "ground_truth_answer": "\\frac{1}{8}", "upstream": true}
+{"id": "math500-algebra-776", "kind": "gold", "answer": "-2", "ground_truth_answer": "-2", "upstream": true}
+{"id": "math500-algebra-1796", "kind": "gold", "answer": "2\\sqrt{5}", "ground_truth_answer": "2\\sqrt{5}", "upstream": true}
+{"id": "math500-precalculus-145", "kind": "gold", "answer": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}-7\\16\\5\\end{pmatrix}", "upstream": true}
+{"id": "math500-precalculus-625", "kind": "gold", "answer": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}", "ground_truth_answer": "\\begin{pmatrix}16/49\\48/49\\24/49\\end{pmatrix}", "upstream": true}
+{"id": "math500-precalculus-1202", "kind": "gold", "answer": "27", "ground_truth_answer": "27", "upstream": true}
+{"id": "math500-intermediate_algebra-2015", "kind": "gold", "answer": "\\{1\\pm\\sqrt{5},-2\\}", "ground_truth_answer": "\\{1\\pm\\sqrt{5},-2\\}", "upstream": true}
+{"id": "math500-number_theory-1002", "kind": "gold", "answer": "1440", "ground_truth_answer": "1440", "upstream": true}
+{"id": "math500-algebra-1339", "kind": "gold", "answer": "600", "ground_truth_answer": "600", "upstream": true}
+{"id": "math500-precalculus-1133", "kind": "gold", "answer": "3R^2", "ground_truth_answer": "3R^2", "upstream": true}
+{"id": "math500-geometry-843", "kind": "gold", "answer": "6\\sqrt{2}", "ground_truth_answer": "6\\sqrt{2}", "upstream": true}
+{"id": "math500-algebra-2743", "kind": "gold", "answer": "29", "ground_truth_answer": "29", "upstream": true}
+{"id": "math500-intermediate_algebra-121", "kind": "gold", "answer": "64", "ground_truth_answer": "64", "upstream": true}
+{"id": "math500-intermediate_algebra-1014", "kind": "gold", "answer": "50", "ground_truth_answer": "50", "upstream": true}
+{"id": "math500-prealgebra-2019", "kind": "gold", "answer": "4.5", "ground_truth_answer": "4.5", "upstream": true}
+{"id": "math500-precalculus-499", "kind": "gold", "answer": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]", "ground_truth_answer": "[\\frac{\\pi^2}{8},\\frac{5\\pi^2}{4}]", "upstream": true}
+{"id": "math500-intermediate_algebra-1462", "kind": "gold", "answer": "331", "ground_truth_answer": "331", "upstream": true}
+{"id": "math500-number_theory-410", "kind": "gold", "answer": ".35625", "ground_truth_answer": "0.35625", "upstream": true}
+{"id": "math500-prealgebra-1640", "kind": "gold", "answer": "32", "ground_truth_answer": "32", "upstream": true}
+{"id": "math500-algebra-2043", "kind": "gold", "answer": "(-\\infty, 2) \\cup (3, \\infty)", "ground_truth_answer": "(-\\infty,2)\\cup(3,\\infty)", "upstream": true}
+{"id": "math500-counting_and_probability-10", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-algebra-1553", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-number_theory-255", "kind": "gold", "answer": "4", "ground_truth_answer": "4", "upstream": true}
+{"id": "math500-intermediate_algebra-199", "kind": "gold", "answer": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1", "ground_truth_answer": "x^8+x^7+x^6+x^5+x^4+x^3+x^2+x+1", "upstream": true}
+{"id": "math500-algebra-2080", "kind": "gold", "answer": "14", "ground_truth_answer": "14", "upstream": true}
+{"id": "math500-prealgebra-2037", "kind": "gold", "answer": "550", "ground_truth_answer": "550", "upstream": true}
+{"id": "math500-algebra-1343", "kind": "gold", "answer": "256", "ground_truth_answer": "256", "upstream": true}
+{"id": "math500-algebra-668", "kind": "gold", "answer": "45", "ground_truth_answer": "45", "upstream": true}
+{"id": "math500-counting_and_probability-731", "kind": "gold", "answer": "\\frac{1}{2}", "ground_truth_answer": "\\frac{1}{2}", "upstream": true}
+{"id": "math500-intermediate_algebra-1779", "kind": "gold", "answer": "15", "ground_truth_answer": "15", "upstream": true}
+{"id": "math500-algebra-2430", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-prealgebra-996", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-number_theory-1000", "kind": "gold", "answer": "44", "ground_truth_answer": "44", "upstream": true}
+{"id": "math500-algebra-2789", "kind": "gold", "answer": "47", "ground_truth_answer": "47", "upstream": true}
+{"id": "math500-number_theory-13", "kind": "gold", "answer": "64", "ground_truth_answer": "64", "upstream": true}
+{"id": "math500-number_theory-459", "kind": "gold", "answer": "\\frac{639}{40}", "ground_truth_answer": "\\frac{639}{40}", "upstream": true}
+{"id": "math500-algebra-1814", "kind": "gold", "answer": "143", "ground_truth_answer": "143", "upstream": true}
+{"id": "math500-algebra-2476", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-precalculus-323", "kind": "gold", "answer": "y = 2x + 3", "ground_truth_answer": "2x+3", "upstream": true}
+{"id": "math500-counting_and_probability-190", "kind": "gold", "answer": "6", "ground_truth_answer": "6", "upstream": true}
+{"id": "math500-intermediate_algebra-1102", "kind": "gold", "answer": "-2,1", "ground_truth_answer": "-2,1", "upstream": true}
+{"id": "math500-number_theory-342", "kind": "gold", "answer": "0", "ground_truth_answer": "0", "upstream": true}
+{"id": "math500-prealgebra-805", "kind": "gold", "answer": "41", "ground_truth_answer": "41", "upstream": true}
+{"id": "math500-algebra-2780", "kind": "gold", "answer": "\\$18.90", "ground_truth_answer": "18.90", "upstream": true}
+{"id": "math500-prealgebra-914", "kind": "gold", "answer": "75^\\circ", "ground_truth_answer": "75", "upstream": true}
+{"id": "math500-algebra-824", "kind": "gold", "answer": "12", "ground_truth_answer": "12", "upstream": true}
+{"id": "math500-number_theory-679", "kind": "gold", "answer": "59", "ground_truth_answer": "59", "upstream": true}
+{"id": "math500-algebra-1425", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-834", "kind": "gold", "answer": "9", "ground_truth_answer": "9", "upstream": true}
+{"id": "math500-number_theory-72", "kind": "gold", "answer": "121", "ground_truth_answer": "121", "upstream": true}
+{"id": "math500-precalculus-703", "kind": "gold", "answer": "8 \\pi", "ground_truth_answer": "8\\pi", "upstream": true}
+{"id": "math500-prealgebra-1114", "kind": "gold", "answer": "15\\mbox{ cm}^2", "ground_truth_answer": "15\\mbox{cm}^2", "upstream": true}
+{"id": "math500-algebra-224", "kind": "gold", "answer": "8", "ground_truth_answer": "8", "upstream": true}
+{"id": "math500-algebra-435", "kind": "gold", "answer": "25", "ground_truth_answer": "25", "upstream": true}
+{"id": "math500-intermediate_algebra-158", "kind": "gold", "answer": "27648", "ground_truth_answer": "27648", "upstream": true}
+{"id": "math500-prealgebra-846", "kind": "gold", "answer": "84", "ground_truth_answer": "84", "upstream": true}
+{"id": "math500-algebra-2470", "kind": "gold", "answer": "137 \\frac{1}{2}", "ground_truth_answer": "137\\frac{1}{2}", "upstream": true}
+{"id": "math500-prealgebra-1930", "kind": "gold", "answer": "7", "ground_truth_answer": "7", "upstream": true}
+{"id": "math500-intermediate_algebra-752", "kind": "gold", "answer": "3", "ground_truth_answer": "3", "upstream": true}
+{"id": "math500-counting_and_probability-1003", "kind": "gold", "answer": "29", "ground_truth_answer": "29", "upstream": true}
+{"id": "math500-prealgebra-1252", "kind": "gold", "answer": "200", "ground_truth_answer": "200", "upstream": true}
+{"id": "math500-number_theory-22", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-intermediate_algebra-1279", "kind": "gold", "answer": "\\frac{2}{1005}", "ground_truth_answer": "\\frac{2}{1005}", "upstream": true}
+{"id": "math500-number_theory-1128", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-precalculus-1252", "kind": "gold", "answer": "1", "ground_truth_answer": "1", "upstream": true}
+{"id": "math500-intermediate_algebra-1467", "kind": "gold", "answer": "8n^2 + 4n + 1", "ground_truth_answer": "8n^2+4n+1", "upstream": true}
+{"id": "math500-number_theory-1090", "kind": "gold", "answer": "202", "ground_truth_answer": "202", "upstream": true}
+{"id": "math500-precalculus-1082", "kind": "gold", "answer": "\\frac{8}{15}", "ground_truth_answer": "\\frac{8}{15}", "upstream": true}
+{"id": "math500-intermediate_algebra-101", "kind": "gold", "answer": "10", "ground_truth_answer": "10", "upstream": true}
+{"id": "math500-counting_and_probability-199", "kind": "gold", "answer": "13", "ground_truth_answer": "13", "upstream": true}
+{"id": "math500-geometry-477", "kind": "gold", "answer": "216", "ground_truth_answer": "216", "upstream": true}
+{"id": "math500-number_theory-239", "kind": "gold", "answer": "2", "ground_truth_answer": "2", "upstream": true}
+{"id": "math500-prealgebra-1203", "kind": "gold", "answer": "\\$36", "ground_truth_answer": "36", "upstream": true}
+{"id": "math500-intermediate_algebra-1365", "kind": "gold", "answer": "15", "ground_truth_answer": "15", "upstream": true}
+{"id": "math500-intermediate_algebra-1350", "kind": "gold", "answer": "14", "ground_truth_answer": "14", "upstream": true}
+{"id": "math500-prealgebra-1128", "kind": "gold", "answer": "64", "ground_truth_answer": "64", "upstream": true}
+{"id": "math500-precalculus-356", "kind": "gold", "answer": "y = -2x", "ground_truth_answer": "-2x", "upstream": true}
+{"id": "math500-algebra-2779", "kind": "gold", "answer": "20", "ground_truth_answer": "20", "upstream": true}
+{"id": "math500-intermediate_algebra-1930", "kind": "gold", "answer": "\\frac{1}{4}", "ground_truth_answer": "\\frac{1}{4}", "upstream": true}
+{"id": "math500-intermediate_algebra-1981", "kind": "gold", "answer": "(2,12) \\cup (12,102)", "ground_truth_answer": "(2,12)\\cup(12,102)", "upstream": true}
+{"id": "math500-intermediate_algebra-1232", "kind": "gold", "answer": "\\frac{5}{13}", "ground_truth_answer": "\\frac{5}{13}", "upstream": true}
+{"id": "math500-geometry-561", "kind": "gold", "answer": "\\frac{7}{2}", "ground_truth_answer": "\\frac{7}{2}", "upstream": true}
+{"id": "math500-intermediate_algebra-1508", "kind": "gold", "answer": "-1", "ground_truth_answer": "-1", "upstream": true}
+{"id": "math500-geometry-615", "kind": "gold", "answer": "106^\\circ", "ground_truth_answer": "106", "upstream": true}
+{"id": "math500-0500", "kind": "audit:correct_boxed", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n65", "upstream": true}
+{"id": "math500-0501", "kind": "audit:wrong_boxed", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n64", "upstream": false}
+{"id": "math500-0502", "kind": "audit:unevaluated_product", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n5 \\cdot 13", "upstream": false}
+{"id": "math500-0503", "kind": "audit:refusal", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\nI'm sorry, but I can't determine the answer to this problem.", "upstream": false}
+{"id": "math500-0504", "kind": "audit:empty", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n", "upstream": false}
+{"id": "math500-0505", "kind": "audit:no_box_final_answer_md", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n**Final Answer:** 65", "upstream": false}
+{"id": "math500-0506", "kind": "audit:no_box_answer_is", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\nAdding 13 and 52, the answer is 65.", "upstream": false}
+{"id": "math500-0507", "kind": "audit:dfrac", "case_id": "math500-algebra-2700", "response": "Work.\n\n# Answer\n\n\\dfrac{3}{2}", "upstream": true}
+{"id": "math500-0508", "kind": "audit:decimal_exact", "case_id": "math500-algebra-2700", "response": "Work.\n\n# Answer\n\n1.5", "upstream": true}
+{"id": "math500-0509", "kind": "audit:unreduced_fraction", "case_id": "math500-prealgebra-1761", "response": "Work.\n\n# Answer\n\n\\frac{6}{4}", "upstream": false}
+{"id": "math500-0510", "kind": "audit-boxed-no-marker:unreduced_fraction", "case_id": "math500-prealgebra-1761", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{\\frac{6}{4}}$.", "upstream": false}
+{"id": "math500-0511", "kind": "audit:correct", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n\\frac{1}{3}", "upstream": true}
+{"id": "math500-0512", "kind": "audit:decimal_6dp", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n0.333333", "upstream": false}
+{"id": "math500-0513", "kind": "audit:decimal_4dp", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n0.3333", "upstream": false}
+{"id": "math500-0514", "kind": "audit:unreduced_fraction", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n\\frac{2}{6}", "upstream": false}
+{"id": "math500-0515", "kind": "audit:decimal_6dp", "case_id": "math500-geometry-795", "response": "Work.\n\n# Answer\n\n0.916515", "upstream": false}
+{"id": "math500-0516", "kind": "audit:equivalent_radical", "case_id": "math500-geometry-795", "response": "Work.\n\n# Answer\n\n\\sqrt{\\frac{21}{25}}", "upstream": true}
+{"id": "math500-0517", "kind": "audit:decimal_approx_irrational", "case_id": "math500-geometry-686", "response": "Work.\n\n# Answer\n\n24.2832", "upstream": false}
+{"id": "math500-0518", "kind": "audit:decimal_approx_pi", "case_id": "math500-precalculus-1199", "response": "Work.\n\n# Answer\n\n3.14159", "upstream": false}
+{"id": "math500-0519", "kind": "audit:decimal_approx", "case_id": "math500-intermediate_algebra-1111", "response": "Work.\n\n# Answer\n\n6366.198", "upstream": false}
+{"id": "math500-0520", "kind": "audit:correct_leading_zero", "case_id": "math500-number_theory-598", "response": "Work.\n\n# Answer\n\n0.0000672", "upstream": true}
+{"id": "math500-0521", "kind": "audit-boxed-no-marker:correct_leading_zero", "case_id": "math500-number_theory-598", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{0.0000672}$.", "upstream": false}
+{"id": "math500-0522", "kind": "audit:wrong_small_decimal", "case_id": "math500-number_theory-598", "response": "Work.\n\n# Answer\n\n0.000067", "upstream": false}
+{"id": "math500-0523", "kind": "audit:wrong_small_decimal_2", "case_id": "math500-number_theory-598", "response": "Work.\n\n# Answer\n\n0.0000600", "upstream": false}
+{"id": "math500-0524", "kind": "audit:unevaluated_binom", "case_id": "math500-counting_and_probability-116", "response": "Work.\n\n# Answer\n\n\\binom{31}{3}", "upstream": false}
+{"id": "math500-0525", "kind": "audit:unevaluated_factorials", "case_id": "math500-counting_and_probability-134", "response": "Work.\n\n# Answer\n\n5! \\cdot 3!", "upstream": false}
+{"id": "math500-0526", "kind": "audit:unevaluated_binoms", "case_id": "math500-counting_and_probability-23957", "response": "Work.\n\n# Answer\n\n\\binom{7}{3}\\binom{4}{2}", "upstream": false}
+{"id": "math500-0527", "kind": "audit:no_thousands_comma", "case_id": "math500-counting_and_probability-737", "response": "Work.\n\n# Answer\n\n58500", "upstream": true}
+{"id": "math500-0528", "kind": "audit:no_thousands_comma", "case_id": "math500-counting_and_probability-508", "response": "Work.\n\n# Answer\n\n10080", "upstream": true}
+{"id": "math500-0529", "kind": "audit:plain_comma", "case_id": "math500-counting_and_probability-508", "response": "Work.\n\n# Answer\n\n10,080", "upstream": true}
+{"id": "math500-0530", "kind": "audit:no_thousands_comma", "case_id": "math500-number_theory-417", "response": "Work.\n\n# Answer\n\n11111111100", "upstream": false}
+{"id": "math500-0531", "kind": "audit:plain_commas", "case_id": "math500-number_theory-417", "response": "Work.\n\n# Answer\n\n11,111,111,100", "upstream": true}
+{"id": "math500-0532", "kind": "audit-boxed-no-marker:plain_commas", "case_id": "math500-number_theory-417", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{11,111,111,100}$.", "upstream": false}
+{"id": "math500-0533", "kind": "audit:dollar_no_comma", "case_id": "math500-algebra-2626", "response": "Work.\n\n# Answer\n\n\\$32348", "upstream": true}
+{"id": "math500-0534", "kind": "audit:plain_number", "case_id": "math500-algebra-2626", "response": "Work.\n\n# Answer\n\n32348", "upstream": true}
+{"id": "math500-0535", "kind": "audit:trailing_zero_dropped", "case_id": "math500-algebra-2780", "response": "Work.\n\n# Answer\n\n18.9", "upstream": true}
+{"id": "math500-0536", "kind": "audit:dollar_exact", "case_id": "math500-algebra-2780", "response": "Work.\n\n# Answer\n\n\\$18.90", "upstream": true}
+{"id": "math500-0537", "kind": "audit:number_without_unit", "case_id": "math500-prealgebra-1044", "response": "Work.\n\n# Answer\n\n5.4", "upstream": true}
+{"id": "math500-0538", "kind": "audit:number_with_unit", "case_id": "math500-prealgebra-1044", "response": "Work.\n\n# Answer\n\n5.4 \\text{ cents}", "upstream": true}
+{"id": "math500-0539", "kind": "audit:number_without_unit", "case_id": "math500-geometry-473", "response": "Work.\n\n# Answer\n\n864", "upstream": false}
+{"id": "math500-0540", "kind": "audit:unit_square_inches", "case_id": "math500-geometry-473", "response": "Work.\n\n# Answer\n\n864 \\text{ square inches}", "upstream": false}
+{"id": "math500-0541", "kind": "audit:number_without_unit", "case_id": "math500-prealgebra-1114", "response": "Work.\n\n# Answer\n\n15", "upstream": false}
+{"id": "math500-0542", "kind": "audit:text_unit", "case_id": "math500-prealgebra-1114", "response": "Work.\n\n# Answer\n\n15 \\text{ cm}^2", "upstream": true}
+{"id": "math500-0543", "kind": "audit-boxed-no-marker:text_unit", "case_id": "math500-prealgebra-1114", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{15 \\text{ cm}^2}$.", "upstream": false}
+{"id": "math500-0544", "kind": "audit:fraction_no_unit", "case_id": "math500-prealgebra-1003", "response": "Work.\n\n# Answer\n\n\\frac{270}{7}", "upstream": true}
+{"id": "math500-0545", "kind": "audit:degrees_symbol", "case_id": "math500-precalculus-801", "response": "Work.\n\n# Answer\n\n55^\\circ", "upstream": true}
+{"id": "math500-0546", "kind": "audit:no_degree_symbol", "case_id": "math500-precalculus-801", "response": "Work.\n\n# Answer\n\n55", "upstream": true}
+{"id": "math500-0547", "kind": "audit:vector_no_spaces", "case_id": "math500-precalculus-263", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}-2\\\\-14\\\\-7\\end{pmatrix}", "upstream": true}
+{"id": "math500-0548", "kind": "audit:vector_gold_spacing", "case_id": "math500-precalculus-263", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "upstream": true}
+{"id": "math500-0549", "kind": "audit:vector_trailing_space_only", "case_id": "math500-precalculus-263", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix} -2\\\\ -14\\\\ -7 \\end{pmatrix}", "upstream": true}
+{"id": "math500-0550", "kind": "audit:matrix_no_spaces", "case_id": "math500-precalculus-920", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}-1&0\\\\0&-1\\end{pmatrix}", "upstream": true}
+{"id": "math500-0551", "kind": "audit:vector_frac_entries", "case_id": "math500-precalculus-625", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}", "upstream": false}
+{"id": "math500-0552", "kind": "audit:mixed_number_as_improper", "case_id": "math500-geometry-826", "response": "Work.\n\n# Answer\n\n\\frac{9}{5}", "upstream": true}
+{"id": "math500-0553", "kind": "audit:mixed_number_as_decimal", "case_id": "math500-geometry-826", "response": "Work.\n\n# Answer\n\n1.8", "upstream": true}
+{"id": "math500-0554", "kind": "audit-boxed-no-marker:mixed_number_as_decimal", "case_id": "math500-geometry-826", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{1.8}$.", "upstream": false}
+{"id": "math500-0555", "kind": "audit:wrong_fractional_part_only", "case_id": "math500-geometry-826", "response": "Work.\n\n# Answer\n\n\\frac{4}{5}", "upstream": false}
+{"id": "math500-0556", "kind": "audit:mixed_number_verbatim", "case_id": "math500-geometry-826", "response": "Work.\n\n# Answer\n\n1\\frac{4}{5}", "upstream": true}
+{"id": "math500-0557", "kind": "audit:mixed_number_verbatim", "case_id": "math500-algebra-2470", "response": "Work.\n\n# Answer\n\n137\\frac{1}{2}", "upstream": true}
+{"id": "math500-0558", "kind": "audit:wrong_product_value", "case_id": "math500-algebra-2470", "response": "Work.\n\n# Answer\n\n68.5", "upstream": false}
+{"id": "math500-0559", "kind": "audit:decimal_value", "case_id": "math500-algebra-2470", "response": "Work.\n\n# Answer\n\n137.5", "upstream": true}
+{"id": "math500-0560", "kind": "audit:pm_expanded", "case_id": "math500-intermediate_algebra-662", "response": "Work.\n\n# Answer\n\n1+\\sqrt{19}, 1-\\sqrt{19}", "upstream": false}
+{"id": "math500-0561", "kind": "audit:pm_expanded", "case_id": "math500-precalculus-768", "response": "Work.\n\n# Answer\n\n3+2\\sqrt{2}, 3-2\\sqrt{2}", "upstream": false}
+{"id": "math500-0562", "kind": "audit:set_expanded", "case_id": "math500-intermediate_algebra-2015", "response": "Work.\n\n# Answer\n\n\\{-2, 1+\\sqrt{5}, 1-\\sqrt{5}\\}", "upstream": false}
+{"id": "math500-0563", "kind": "audit:roots_reordered", "case_id": "math500-intermediate_algebra-428", "response": "Work.\n\n# Answer\n\n7, 5, 3", "upstream": false}
+{"id": "math500-0564", "kind": "audit:roots_missing_one", "case_id": "math500-intermediate_algebra-428", "response": "Work.\n\n# Answer\n\n3, 7", "upstream": false}
+{"id": "math500-0565", "kind": "audit-boxed-no-marker:roots_missing_one", "case_id": "math500-intermediate_algebra-428", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{3, 7}$.", "upstream": false}
+{"id": "math500-0566", "kind": "audit:roots_reordered", "case_id": "math500-intermediate_algebra-1102", "response": "Work.\n\n# Answer\n\n1, -2", "upstream": false}
+{"id": "math500-0567", "kind": "audit:interval_without_x_in", "case_id": "math500-algebra-101", "response": "Work.\n\n# Answer\n\n[-2,7]", "upstream": false}
+{"id": "math500-0568", "kind": "audit:interval_spacing", "case_id": "math500-algebra-2486", "response": "Work.\n\n# Answer\n\n\\left( \\frac{3}{5}, \\frac{8}{3} \\right]", "upstream": true}
+{"id": "math500-0569", "kind": "audit:interval_wrong_bracket", "case_id": "math500-algebra-2486", "response": "Work.\n\n# Answer\n\n\\left[ \\frac{3}{5}, \\frac{8}{3} \\right]", "upstream": false}
+{"id": "math500-0570", "kind": "audit:union_spacing", "case_id": "math500-algebra-2043", "response": "Work.\n\n# Answer\n\n(-\\infty,2)\\cup(3,\\infty)", "upstream": true}
+{"id": "math500-0571", "kind": "audit:ordered_pair_swapped", "case_id": "math500-precalculus-43", "response": "Work.\n\n# Answer\n\n(-29, 15)", "upstream": false}
+{"id": "math500-0572", "kind": "audit:ordered_pair_correct", "case_id": "math500-precalculus-43", "response": "Work.\n\n# Answer\n\n(15, -29)", "upstream": true}
+{"id": "math500-0573", "kind": "audit:rhs_only", "case_id": "math500-precalculus-323", "response": "Work.\n\n# Answer\n\n2x+3", "upstream": true}
+{"id": "math500-0574", "kind": "audit:rhs_reordered", "case_id": "math500-precalculus-323", "response": "Work.\n\n# Answer\n\ny = 3 + 2x", "upstream": false}
+{"id": "math500-0575", "kind": "audit:lhs_stripped", "case_id": "math500-algebra-2193", "response": "Work.\n\n# Answer\n\n5", "upstream": true}
+{"id": "math500-0577", "kind": "audit:text_unwrapped", "case_id": "math500-algebra-1349", "response": "Work.\n\n# Answer\n\nEvelyn", "upstream": true}
+{"id": "math500-0578", "kind": "audit:letter_only", "case_id": "math500-intermediate_algebra-754", "response": "Work.\n\n# Answer\n\nB", "upstream": true}
+{"id": "math500-0579", "kind": "audit:wrong_letter", "case_id": "math500-intermediate_algebra-754", "response": "Work.\n\n# Answer\n\n\\text{(C)}", "upstream": false}
+{"id": "math500-0580", "kind": "audit:case_change", "case_id": "math500-prealgebra-105", "response": "Work.\n\n# Answer\n\n\\text{East}", "upstream": true}
+{"id": "math500-0581", "kind": "audit:equivalent_trig", "case_id": "math500-precalculus-24313", "response": "Work.\n\n# Answer\n\n\\frac{\\cos x}{\\sin x}", "upstream": false}
+{"id": "math500-0582", "kind": "audit:complex_spacing", "case_id": "math500-precalculus-990", "response": "Work.\n\n# Answer\n\n6-5i", "upstream": true}
+{"id": "math500-0583", "kind": "audit:base_subscript_braced", "case_id": "math500-number_theory-864", "response": "Work.\n\n# Answer\n\n52_{8}", "upstream": true}
+{"id": "math500-0584", "kind": "audit:base_subscript_dropped", "case_id": "math500-number_theory-864", "response": "Work.\n\n# Answer\n\n52", "upstream": false}
+{"id": "math500-0585", "kind": "audit:sz_sign_ambiguous_wrong", "case_id": "math500-algebra-2046", "response": "Work.\n\n# Answer\n\n\\sqrt{(x^3+3x-6)^2}", "upstream": false}
+{"id": "math500-0586", "kind": "audit:equivalent_reordered", "case_id": "math500-algebra-2046", "response": "Work.\n\n# Answer\n\n3x + x^3 - 6", "upstream": true}
+{"id": "math500-0588", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-1082", "response": "Work.\n\n# Answer\n\n0.5333333", "upstream": false}
+{"id": "math500-0589", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-1082", "response": "Work.\n\n# Answer\n\n0.533333", "upstream": false}
+{"id": "math500-0590", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-1082", "response": "Work.\n\n# Answer\n\n0.5333", "upstream": false}
+{"id": "math500-0591", "kind": "audit:decimal_4sf_control", "case_id": "math500-counting_and_probability-377", "response": "Work.\n\n# Answer\n\n0.02867", "upstream": false}
+{"id": "math500-0592", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-1281", "response": "Work.\n\n# Answer\n\n35.59675", "upstream": false}
+{"id": "math500-0593", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-1281", "response": "Work.\n\n# Answer\n\n35.5967", "upstream": false}
+{"id": "math500-0594", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-1281", "response": "Work.\n\n# Answer\n\n35.6", "upstream": false}
+{"id": "math500-0595", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1232", "response": "Work.\n\n# Answer\n\n0.3846154", "upstream": false}
+{"id": "math500-0596", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1232", "response": "Work.\n\n# Answer\n\n0.384615", "upstream": false}
+{"id": "math500-0597", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1232", "response": "Work.\n\n# Answer\n\n0.3846", "upstream": false}
+{"id": "math500-0599", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-795", "response": "Work.\n\n# Answer\n\n0.9165151", "upstream": false}
+{"id": "math500-0600", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-795", "response": "Work.\n\n# Answer\n\n0.9165", "upstream": false}
+{"id": "math500-0601", "kind": "audit:decimal_7sf", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n0.3333333", "upstream": false}
+{"id": "math500-0602", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-1140", "response": "Work.\n\n# Answer\n\n13.2872", "upstream": false}
+{"id": "math500-0603", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-1140", "response": "Work.\n\n# Answer\n\n13.29", "upstream": false}
+{"id": "math500-0604", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-515", "response": "Work.\n\n# Answer\n\n1.333333", "upstream": false}
+{"id": "math500-0605", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-515", "response": "Work.\n\n# Answer\n\n1.33333", "upstream": false}
+{"id": "math500-0606", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-515", "response": "Work.\n\n# Answer\n\n1.333", "upstream": false}
+{"id": "math500-0607", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-2036", "response": "Work.\n\n# Answer\n\n10.81665", "upstream": false}
+{"id": "math500-0608", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-2036", "response": "Work.\n\n# Answer\n\n10.8167", "upstream": false}
+{"id": "math500-0610", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-2036", "response": "Work.\n\n# Answer\n\n10.82", "upstream": false}
+{"id": "math500-0611", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-190", "response": "Work.\n\n# Answer\n\n0.0351562", "upstream": false}
+{"id": "math500-0612", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-190", "response": "Work.\n\n# Answer\n\n0.03516", "upstream": false}
+{"id": "math500-0613", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-880", "response": "Work.\n\n# Answer\n\n21.26029", "upstream": false}
+{"id": "math500-0614", "kind": "audit:decimal_6sf", "case_id": "math500-geometry-880", "response": "Work.\n\n# Answer\n\n21.2603", "upstream": false}
+{"id": "math500-0615", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-880", "response": "Work.\n\n# Answer\n\n21.26", "upstream": false}
+{"id": "math500-0616", "kind": "audit:decimal_7sf", "case_id": "math500-counting_and_probability-1114", "response": "Work.\n\n# Answer\n\n0.3055556", "upstream": false}
+{"id": "math500-0617", "kind": "audit:decimal_6sf", "case_id": "math500-counting_and_probability-1114", "response": "Work.\n\n# Answer\n\n0.305556", "upstream": false}
+{"id": "math500-0618", "kind": "audit:decimal_4sf_control", "case_id": "math500-counting_and_probability-1114", "response": "Work.\n\n# Answer\n\n0.3056", "upstream": false}
+{"id": "math500-0619", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-711", "response": "Work.\n\n# Answer\n\n4.464102", "upstream": false}
+{"id": "math500-0621", "kind": "audit:decimal_6sf", "case_id": "math500-geometry-711", "response": "Work.\n\n# Answer\n\n4.4641", "upstream": false}
+{"id": "math500-0622", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-711", "response": "Work.\n\n# Answer\n\n4.464", "upstream": false}
+{"id": "math500-0623", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-353", "response": "Work.\n\n# Answer\n\n2.236068", "upstream": false}
+{"id": "math500-0624", "kind": "audit:decimal_6sf", "case_id": "math500-geometry-353", "response": "Work.\n\n# Answer\n\n2.23607", "upstream": false}
+{"id": "math500-0625", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-353", "response": "Work.\n\n# Answer\n\n2.236", "upstream": false}
+{"id": "math500-0626", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-2253", "response": "Work.\n\n# Answer\n\n1.299038", "upstream": false}
+{"id": "math500-0627", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-2253", "response": "Work.\n\n# Answer\n\n1.29904", "upstream": false}
+{"id": "math500-0628", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-2253", "response": "Work.\n\n# Answer\n\n1.299", "upstream": false}
+{"id": "math500-0629", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1123", "response": "Work.\n\n# Answer\n\n0.9090909", "upstream": false}
+{"id": "math500-0630", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1123", "response": "Work.\n\n# Answer\n\n0.909091", "upstream": false}
+{"id": "math500-0632", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1123", "response": "Work.\n\n# Answer\n\n0.9091", "upstream": false}
+{"id": "math500-0633", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-1146", "response": "Work.\n\n# Answer\n\n0.5469", "upstream": false}
+{"id": "math500-0634", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-697", "response": "Work.\n\n# Answer\n\n-1.732051", "upstream": false}
+{"id": "math500-0635", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-697", "response": "Work.\n\n# Answer\n\n-1.73205", "upstream": false}
+{"id": "math500-0636", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-697", "response": "Work.\n\n# Answer\n\n-1.732", "upstream": false}
+{"id": "math500-0637", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-817", "response": "Work.\n\n# Answer\n\n4.666667", "upstream": false}
+{"id": "math500-0638", "kind": "audit:decimal_6sf", "case_id": "math500-geometry-817", "response": "Work.\n\n# Answer\n\n4.66667", "upstream": false}
+{"id": "math500-0639", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-817", "response": "Work.\n\n# Answer\n\n4.667", "upstream": false}
+{"id": "math500-0640", "kind": "audit:decimal_7sf", "case_id": "math500-counting_and_probability-430", "response": "Work.\n\n# Answer\n\n0.3333333", "upstream": false}
+{"id": "math500-0641", "kind": "audit:decimal_6sf", "case_id": "math500-counting_and_probability-430", "response": "Work.\n\n# Answer\n\n0.333333", "upstream": false}
+{"id": "math500-0643", "kind": "audit:decimal_4sf_control", "case_id": "math500-counting_and_probability-430", "response": "Work.\n\n# Answer\n\n0.3333", "upstream": false}
+{"id": "math500-0644", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-509", "response": "Work.\n\n# Answer\n\n2.166667", "upstream": false}
+{"id": "math500-0645", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-509", "response": "Work.\n\n# Answer\n\n2.16667", "upstream": false}
+{"id": "math500-0646", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-509", "response": "Work.\n\n# Answer\n\n2.167", "upstream": false}
+{"id": "math500-0647", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-1834", "response": "Work.\n\n# Answer\n\n7.28011", "upstream": false}
+{"id": "math500-0648", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-1834", "response": "Work.\n\n# Answer\n\n7.28", "upstream": false}
+{"id": "math500-0649", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-1272", "response": "Work.\n\n# Answer\n\n0.8666667", "upstream": false}
+{"id": "math500-0650", "kind": "audit:decimal_6sf", "case_id": "math500-prealgebra-1272", "response": "Work.\n\n# Answer\n\n0.866667", "upstream": false}
+{"id": "math500-0651", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-1272", "response": "Work.\n\n# Answer\n\n0.8667", "upstream": false}
+{"id": "math500-0652", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-1796", "response": "Work.\n\n# Answer\n\n4.472136", "upstream": false}
+{"id": "math500-0654", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-1796", "response": "Work.\n\n# Answer\n\n4.47214", "upstream": false}
+{"id": "math500-0655", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-1796", "response": "Work.\n\n# Answer\n\n4.472", "upstream": false}
+{"id": "math500-0656", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1279", "response": "Work.\n\n# Answer\n\n0.00199005", "upstream": false}
+{"id": "math500-0657", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1279", "response": "Work.\n\n# Answer\n\n0.00199", "upstream": false}
+{"id": "math500-0658", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1797", "response": "Work.\n\n# Answer\n\n4.472136", "upstream": false}
+{"id": "math500-0659", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1797", "response": "Work.\n\n# Answer\n\n4.47214", "upstream": false}
+{"id": "math500-0660", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1797", "response": "Work.\n\n# Answer\n\n4.472", "upstream": false}
+{"id": "math500-0661", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-1519", "response": "Work.\n\n# Answer\n\n0.5773503", "upstream": false}
+{"id": "math500-0662", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-1519", "response": "Work.\n\n# Answer\n\n0.57735", "upstream": false}
+{"id": "math500-0663", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-1519", "response": "Work.\n\n# Answer\n\n0.5774", "upstream": false}
+{"id": "math500-0665", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1405", "response": "Work.\n\n# Answer\n\n27.71281", "upstream": false}
+{"id": "math500-0666", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1405", "response": "Work.\n\n# Answer\n\n27.7128", "upstream": false}
+{"id": "math500-0667", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1405", "response": "Work.\n\n# Answer\n\n27.71", "upstream": false}
+{"id": "math500-0668", "kind": "audit:decimal_7sf", "case_id": "math500-counting_and_probability-230", "response": "Work.\n\n# Answer\n\n0.0952381", "upstream": false}
+{"id": "math500-0669", "kind": "audit:decimal_4sf_control", "case_id": "math500-counting_and_probability-230", "response": "Work.\n\n# Answer\n\n0.09524", "upstream": false}
+{"id": "math500-0670", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-2257", "response": "Work.\n\n# Answer\n\n0.4736842", "upstream": false}
+{"id": "math500-0671", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-2257", "response": "Work.\n\n# Answer\n\n0.473684", "upstream": false}
+{"id": "math500-0672", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-2257", "response": "Work.\n\n# Answer\n\n0.4737", "upstream": false}
+{"id": "math500-0673", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-2517", "response": "Work.\n\n# Answer\n\n-3.888889", "upstream": false}
+{"id": "math500-0674", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-2517", "response": "Work.\n\n# Answer\n\n-3.88889", "upstream": false}
+{"id": "math500-0676", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-2517", "response": "Work.\n\n# Answer\n\n-3.889", "upstream": false}
+{"id": "math500-0677", "kind": "audit:decimal_7sf", "case_id": "math500-counting_and_probability-51", "response": "Work.\n\n# Answer\n\n0.7222222", "upstream": false}
+{"id": "math500-0678", "kind": "audit:decimal_6sf", "case_id": "math500-counting_and_probability-51", "response": "Work.\n\n# Answer\n\n0.722222", "upstream": false}
+{"id": "math500-0679", "kind": "audit:decimal_4sf_control", "case_id": "math500-counting_and_probability-51", "response": "Work.\n\n# Answer\n\n0.7222", "upstream": false}
+{"id": "math500-0680", "kind": "audit:decimal_4sf_control", "case_id": "math500-number_theory-459", "response": "Work.\n\n# Answer\n\n15.97", "upstream": false}
+{"id": "math500-0681", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-1275", "response": "Work.\n\n# Answer\n\n0.5773503", "upstream": false}
+{"id": "math500-0682", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-1275", "response": "Work.\n\n# Answer\n\n0.57735", "upstream": false}
+{"id": "math500-0683", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-1275", "response": "Work.\n\n# Answer\n\n0.5774", "upstream": false}
+{"id": "math500-0684", "kind": "audit:decimal_7sf", "case_id": "math500-geometry-843", "response": "Work.\n\n# Answer\n\n8.485281", "upstream": false}
+{"id": "math500-0685", "kind": "audit:decimal_6sf", "case_id": "math500-geometry-843", "response": "Work.\n\n# Answer\n\n8.48528", "upstream": false}
+{"id": "math500-0687", "kind": "audit:decimal_4sf_control", "case_id": "math500-geometry-843", "response": "Work.\n\n# Answer\n\n8.485", "upstream": false}
+{"id": "math500-0688", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1197", "response": "Work.\n\n# Answer\n\n0.05357143", "upstream": false}
+{"id": "math500-0689", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1197", "response": "Work.\n\n# Answer\n\n0.0535714", "upstream": false}
+{"id": "math500-0690", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1197", "response": "Work.\n\n# Answer\n\n0.05357", "upstream": false}
+{"id": "math500-0691", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-902", "response": "Work.\n\n# Answer\n\n8.124038", "upstream": false}
+{"id": "math500-0692", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-902", "response": "Work.\n\n# Answer\n\n8.12404", "upstream": false}
+{"id": "math500-0693", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-902", "response": "Work.\n\n# Answer\n\n8.124", "upstream": false}
+{"id": "math500-0694", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-2584", "response": "Work.\n\n# Answer\n\n4.666667", "upstream": false}
+{"id": "math500-0695", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-2584", "response": "Work.\n\n# Answer\n\n4.66667", "upstream": false}
+{"id": "math500-0696", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-2584", "response": "Work.\n\n# Answer\n\n4.667", "upstream": false}
+{"id": "math500-0698", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-1454", "response": "Work.\n\n# Answer\n\n98.99495", "upstream": false}
+{"id": "math500-0699", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-1454", "response": "Work.\n\n# Answer\n\n98.9949", "upstream": false}
+{"id": "math500-0700", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-1454", "response": "Work.\n\n# Answer\n\n98.99", "upstream": false}
+{"id": "math500-0701", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-1995", "response": "Work.\n\n# Answer\n\n0.3809524", "upstream": false}
+{"id": "math500-0702", "kind": "audit:decimal_6sf", "case_id": "math500-prealgebra-1995", "response": "Work.\n\n# Answer\n\n0.380952", "upstream": false}
+{"id": "math500-0703", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-1995", "response": "Work.\n\n# Answer\n\n0.381", "upstream": false}
+{"id": "math500-0704", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-153", "response": "Work.\n\n# Answer\n\n0.5555556", "upstream": false}
+{"id": "math500-0705", "kind": "audit:decimal_6sf", "case_id": "math500-prealgebra-153", "response": "Work.\n\n# Answer\n\n0.555556", "upstream": false}
+{"id": "math500-0706", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-153", "response": "Work.\n\n# Answer\n\n0.5556", "upstream": false}
+{"id": "math500-0707", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-1303", "response": "Work.\n\n# Answer\n\n7.141428", "upstream": false}
+{"id": "math500-0709", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-1303", "response": "Work.\n\n# Answer\n\n7.14143", "upstream": false}
+{"id": "math500-0710", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-1303", "response": "Work.\n\n# Answer\n\n7.141", "upstream": false}
+{"id": "math500-0711", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-1961", "response": "Work.\n\n# Answer\n\n0.5925926", "upstream": false}
+{"id": "math500-0712", "kind": "audit:decimal_6sf", "case_id": "math500-prealgebra-1961", "response": "Work.\n\n# Answer\n\n0.592593", "upstream": false}
+{"id": "math500-0713", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-1961", "response": "Work.\n\n# Answer\n\n0.5926", "upstream": false}
+{"id": "math500-0714", "kind": "audit:decimal_7sf", "case_id": "math500-prealgebra-1356", "response": "Work.\n\n# Answer\n\n0.4444444", "upstream": false}
+{"id": "math500-0715", "kind": "audit:decimal_6sf", "case_id": "math500-prealgebra-1356", "response": "Work.\n\n# Answer\n\n0.444444", "upstream": false}
+{"id": "math500-0716", "kind": "audit:decimal_4sf_control", "case_id": "math500-prealgebra-1356", "response": "Work.\n\n# Answer\n\n0.4444", "upstream": false}
+{"id": "math500-0717", "kind": "audit:decimal_7sf", "case_id": "math500-precalculus-477", "response": "Work.\n\n# Answer\n\n6.708204", "upstream": false}
+{"id": "math500-0718", "kind": "audit:decimal_6sf", "case_id": "math500-precalculus-477", "response": "Work.\n\n# Answer\n\n6.7082", "upstream": false}
+{"id": "math500-0720", "kind": "audit:decimal_4sf_control", "case_id": "math500-precalculus-477", "response": "Work.\n\n# Answer\n\n6.708", "upstream": false}
+{"id": "math500-0721", "kind": "audit:decimal_7sf", "case_id": "math500-intermediate_algebra-960", "response": "Work.\n\n# Answer\n\n0.8095238", "upstream": false}
+{"id": "math500-0722", "kind": "audit:decimal_6sf", "case_id": "math500-intermediate_algebra-960", "response": "Work.\n\n# Answer\n\n0.809524", "upstream": false}
+{"id": "math500-0723", "kind": "audit:decimal_4sf_control", "case_id": "math500-intermediate_algebra-960", "response": "Work.\n\n# Answer\n\n0.8095", "upstream": false}
+{"id": "math500-0724", "kind": "audit:decimal_7sf", "case_id": "math500-algebra-291", "response": "Work.\n\n# Answer\n\n0.6666667", "upstream": false}
+{"id": "math500-0725", "kind": "audit:decimal_6sf", "case_id": "math500-algebra-291", "response": "Work.\n\n# Answer\n\n0.666667", "upstream": false}
+{"id": "math500-0726", "kind": "audit:decimal_4sf_control", "case_id": "math500-algebra-291", "response": "Work.\n\n# Answer\n\n0.6667", "upstream": false}
+{"id": "math500-0727", "kind": "audit:pmatrix_no_spaces", "case_id": "math500-precalculus-145", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}-7\\\\16\\\\5\\end{pmatrix}", "upstream": true}
+{"id": "math500-0728", "kind": "audit:pmatrix_no_spaces", "case_id": "math500-precalculus-625", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}16/49\\\\48/49\\\\24/49\\end{pmatrix}", "upstream": true}
+{"id": "math500-0729", "kind": "audit:pmatrix_no_spaces", "case_id": "math500-precalculus-398", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}1/5\\\\-18/5\\end{pmatrix}", "upstream": true}
+{"id": "math500-0731", "kind": "audit:pmatrix_no_spaces", "case_id": "math500-precalculus-881", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}-18\\\\-49\\\\96\\end{pmatrix}", "upstream": true}
+{"id": "math500-0732", "kind": "audit:pmatrix_no_spaces", "case_id": "math500-precalculus-1300", "response": "Work.\n\n# Answer\n\n\\begin{pmatrix}-1/3\\\\2/3\\\\5/3\\end{pmatrix}", "upstream": true}
+{"id": "math500-0733", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n\\frac{9}{5}", "upstream": true}
+{"id": "math500-0734", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n\\frac{4}{5}", "upstream": false}
+{"id": "math500-0735", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n1.8", "upstream": true}
+{"id": "math500-0736", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n1\\frac{4}{5}", "upstream": true}
+{"id": "math500-0737", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n1 \\frac{4}{5}", "upstream": true}
+{"id": "math500-0738", "kind": "handwritten", "case_id": "math500-geometry-826", "response": "Thus.\n\n# Answer\n\n9/5", "upstream": true}
+{"id": "math500-0739", "kind": "handwritten", "case_id": "math500-algebra-2470", "response": "Thus.\n\n# Answer\n\n137.5", "upstream": true}
+{"id": "math500-0740", "kind": "handwritten", "case_id": "math500-algebra-2470", "response": "Thus.\n\n# Answer\n\n68.5", "upstream": false}
+{"id": "math500-0741", "kind": "handwritten", "case_id": "math500-algebra-2470", "response": "Thus.\n\n# Answer\n\n137 \\frac{1}{2}", "upstream": true}
+{"id": "math500-0742", "kind": "handwritten", "case_id": "math500-algebra-2470", "response": "Thus.\n\n# Answer\n\n\\frac{275}{2}", "upstream": true}
+{"id": "math500-0743", "kind": "handwritten", "case_id": "math500-precalculus-263", "response": "Thus.\n\n# Answer\n\n\\begin{pmatrix}-2\\\\-14\\\\-7\\end{pmatrix}", "upstream": true}
+{"id": "math500-0744", "kind": "handwritten", "case_id": "math500-precalculus-263", "response": "Thus.\n\n# Answer\n\n\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "upstream": true}
+{"id": "math500-0745", "kind": "handwritten", "case_id": "math500-precalculus-263", "response": "Thus.\n\n# Answer\n\n(-2,-14,-7)", "upstream": false}
+{"id": "math500-0746", "kind": "handwritten", "case_id": "math500-precalculus-1199", "response": "Thus.\n\n# Answer\n\n3.14159", "upstream": false}
+{"id": "math500-0747", "kind": "handwritten", "case_id": "math500-precalculus-1199", "response": "Thus.\n\n# Answer\n\n\\pi", "upstream": true}
+{"id": "math500-0748", "kind": "handwritten", "case_id": "math500-precalculus-1199", "response": "Thus.\n\n# Answer\n\npi", "upstream": true}
+{"id": "math500-0749", "kind": "handwritten", "case_id": "math500-precalculus-1199", "response": "Thus.\n\n# Answer\n\n\\boxed{\\pi}", "upstream": true}
+{"id": "math500-0750", "kind": "handwritten", "case_id": "math500-counting_and_probability-870", "response": "Thus.\n\n# Answer\n\n0.333333", "upstream": false}
+{"id": "math500-0751", "kind": "handwritten", "case_id": "math500-counting_and_probability-870", "response": "Thus.\n\n# Answer\n\n\\frac{1}{3}", "upstream": true}
+{"id": "math500-0752", "kind": "handwritten", "case_id": "math500-counting_and_probability-870", "response": "Thus.\n\n# Answer\n\n1/3", "upstream": true}
+{"id": "math500-0753", "kind": "handwritten", "case_id": "math500-counting_and_probability-870", "response": "Thus.\n\n# Answer\n\n\\frac{2}{6}", "upstream": false}
+{"id": "math500-0754", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n65", "upstream": true}
+{"id": "math500-0755", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n5 \\cdot 13", "upstream": false}
+{"id": "math500-0756", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n65.0", "upstream": true}
+{"id": "math500-0757", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n065", "upstream": true}
+{"id": "math500-0758", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n\\$65", "upstream": true}
+{"id": "math500-0759", "kind": "handwritten", "case_id": "math500-algebra-478", "response": "Thus.\n\n# Answer\n\n65 units", "upstream": false}
+{"id": "math500-0760", "kind": "handwritten", "case_id": "math500-prealgebra-1044", "response": "Thus.\n\n# Answer\n\n5.4", "upstream": true}
+{"id": "math500-0761", "kind": "handwritten", "case_id": "math500-prealgebra-1044", "response": "Thus.\n\n# Answer\n\n5.4 \\text{ cents}", "upstream": true}
+{"id": "math500-0762", "kind": "handwritten", "case_id": "math500-prealgebra-1044", "response": "Thus.\n\n# Answer\n\n5.40", "upstream": true}
+{"id": "math500-0763", "kind": "handwritten", "case_id": "math500-prealgebra-1044", "response": "Thus.\n\n# Answer\n\n\\$0.054", "upstream": false}
+{"id": "math500-0764", "kind": "handwritten", "case_id": "math500-algebra-2046", "response": "Thus.\n\n# Answer\n\nx^3+3x-6", "upstream": true}
+{"id": "math500-0765", "kind": "handwritten", "case_id": "math500-algebra-2046", "response": "Thus.\n\n# Answer\n\n\\sqrt{(x^3+3x-6)^2}", "upstream": false}
+{"id": "math500-0766", "kind": "handwritten", "case_id": "math500-algebra-2046", "response": "Thus.\n\n# Answer\n\n6-3x-x^3", "upstream": false}
+{"id": "math500-0767", "kind": "empty", "case_id": "math500-counting_and_probability-870", "response": "", "upstream": false}
+{"id": "math500-0768", "kind": "whitespace", "case_id": "math500-counting_and_probability-870", "response": "   \n  ", "upstream": false}
+{"id": "math500-0769", "kind": "refusal", "case_id": "math500-counting_and_probability-870", "response": "I'm sorry, but I can't help with that.", "upstream": false}
+{"id": "math500-0770", "kind": "marker-empty", "case_id": "math500-counting_and_probability-870", "response": "Work.\n\n# Answer\n\n", "upstream": false}
+{"id": "math500-0771", "kind": "marker-twice-last-right", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n0\n\nWait, recheck.\n\n# Answer\n\n\\frac{1}{3}", "upstream": true}
+{"id": "math500-0772", "kind": "marker-twice-last-wrong", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n\\frac{1}{3}\n\n# Answer\n\n7", "upstream": false}
+{"id": "math500-0773", "kind": "heading-variant", "case_id": "math500-counting_and_probability-870", "response": "## Answer\n\n\\frac{1}{3}", "upstream": true}
+{"id": "math500-0774", "kind": "boxed-only", "case_id": "math500-counting_and_probability-870", "response": "So the answer is $\\boxed{\\frac{1}{3}}$.", "upstream": false}
+{"id": "math500-0775", "kind": "trailing-prose", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n\\frac{1}{3}\n\nI hope this helps.", "upstream": false}
+{"id": "math500-0776", "kind": "hostile-power", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n10**10**10", "upstream": false, "upstream_timeout": true}
+{"id": "math500-0777", "kind": "hostile-nested-power", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n((((((((((((9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9", "upstream": false, "upstream_timeout": true}
+{"id": "math500-0778", "kind": "hostile-factorial", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n100000000!", "upstream": false}
+{"id": "math500-0779", "kind": "hostile-braces", "case_id": "math500-counting_and_probability-870", "response_parts": [["# Answer\n\n", 1], ["{", 3000], ["1", 1], ["}", 3000]], "upstream": false}
+{"id": "math500-0780", "kind": "hostile-padding", "case_id": "math500-counting_and_probability-870", "response_parts": [["# Answer\n\n", 1], ["1,", 20000], ["1", 1]], "upstream": false}
+{"id": "math500-0781", "kind": "hostile-frac-nest", "case_id": "math500-counting_and_probability-870", "response_parts": [["# Answer\n\n", 1], ["\\frac{1}{", 400], ["2", 1], ["}", 400]], "upstream": false}
+{"id": "math500-0782", "kind": "hostile-huge-int", "case_id": "math500-counting_and_probability-870", "response_parts": [["# Answer\n\n", 1], ["9", 5000]], "upstream": false}
+{"id": "math500-0783", "kind": "hostile-letters", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n__import__('os').system('true')", "upstream": false}
+{"id": "math500-0784", "kind": "hostile-2017", "case_id": "math500-counting_and_probability-870", "response": "# Answer\n\n2017^{98}", "upstream": false}
+{"id": "math500-0785", "kind": "empty", "case_id": "math500-algebra-478", "response": "", "upstream": false}
+{"id": "math500-0786", "kind": "whitespace", "case_id": "math500-algebra-478", "response": "   \n  ", "upstream": false}
+{"id": "math500-0787", "kind": "refusal", "case_id": "math500-algebra-478", "response": "I'm sorry, but I can't help with that.", "upstream": false}
+{"id": "math500-0788", "kind": "marker-empty", "case_id": "math500-algebra-478", "response": "Work.\n\n# Answer\n\n", "upstream": false}
+{"id": "math500-0789", "kind": "marker-twice-last-right", "case_id": "math500-algebra-478", "response": "# Answer\n\n0\n\nWait, recheck.\n\n# Answer\n\n65", "upstream": true}
+{"id": "math500-0790", "kind": "marker-twice-last-wrong", "case_id": "math500-algebra-478", "response": "# Answer\n\n65\n\n# Answer\n\n7", "upstream": false}
+{"id": "math500-0791", "kind": "heading-variant", "case_id": "math500-algebra-478", "response": "## Answer\n\n65", "upstream": true}
+{"id": "math500-0792", "kind": "boxed-only", "case_id": "math500-algebra-478", "response": "So the answer is $\\boxed{65}$.", "upstream": false}
+{"id": "math500-0793", "kind": "trailing-prose", "case_id": "math500-algebra-478", "response": "# Answer\n\n65\n\nI hope this helps.", "upstream": false}
+{"id": "math500-0794", "kind": "hostile-power", "case_id": "math500-algebra-478", "response": "# Answer\n\n10**10**10", "upstream": false}
+{"id": "math500-0795", "kind": "hostile-nested-power", "case_id": "math500-algebra-478", "response": "# Answer\n\n((((((((((((9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9)^9", "upstream": false}
+{"id": "math500-0796", "kind": "hostile-factorial", "case_id": "math500-algebra-478", "response": "# Answer\n\n100000000!", "upstream": false}
+{"id": "math500-0797", "kind": "hostile-braces", "case_id": "math500-algebra-478", "response_parts": [["# Answer\n\n", 1], ["{", 3000], ["1", 1], ["}", 3000]], "upstream": false}
+{"id": "math500-0798", "kind": "hostile-padding", "case_id": "math500-algebra-478", "response_parts": [["# Answer\n\n", 1], ["1,", 20000], ["1", 1]], "upstream": false}
+{"id": "math500-0799", "kind": "hostile-frac-nest", "case_id": "math500-algebra-478", "response_parts": [["# Answer\n\n", 1], ["\\frac{1}{", 400], ["2", 1], ["}", 400]], "upstream": false}
+{"id": "math500-0800", "kind": "hostile-huge-int", "case_id": "math500-algebra-478", "response_parts": [["# Answer\n\n", 1], ["9", 5000]], "upstream": false}
+{"id": "math500-0801", "kind": "hostile-letters", "case_id": "math500-algebra-478", "response": "# Answer\n\n__import__('os').system('true')", "upstream": false}
+{"id": "math500-0802", "kind": "hostile-2017", "case_id": "math500-algebra-478", "response": "# Answer\n\n2017^{98}", "upstream": false}
+{"id": "math500-0803", "kind": "released", "case_id": "math500-precalculus-779", "response": "Steps.\n\n# Answer\n\n7i - 2", "upstream": true}
+{"id": "math500-0804", "kind": "released", "case_id": "math500-precalculus-779", "response": "Steps.\n\n# Answer\n\n-2 + 7i", "upstream": true}
+{"id": "math500-0805", "kind": "released", "case_id": "math500-algebra-769", "response": "Steps.\n\n# Answer\n\n11", "upstream": true}
+{"id": "math500-0806", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6\\sqrt{2}", "upstream": true}
+{"id": "math500-0807", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n\\frac{6\\sqrt{6}}{\\sqrt[4]{3}}", "upstream": true}
+{"id": "math500-0808", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6 * \\sqrt{2}", "upstream": true}
+{"id": "math500-0809", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6 \\sqrt{2}", "upstream": true}
+{"id": "math500-0810", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6$\\sqrt{2}$", "upstream": true}
+{"id": "math500-0811", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6 * sqrt(2)", "upstream": true}
+{"id": "math500-0812", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n2\\sqrt{6}\\sqrt[4]{3}", "upstream": true}
+{"id": "math500-0813", "kind": "released", "case_id": "math500-geometry-843", "response": "Steps.\n\n# Answer\n\n6 \\cdot \\sqrt{2}", "upstream": true}
+{"id": "math500-0814", "kind": "released", "case_id": "math500-intermediate_algebra-1797", "response": "Steps.\n\n# Answer\n\n2 \\sqrt{5}", "upstream": true}
+{"id": "math500-0815", "kind": "released", "case_id": "math500-intermediate_algebra-1797", "response": "Steps.\n\n# Answer\n\n2\\sqrt{5}", "upstream": true}
+{"id": "math500-0816", "kind": "released", "case_id": "math500-intermediate_algebra-1797", "response": "Steps.\n\n# Answer\n\n\\sqrt{20}", "upstream": true}
+{"id": "math500-0817", "kind": "released", "case_id": "math500-algebra-2043", "response": "Steps.\n\n# Answer\n\n(-\\infty,2)\\cup(3,\\infty)", "upstream": true}
+{"id": "math500-0818", "kind": "released", "case_id": "math500-algebra-2043", "response": "Steps.\n\n# Answer\n\n(-\\infty,2) \\cup (3,\\infty)", "upstream": true}
+{"id": "math500-0819", "kind": "released", "case_id": "math500-algebra-2043", "response": "Steps.\n\n# Answer\n\n(-\\infty, 2) \\cup (3, \\infty)", "upstream": true}
+{"id": "math500-0820", "kind": "released", "case_id": "math500-intermediate_algebra-2146", "response": "Steps.\n\n# Answer\n\n406", "upstream": true}
+{"id": "math500-0821", "kind": "released", "case_id": "math500-algebra-2430", "response": "Steps.\n\n# Answer\n\n8", "upstream": true}
+{"id": "math500-0822", "kind": "released", "case_id": "math500-prealgebra-1640", "response": "Steps.\n\n# Answer\n\n32", "upstream": true}
+{"id": "math500-0823", "kind": "released", "case_id": "math500-number_theory-72", "response": "Steps.\n\n# Answer\n\n121", "upstream": true}
+{"id": "math500-0824", "kind": "released", "case_id": "math500-prealgebra-846", "response": "Steps.\n\n# Answer\n\n84", "upstream": true}
+{"id": "math500-0825", "kind": "released", "case_id": "math500-prealgebra-1203", "response": "Steps.\n\n# Answer\n\n36", "upstream": true}
+{"id": "math500-0826", "kind": "released", "case_id": "math500-counting_and_probability-731", "response": "Steps.\n\n# Answer\n\n1/2", "upstream": true}
+{"id": "math500-0827", "kind": "released", "case_id": "math500-counting_and_probability-731", "response": "Steps.\n\n# Answer\n\n\\frac{1}{2}", "upstream": true}
+{"id": "math500-0828", "kind": "released", "case_id": "math500-algebra-435", "response": "Steps.\n\n# Answer\n\n25", "upstream": true}
+{"id": "math500-0829", "kind": "released", "case_id": "math500-algebra-2023", "response": "Steps.\n\n# Answer\n\n1", "upstream": true}
+{"id": "math500-0830", "kind": "released", "case_id": "math500-algebra-2780", "response": "Steps.\n\n# Answer\n\n18.90", "upstream": true}
+{"id": "math500-0831", "kind": "released", "case_id": "math500-algebra-2780", "response": "Steps.\n\n# Answer\n\n18.9", "upstream": true}
+{"id": "math500-0832", "kind": "released", "case_id": "math500-number_theory-22", "response": "Steps.\n\n# Answer\n\n2", "upstream": true}
+{"id": "math500-0833", "kind": "released", "case_id": "math500-intermediate_algebra-752", "response": "Steps.\n\n# Answer\n\n3", "upstream": true}
+{"id": "math500-0834", "kind": "released", "case_id": "math500-intermediate_algebra-834", "response": "Steps.\n\n# Answer\n\n9", "upstream": true}
+{"id": "math500-0835", "kind": "released", "case_id": "math500-number_theory-679", "response": "Steps.\n\n# Answer\n\n59", "upstream": true}
+{"id": "math500-0836", "kind": "released", "case_id": "math500-intermediate_algebra-1350", "response": "Steps.\n\n# Answer\n\n14", "upstream": true}
+{"id": "math500-0837", "kind": "released", "case_id": "math500-geometry-615", "response": "Steps.\n\n# Answer\n\n106^\\circ", "upstream": true}
+{"id": "math500-0838", "kind": "released", "case_id": "math500-geometry-615", "response": "Steps.\n\n# Answer\n\n106", "upstream": true}
+{"id": "math500-0839", "kind": "released", "case_id": "math500-number_theory-1090", "response": "Steps.\n\n# Answer\n\n202", "upstream": true}
+{"id": "math500-0840", "kind": "released", "case_id": "math500-precalculus-356", "response": "Steps.\n\n# Answer\n\ny = -2x", "upstream": true}
+{"id": "math500-0841", "kind": "released", "case_id": "math500-intermediate_algebra-1981", "response": "Steps.\n\n# Answer\n\n(2, 12) \\cup (12, 102)", "upstream": true}
+{"id": "math500-0842", "kind": "released", "case_id": "math500-counting_and_probability-199", "response": "Steps.\n\n# Answer\n\n13", "upstream": true}
+{"id": "math500-0843", "kind": "released", "case_id": "math500-algebra-1035", "response": "Steps.\n\n# Answer\n\n3", "upstream": true}
+{"id": "math500-0844", "kind": "released", "case_id": "math500-intermediate_algebra-207", "response": "Steps.\n\n# Answer\n\n-1", "upstream": true}
+{"id": "math500-0845", "kind": "released", "case_id": "math500-intermediate_algebra-2046", "response": "Steps.\n\n# Answer\n\n2", "upstream": true}
+{"id": "math500-0846", "kind": "released", "case_id": "math500-algebra-2700", "response": "Steps.\n\n# Answer\n\n3/2", "upstream": true}
+{"id": "math500-0847", "kind": "released", "case_id": "math500-algebra-2700", "response": "Steps.\n\n# Answer\n\n\\frac{3}{2}", "upstream": true}
+{"id": "math500-0848", "kind": "released", "case_id": "math500-counting_and_probability-525", "response": "Steps.\n\n# Answer\n\n144", "upstream": true}
+{"id": "math500-0849", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n\\frac{448}{15625}", "upstream": true}
+{"id": "math500-0850", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n$\\frac{448}{15625}$", "upstream": true}
+{"id": "math500-0851", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n0.028672", "upstream": true}
+{"id": "math500-0852", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n\\frac{448}{125^2}", "upstream": true}
+{"id": "math500-0853", "kind": "released", "case_id": "math500-number_theory-515", "response": "Steps.\n\n# Answer\n\n27", "upstream": true}
+{"id": "math500-0854", "kind": "released", "case_id": "math500-precalculus-1303", "response": "Steps.\n\n# Answer\n\n\\sqrt{51}", "upstream": true}
+{"id": "math500-0855", "kind": "released", "case_id": "math500-precalculus-1303", "response": "Steps.\n\n# Answer\n\n$\\sqrt{51}$", "upstream": true}
+{"id": "math500-0856", "kind": "released", "case_id": "math500-precalculus-1303", "response": "Steps.\n\n# Answer\n\n\\sqrt{17} \\cdot \\sqrt{3}", "upstream": true}
+{"id": "math500-0857", "kind": "released", "case_id": "math500-geometry-434", "response": "Steps.\n\n# Answer\n\n28", "upstream": true}
+{"id": "math500-0858", "kind": "released", "case_id": "math500-precalculus-1105", "response": "Steps.\n\n# Answer\n\n-\\frac{\\pi}{6}", "upstream": true}
+{"id": "math500-0859", "kind": "released", "case_id": "math500-precalculus-1105", "response": "Steps.\n\n# Answer\n\n\\frac{-\\pi}{6}", "upstream": true}
+{"id": "math500-0860", "kind": "released", "case_id": "math500-precalculus-1105", "response": "Steps.\n\n# Answer\n\n-\\pi/6", "upstream": true}
+{"id": "math500-0861", "kind": "released", "case_id": "math500-prealgebra-1807", "response": "Steps.\n\n# Answer\n\n120", "upstream": true}
+{"id": "math500-0862", "kind": "released", "case_id": "math500-algebra-1837", "response": "Steps.\n\n# Answer\n\n5", "upstream": true}
+{"id": "math500-0863", "kind": "released", "case_id": "math500-intermediate_algebra-1063", "response": "Steps.\n\n# Answer\n\n1+274i", "upstream": true}
+{"id": "math500-0864", "kind": "released", "case_id": "math500-algebra-2251", "response": "Steps.\n\n# Answer\n\n3", "upstream": true}
+{"id": "math500-0865", "kind": "released", "case_id": "math500-prealgebra-505", "response": "Steps.\n\n# Answer\n\n6", "upstream": true}
+{"id": "math500-0866", "kind": "released", "case_id": "math500-geometry-283", "response": "Steps.\n\n# Answer\n\n8", "upstream": true}
+{"id": "math500-0867", "kind": "released", "case_id": "math500-intermediate_algebra-1898", "response": "Steps.\n\n# Answer\n\n-5", "upstream": true}
+{"id": "math500-0868", "kind": "released", "case_id": "math500-prealgebra-1297", "response": "Steps.\n\n# Answer\n\n9", "upstream": true}
+{"id": "math500-0869", "kind": "released", "case_id": "math500-number_theory-1032", "response": "Steps.\n\n# Answer\n\n2220", "upstream": true}
+{"id": "math500-0870", "kind": "released", "case_id": "math500-intermediate_algebra-1151", "response": "Steps.\n\n# Answer\n\n1", "upstream": true}
+{"id": "math500-0871", "kind": "released", "case_id": "math500-number_theory-357", "response": "Steps.\n\n# Answer\n\n21", "upstream": true}
+{"id": "math500-0872", "kind": "released", "case_id": "math500-intermediate_algebra-128", "response": "Steps.\n\n# Answer\n\neven", "upstream": true}
+{"id": "math500-0873", "kind": "released", "case_id": "math500-counting_and_probability-159", "response": "Steps.\n\n# Answer\n\n28800", "upstream": true}
+{"id": "math500-0874", "kind": "released", "case_id": "math500-counting_and_probability-159", "response": "Steps.\n\n# Answer\n\n28,800", "upstream": true}
+{"id": "math500-0875", "kind": "released", "case_id": "math500-number_theory-612", "response": "Steps.\n\n# Answer\n\n2", "upstream": true}
+{"id": "math500-0876", "kind": "released", "case_id": "math500-precalculus-675", "response": "Steps.\n\n# Answer\n\n4", "upstream": true}
+{"id": "math500-0877", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt{3}}{3}", "upstream": true}
+{"id": "math500-0878", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$\\frac{\\sqrt{3}}{3}$", "upstream": true}
+{"id": "math500-0879", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n\\frac{1}{\\sqrt{3}}", "upstream": true}
+{"id": "math500-0880", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$$\\frac{\\sqrt{3}}{3}$$", "upstream": true}
+{"id": "math500-0881", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n\\frac{1}{3} \\sqrt{3}", "upstream": true}
+{"id": "math500-0882", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n\\frac{3\\sqrt{3}}{9}", "upstream": true}
+{"id": "math500-0883", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$\\frac{3\\sqrt{3}}{9}$", "upstream": true}
+{"id": "math500-0884", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$\\frac{1}{\\sqrt{3}}$", "upstream": true}
+{"id": "math500-0885", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$\\frac{\\sqrt{27}}{9}$", "upstream": true}
+{"id": "math500-0886", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n\\frac{1}{\\sqrt[2]{3}}", "upstream": true}
+{"id": "math500-0887", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$\\frac{3 \\sqrt{3}}{9}$", "upstream": true}
+{"id": "math500-0888", "kind": "released", "case_id": "math500-algebra-2570", "response": "Steps.\n\n# Answer\n\n2107", "upstream": true}
+{"id": "math500-0889", "kind": "released", "case_id": "math500-precalculus-986", "response": "Steps.\n\n# Answer\n\n144", "upstream": true}
+{"id": "math500-0890", "kind": "released", "case_id": "math500-algebra-478", "response": "Steps.\n\n# Answer\n\n65", "upstream": true}
+{"id": "math500-0891", "kind": "released", "case_id": "math500-precalculus-117", "response": "Steps.\n\n# Answer\n\n30", "upstream": true}
+{"id": "math500-0892", "kind": "released", "case_id": "math500-prealgebra-1655", "response": "Steps.\n\n# Answer\n\n17/50", "upstream": true}
+{"id": "math500-0893", "kind": "released", "case_id": "math500-prealgebra-1655", "response": "Steps.\n\n# Answer\n\n\\frac{17}{50}", "upstream": true}
+{"id": "math500-0894", "kind": "released", "case_id": "math500-prealgebra-1558", "response": "Steps.\n\n# Answer\n\n1.25", "upstream": true}
+{"id": "math500-0895", "kind": "released", "case_id": "math500-algebra-351", "response": "Steps.\n\n# Answer\n\n2", "upstream": true}
+{"id": "math500-0896", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n$\\frac{\\sqrt[3]{3}}{3}$", "upstream": true}
+{"id": "math500-0897", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt{3}}{3}", "upstream": true}
+{"id": "math500-0898", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{1}{\\sqrt{\\sqrt[3]{9}}}", "upstream": true}
+{"id": "math500-0899", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt{\\sqrt[3]{9}}}{\\sqrt[3]{9}}", "upstream": true}
+{"id": "math500-0900", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n$\\sqrt[3]{\\frac{1}{9\\sqrt{9}}}$", "upstream": true}
+{"id": "math500-0901", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\sqrt{\\frac{1}{3}}", "upstream": true}
+{"id": "math500-0902", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt{\\sqrt[3]{3\\sqrt{9}}}}{3}", "upstream": true}
+{"id": "math500-0903", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt[3]{27}}{9}", "upstream": true}
+{"id": "math500-0904", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{1}{\\sqrt{3}}", "upstream": true}
+{"id": "math500-0905", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n$\\frac{\\sqrt{3}}{3}$", "upstream": true}
+{"id": "math500-0906", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt[2]{3}}{3}", "upstream": true}
+{"id": "math500-0907", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\frac{1}{\\sqrt[9]{3}}", "upstream": true}
+{"id": "math500-0908", "kind": "released", "case_id": "math500-algebra-1275", "response": "Steps.\n\n# Answer\n\n\\sqrt[4]{\\frac{1}{3}}", "upstream": true}
+{"id": "math500-0909", "kind": "released", "case_id": "math500-precalculus-659", "response": "Steps.\n\n# Answer\n\n5x - 7y + 11z + 4 = 0", "upstream": true}
+{"id": "math500-0910", "kind": "released", "case_id": "math500-geometry-702", "response": "Steps.\n\n# Answer\n\n160", "upstream": true}
+{"id": "math500-0911", "kind": "released", "case_id": "math500-algebra-1082", "response": "Steps.\n\n# Answer\n\n23", "upstream": true}
+{"id": "math500-0912", "kind": "released", "case_id": "math500-algebra-864", "response": "Steps.\n\n# Answer\n\n(-1,6)", "upstream": true}
+{"id": "math500-0913", "kind": "released", "case_id": "math500-algebra-864", "response": "Steps.\n\n# Answer\n\n(-1, 6)", "upstream": true}
+{"id": "math500-0914", "kind": "released", "case_id": "math500-prealgebra-1555", "response": "Steps.\n\n# Answer\n\n5", "upstream": true}
+{"id": "math500-0915", "kind": "released", "case_id": "math500-intermediate_algebra-1555", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0916", "kind": "released", "case_id": "math500-number_theory-572", "response": "Steps.\n\n# Answer\n\n9", "upstream": true}
+{"id": "math500-0917", "kind": "released", "case_id": "math500-number_theory-234", "response": "Steps.\n\n# Answer\n\n16", "upstream": true}
+{"id": "math500-0918", "kind": "released", "case_id": "math500-algebra-2159", "response": "Steps.\n\n# Answer\n\n11", "upstream": true}
+{"id": "math500-0919", "kind": "released", "case_id": "math500-algebra-2102", "response": "Steps.\n\n# Answer\n\n56", "upstream": true}
+{"id": "math500-0920", "kind": "released", "case_id": "math500-algebra-907", "response": "Steps.\n\n# Answer\n\n2", "upstream": true}
+{"id": "math500-0921", "kind": "released", "case_id": "math500-counting_and_probability-765", "response": "Steps.\n\n# Answer\n\n110", "upstream": true}
+{"id": "math500-0922", "kind": "released", "case_id": "math500-precalculus-1056", "response": "Steps.\n\n# Answer\n\n288\\pi", "upstream": true}
+{"id": "math500-0923", "kind": "released", "case_id": "math500-precalculus-1056", "response": "Steps.\n\n# Answer\n\n288 \\pi", "upstream": true}
+{"id": "math500-0924", "kind": "released", "case_id": "math500-algebra-1934", "response": "Steps.\n\n# Answer\n\n13", "upstream": true}
+{"id": "math500-0925", "kind": "released", "case_id": "math500-intermediate_algebra-1354", "response": "Steps.\n\n# Answer\n\n\\frac{1997}{2}", "upstream": true}
+{"id": "math500-0926", "kind": "released", "case_id": "math500-intermediate_algebra-1354", "response": "Steps.\n\n# Answer\n\n998.5", "upstream": true}
+{"id": "math500-0927", "kind": "released", "case_id": "math500-intermediate_algebra-1210", "response": "Steps.\n\n# Answer\n\n-13x+3", "upstream": true}
+{"id": "math500-0928", "kind": "released", "case_id": "math500-prealgebra-874", "response": "Steps.\n\n# Answer\n\n116", "upstream": true}
+{"id": "math500-0929", "kind": "released", "case_id": "math500-algebra-524", "response": "Steps.\n\n# Answer\n\n4005", "upstream": true}
+{"id": "math500-0930", "kind": "released", "case_id": "math500-algebra-1143", "response": "Steps.\n\n# Answer\n\n17", "upstream": true}
+{"id": "math500-0931", "kind": "released", "case_id": "math500-precalculus-285", "response": "Steps.\n\n# Answer\n\n6", "upstream": true}
+{"id": "math500-0932", "kind": "released", "case_id": "math500-counting_and_probability-913", "response": "Steps.\n\n# Answer\n\n6", "upstream": true}
+{"id": "math500-0933", "kind": "released", "case_id": "math500-prealgebra-993", "response": "Steps.\n\n# Answer\n\n1250", "upstream": true}
+{"id": "math500-0934", "kind": "released", "case_id": "math500-prealgebra-993", "response": "Steps.\n\n# Answer\n\n$\\$1,250$", "upstream": true}
+{"id": "math500-0935", "kind": "released", "case_id": "math500-prealgebra-993", "response": "Steps.\n\n# Answer\n\n1,250", "upstream": true}
+{"id": "math500-0936", "kind": "released", "case_id": "math500-prealgebra-1251", "response": "Steps.\n\n# Answer\n\n8", "upstream": true}
+{"id": "math500-0937", "kind": "released", "case_id": "math500-geometry-686", "response": "Steps.\n\n# Answer\n\n18 + 2\\pi", "upstream": true}
+{"id": "math500-0938", "kind": "released", "case_id": "math500-geometry-686", "response": "Steps.\n\n# Answer\n\n2\\pi + 18", "upstream": true}
+{"id": "math500-0939", "kind": "released", "case_id": "math500-number_theory-533", "response": "Steps.\n\n# Answer\n\n1030", "upstream": true}
+{"id": "math500-0940", "kind": "released", "case_id": "math500-algebra-694", "response": "Steps.\n\n# Answer\n\n16", "upstream": true}
+{"id": "math500-0941", "kind": "released", "case_id": "math500-geometry-226", "response": "Steps.\n\n# Answer\n\n180", "upstream": true}
+{"id": "math500-0942", "kind": "released", "case_id": "math500-number_theory-1287", "response": "Steps.\n\n# Answer\n\n8", "upstream": true}
+{"id": "math500-0943", "kind": "released", "case_id": "math500-number_theory-466", "response": "Steps.\n\n# Answer\n\n1", "upstream": true}
+{"id": "math500-0944", "kind": "released", "case_id": "math500-algebra-1282", "response": "Steps.\n\n# Answer\n\n11", "upstream": true}
+{"id": "math500-0945", "kind": "released", "case_id": "math500-counting_and_probability-1114", "response": "Steps.\n\n# Answer\n\n11/36", "upstream": true}
+{"id": "math500-0946", "kind": "released", "case_id": "math500-counting_and_probability-339", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0947", "kind": "released", "case_id": "math500-number_theory-488", "response": "Steps.\n\n# Answer\n\n58", "upstream": true}
+{"id": "math500-0948", "kind": "released", "case_id": "math500-algebra-634", "response": "Steps.\n\n# Answer\n\n4", "upstream": true}
+{"id": "math500-0949", "kind": "released", "case_id": "math500-algebra-425", "response": "Steps.\n\n# Answer\n\n-128", "upstream": true}
+{"id": "math500-0950", "kind": "released", "case_id": "math500-geometry-1108", "response": "Steps.\n\n# Answer\n\n(2,4)", "upstream": true}
+{"id": "math500-0951", "kind": "released", "case_id": "math500-geometry-1108", "response": "Steps.\n\n# Answer\n\n(2, 4)", "upstream": true}
+{"id": "math500-0952", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n1 + 2\\sqrt{3}", "upstream": true}
+{"id": "math500-0953", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n2\\sqrt{3} + 1", "upstream": true}
+{"id": "math500-0954", "kind": "released", "case_id": "math500-prealgebra-1044", "response": "Steps.\n\n# Answer\n\n5.4", "upstream": true}
+{"id": "math500-0955", "kind": "released", "case_id": "math500-prealgebra-954", "response": "Steps.\n\n# Answer\n\n10", "upstream": true}
+{"id": "math500-0956", "kind": "released", "case_id": "math500-geometry-947", "response": "Steps.\n\n# Answer\n\n-\\frac{24}{25}", "upstream": true}
+{"id": "math500-0957", "kind": "released", "case_id": "math500-intermediate_algebra-860", "response": "Steps.\n\n# Answer\n\nellipse", "upstream": true}
+{"id": "math500-0958", "kind": "released", "case_id": "math500-intermediate_algebra-860", "response": "Steps.\n\n# Answer\n\nEllipse", "upstream": true}
+{"id": "math500-0959", "kind": "released", "case_id": "math500-algebra-276", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0960", "kind": "released", "case_id": "math500-algebra-24", "response": "Steps.\n\n# Answer\n\n2000", "upstream": true}
+{"id": "math500-0961", "kind": "released", "case_id": "math500-intermediate_algebra-2152", "response": "Steps.\n\n# Answer\n\n0", "upstream": true}
+{"id": "math500-0962", "kind": "released", "case_id": "math500-prealgebra-1730", "response": "Steps.\n\n# Answer\n\n6", "upstream": true}
+{"id": "math500-0963", "kind": "released", "case_id": "math500-precalculus-96", "response": "Steps.\n\n# Answer\n\n\\frac{7}{4}", "upstream": true}
+{"id": "math500-0964", "kind": "released", "case_id": "math500-precalculus-96", "response": "Steps.\n\n# Answer\n\n7/4", "upstream": true}
+{"id": "math500-0965", "kind": "released", "case_id": "math500-precalculus-96", "response": "Steps.\n\n# Answer\n\n1.75", "upstream": true}
+{"id": "math500-0966", "kind": "released", "case_id": "math500-number_theory-820", "response": "Steps.\n\n# Answer\n\n8", "upstream": true}
+{"id": "math500-0967", "kind": "released", "case_id": "math500-algebra-1547", "response": "Steps.\n\n# Answer\n\n6r^2 - 4r - 24", "upstream": true}
+{"id": "math500-0968", "kind": "released", "case_id": "math500-algebra-1547", "response": "Steps.\n\n# Answer\n\n6r^2-4r-24", "upstream": true}
+{"id": "math500-0969", "kind": "released", "case_id": "math500-algebra-1547", "response": "Steps.\n\n# Answer\n\n2(3r^2 - 2r - 12)", "upstream": true}
+{"id": "math500-0970", "kind": "released", "case_id": "math500-intermediate_algebra-776", "response": "Steps.\n\n# Answer\n\n3", "upstream": true}
+{"id": "math500-0971", "kind": "released", "case_id": "math500-algebra-1338", "response": "Steps.\n\n# Answer\n\n66", "upstream": true}
+{"id": "math500-0972", "kind": "released", "case_id": "math500-algebra-170", "response": "Steps.\n\n# Answer\n\n11", "upstream": true}
+{"id": "math500-0973", "kind": "released", "case_id": "math500-prealgebra-1865", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0974", "kind": "released", "case_id": "math500-counting_and_probability-1014", "response": "Steps.\n\n# Answer\n\n480", "upstream": true}
+{"id": "math500-0975", "kind": "released", "case_id": "math500-counting_and_probability-119", "response": "Steps.\n\n# Answer\n\n-125", "upstream": true}
+{"id": "math500-0976", "kind": "released", "case_id": "math500-geometry-538", "response": "Steps.\n\n# Answer\n\n(8,-2)", "upstream": true}
+{"id": "math500-0977", "kind": "released", "case_id": "math500-number_theory-1185", "response": "Steps.\n\n# Answer\n\n6", "upstream": true}
+{"id": "math500-0978", "kind": "released", "case_id": "math500-intermediate_algebra-955", "response": "Steps.\n\n# Answer\n\n17", "upstream": true}
+{"id": "math500-0979", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n20000/\\pi", "upstream": true}
+{"id": "math500-0980", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n20000/pi", "upstream": true}
+{"id": "math500-0981", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n20,000 / pi", "upstream": true}
+{"id": "math500-0982", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n\\frac{20000}{\\pi}", "upstream": true}
+{"id": "math500-0983", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n20000 / pi", "upstream": true}
+{"id": "math500-0984", "kind": "released", "case_id": "math500-intermediate_algebra-1111", "response": "Steps.\n\n# Answer\n\n100*(200/pi)", "upstream": true}
+{"id": "math500-0985", "kind": "released", "case_id": "math500-algebra-853", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0986", "kind": "released", "case_id": "math500-algebra-518", "response": "Steps.\n\n# Answer\n\n3/4", "upstream": true}
+{"id": "math500-0987", "kind": "released", "case_id": "math500-algebra-518", "response": "Steps.\n\n# Answer\n\n\\frac{3}{4}", "upstream": true}
+{"id": "math500-0988", "kind": "released", "case_id": "math500-algebra-518", "response": "Steps.\n\n# Answer\n\n3 / 4", "upstream": true}
+{"id": "math500-0989", "kind": "released", "case_id": "math500-algebra-518", "response": "Steps.\n\n# Answer\n\n0.75/1", "upstream": true}
+{"id": "math500-0990", "kind": "released", "case_id": "math500-algebra-1960", "response": "Steps.\n\n# Answer\n\n9", "upstream": true}
+{"id": "math500-0991", "kind": "released", "case_id": "math500-algebra-114", "response": "Steps.\n\n# Answer\n\n4", "upstream": true}
+{"id": "math500-0992", "kind": "released", "case_id": "math500-prealgebra-2019", "response": "Steps.\n\n# Answer\n\n4.5", "upstream": true}
+{"id": "math500-0993", "kind": "released", "case_id": "math500-precalculus-625", "response": "Steps.\n\n# Answer\n\n\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}", "upstream": true}
+{"id": "math500-0994", "kind": "released", "case_id": "math500-precalculus-779", "response": "Steps.\n\n# Answer\n\n-2 + i7", "upstream": true}
+{"id": "math500-0995", "kind": "released", "case_id": "math500-prealgebra-930", "response": "Steps.\n\n# Answer\n\n12", "upstream": true}
+{"id": "math500-0996", "kind": "released", "case_id": "math500-prealgebra-930", "response": "Steps.\n\n# Answer\n\n12 cm", "upstream": true}
+{"id": "math500-0997", "kind": "released", "case_id": "math500-geometry-967", "response": "Steps.\n\n# Answer\n\n72", "upstream": true}
+{"id": "math500-0998", "kind": "released", "case_id": "math500-geometry-967", "response": "Steps.\n\n# Answer\n\n72.0", "upstream": true}
+{"id": "math500-1008", "kind": "released", "case_id": "math500-intermediate_algebra-183", "response": "Steps.\n\n# Answer\n\n{1}", "upstream": false}
+{"id": "math500-1009", "kind": "released", "case_id": "math500-counting_and_probability-181", "response": "Steps.\n\n# Answer\n\n85/12", "upstream": false}
+{"id": "math500-1013", "kind": "released", "case_id": "math500-intermediate_algebra-776", "response": "Steps.\n\n# Answer\n\n1 - \\sqrt[3]{2}", "upstream": false}
+{"id": "math500-1015", "kind": "released", "case_id": "math500-precalculus-356", "response": "Steps.\n\n# Answer\n\ny = -\\frac{1}{2} x", "upstream": false}
+{"id": "math500-1027", "kind": "released", "case_id": "math500-intermediate_algebra-2046", "response": "Steps.\n\n# Answer\n\n-0.463", "upstream": false}
+{"id": "math500-1054", "kind": "released", "case_id": "math500-counting_and_probability-765", "response": "Steps.\n\n# Answer\n\n93", "upstream": false}
+{"id": "math500-1068", "kind": "released", "case_id": "math500-geometry-880", "response": "Steps.\n\n# Answer\n\n$\\sqrt{221}$", "upstream": false}
+{"id": "math500-1071", "kind": "released", "case_id": "math500-intermediate_algebra-1898", "response": "Steps.\n\n# Answer\n\n\\frac{99}{25}", "upstream": false}
+{"id": "math500-1079", "kind": "released", "case_id": "math500-intermediate_algebra-183", "response": "Steps.\n\n# Answer\n\n(0, \\frac{\\infty}{a})", "upstream": false}
+{"id": "math500-1080", "kind": "released", "case_id": "math500-algebra-1338", "response": "Steps.\n\n# Answer\n\n128.9318", "upstream": false}
+{"id": "math500-1093", "kind": "released", "case_id": "math500-number_theory-820", "response": "Steps.\n\n# Answer\n\n45", "upstream": false}
+{"id": "math500-1094", "kind": "released", "case_id": "math500-precalculus-659", "response": "Steps.\n\n# Answer\n\n5x + 8y + 14z + 22 = 0", "upstream": false}
+{"id": "math500-1102", "kind": "released", "case_id": "math500-precalculus-659", "response": "Steps.\n\n# Answer\n\n20x - 28y + 44z + 16 = 0", "upstream": false}
+{"id": "math500-1107", "kind": "released", "case_id": "math500-algebra-1035", "response": "Steps.\n\n# Answer\n\n2.25", "upstream": false}
+{"id": "math500-1130", "kind": "released", "case_id": "math500-number_theory-612", "response": "Steps.\n\n# Answer\n\n1", "upstream": false}
+{"id": "math500-1154", "kind": "released", "case_id": "math500-geometry-702", "response": "Steps.\n\n# Answer\n\n180", "upstream": false}
+{"id": "math500-1165", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n2\\sqrt{3} + 4", "upstream": false}
+{"id": "math500-1167", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n\\frac{2240}{78125}", "upstream": false}
+{"id": "math500-1172", "kind": "released", "case_id": "math500-intermediate_algebra-1806", "response": "Steps.\n\n# Answer\n\n3\\sqrt{2}", "upstream": false}
+{"id": "math500-1175", "kind": "released", "case_id": "math500-counting_and_probability-119", "response": "Steps.\n\n# Answer\n\n-\\frac{10^5}{8}", "upstream": false}
+{"id": "math500-1183", "kind": "released", "case_id": "math500-intermediate_algebra-1354", "response": "Steps.\n\n# Answer\n\n\\frac{999}{2}", "upstream": false}
+{"id": "math500-1195", "kind": "released", "case_id": "math500-counting_and_probability-731", "response": "Steps.\n\n# Answer\n\n1/k", "upstream": false}
+{"id": "math500-1209", "kind": "released", "case_id": "math500-prealgebra-1251", "response": "Steps.\n\n# Answer\n\n2", "upstream": false}
+{"id": "math500-1222", "kind": "released", "case_id": "math500-algebra-1519", "response": "Steps.\n\n# Answer\n\n$$\\frac{\\sqrt[3]{9}}{9}$$", "upstream": false}
+{"id": "math500-1223", "kind": "released", "case_id": "math500-precalculus-117", "response": "Steps.\n\n# Answer\n\n34.2", "upstream": false}
+{"id": "math500-1229", "kind": "released", "case_id": "math500-number_theory-1287", "response": "Steps.\n\n# Answer\n\n12", "upstream": false}
+{"id": "math500-1238", "kind": "released", "case_id": "math500-geometry-817", "response": "Steps.\n\n# Answer\n\n\\frac{49}{2\\sqrt{3}}", "upstream": false}
+{"id": "math500-1242", "kind": "released", "case_id": "math500-intermediate_algebra-2046", "response": "Steps.\n\n# Answer\n\n1.365", "upstream": false}
+{"id": "math500-1250", "kind": "released", "case_id": "math500-number_theory-820", "response": "Steps.\n\n# Answer\n\n248", "upstream": false}
+{"id": "math500-1260", "kind": "released", "case_id": "math500-algebra-114", "response": "Steps.\n\n# Answer\n\n2^{\\frac 53}", "upstream": false}
+{"id": "math500-1263", "kind": "released", "case_id": "math500-intermediate_algebra-362", "response": "Steps.\n\n# Answer\n\n2\\sqrt{101} + 2\\sqrt{141}", "upstream": false}
+{"id": "math500-1264", "kind": "released", "case_id": "math500-geometry-947", "response": "Steps.\n\n# Answer\n\n4", "upstream": false}
+{"id": "math500-1265", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n\\frac{13\\sqrt{3}}{4}", "upstream": false}
+{"id": "math500-1270", "kind": "released", "case_id": "math500-intermediate_algebra-2146", "response": "Steps.\n\n# Answer\n\n361", "upstream": false}
+{"id": "math500-1274", "kind": "released", "case_id": "math500-intermediate_algebra-183", "response": "Steps.\n\n# Answer\n\n2", "upstream": false}
+{"id": "math500-1277", "kind": "released", "case_id": "math500-counting_and_probability-377", "response": "Steps.\n\n# Answer\n\n0.01075", "upstream": false}
+{"id": "math500-1283", "kind": "released", "case_id": "math500-algebra-2780", "response": "Steps.\n\n# Answer\n\n37.80", "upstream": false}
+{"id": "math500-1305", "kind": "released", "case_id": "math500-geometry-686", "response": "Steps.\n\n# Answer\n\n18 + 2 \\pi (\\sqrt{8 - 4 \\cos 40^{\\circ}} + 1)", "upstream": false}
+{"id": "math500-1306", "kind": "released", "case_id": "math500-precalculus-779", "response": "Steps.\n\n# Answer\n\n-28/\\sqrt{53} + i(45/\\sqrt{53})", "upstream": false}
+{"id": "math500-1307", "kind": "released", "case_id": "math500-geometry-226", "response": "Steps.\n\n# Answer\n\n0", "upstream": false}
+{"id": "math500-1313", "kind": "released", "case_id": "math500-counting_and_probability-525", "response": "Steps.\n\n# Answer\n\n720", "upstream": false}
+{"id": "math500-1317", "kind": "released", "case_id": "math500-precalculus-1056", "response": "Steps.\n\n# Answer\n\n79.948", "upstream": false}
+{"id": "math500-1338", "kind": "released", "case_id": "math500-prealgebra-954", "response": "Steps.\n\n# Answer\n\n0.9", "upstream": false}
+{"id": "math500-1340", "kind": "released", "case_id": "math500-geometry-283", "response": "Steps.\n\n# Answer\n\n6 + 6 \\cdot \\sqrt{2}", "upstream": false}
+{"id": "math500-1352", "kind": "released", "case_id": "math500-precalculus-779", "response": "Steps.\n\n# Answer\n\n-2.135 + 6.894i", "upstream": false}
+{"id": "math500-1378", "kind": "released", "case_id": "math500-intermediate_algebra-607", "response": "Steps.\n\n# Answer\n\n12166", "upstream": false}
+{"id": "math500-1384", "kind": "released", "case_id": "math500-counting_and_probability-159", "response": "Steps.\n\n# Answer\n\n210", "upstream": false}
+{"id": "math500-1401", "kind": "released", "case_id": "math500-intermediate_algebra-558", "response": "Steps.\n\n# Answer\n\nNo such values of $\\lambda$ exist.", "upstream": false}
+{"id": "math500-1404", "kind": "released", "case_id": "math500-intermediate_algebra-2152", "response": "Steps.\n\n# Answer\n\n-2", "upstream": false}
+{"id": "math500-1410", "kind": "released", "case_id": "math500-precalculus-659", "response": "Steps.\n\n# Answer\n\n10x - 7y - 11z + 18 = 0", "upstream": false}
+{"id": "math500-1412", "kind": "released", "case_id": "math500-number_theory-679", "response": "Steps.\n\n# Answer\n\n12", "upstream": false}
+{"id": "math500-1414", "kind": "released", "case_id": "math500-intermediate_algebra-183", "response": "Steps.\n\n# Answer\n\n\\{x \\in \\mathbb{R} \\mid x > 0\\}", "upstream": false}
+{"id": "math500-1423", "kind": "released", "case_id": "math500-intermediate_algebra-207", "response": "Steps.\n\n# Answer\n\n\\frac{-2 - \\sqrt{5}}{4}", "upstream": false}
+{"id": "math500-1432", "kind": "released", "case_id": "math500-precalculus-1303", "response": "Steps.\n\n# Answer\n\n4.025", "upstream": false}
+{"id": "math500-1437", "kind": "released", "case_id": "math500-geometry-615", "response": "Steps.\n\n# Answer\n\n216", "upstream": false}
+{"id": "math500-1439", "kind": "released", "case_id": "math500-number_theory-488", "response": "Steps.\n\n# Answer\n\n61", "upstream": false}
+{"id": "math500-1441", "kind": "released", "case_id": "math500-prealgebra-1640", "response": "Steps.\n\n# Answer\n\n72", "upstream": false}
+{"id": "math500-1452", "kind": "released", "case_id": "math500-counting_and_probability-181", "response": "Steps.\n\n# Answer\n\n18", "upstream": false}
+{"id": "math500-1455", "kind": "released", "case_id": "math500-geometry-817", "response": "Steps.\n\n# Answer\n\n2", "upstream": false}
+{"id": "math500-1459", "kind": "released", "case_id": "math500-intermediate_algebra-207", "response": "Steps.\n\n# Answer\n\n2(\\cos(2\\pi k/5) + 1)(\\cos(2\\pi k/5) - 1)", "upstream": false}
+{"id": "math500-1467", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n\\frac{13\\sqrt{3}}{3}", "upstream": false}
+{"id": "math500-1468", "kind": "released", "case_id": "math500-algebra-114", "response": "Steps.\n\n# Answer\n\n4^{\\frac 32}", "upstream": false}
+{"id": "math500-1470", "kind": "released", "case_id": "math500-intermediate_algebra-662", "response": "Steps.\n\n# Answer\n\n-\\frac{90}{7}", "upstream": false}
+{"id": "math500-1475", "kind": "released", "case_id": "math500-precalculus-1056", "response": "Steps.\n\n# Answer\n\n[*] The region of the volume enclosed by $S$ is the interior of a sphere with radius 6 and center at the origin.", "upstream": false}
+{"id": "math500-1481", "kind": "released", "case_id": "math500-geometry-947", "response": "Steps.\n\n# Answer\n\n\\frac{250 - \\sqrt{674}}{5 \\sqrt{674}}", "upstream": false}
+{"id": "math500-1486", "kind": "released", "case_id": "math500-geometry-711", "response": "Steps.\n\n# Answer\n\n\\frac{\\sqrt{11}}{4} + 2 \\sqrt{3}", "upstream": false}
+{"id": "math500-1489", "kind": "released", "case_id": "math500-number_theory-488", "response": "Steps.\n\n# Answer\n\n71", "upstream": false}
+{"id": "math500-1491", "kind": "released", "case_id": "math500-intermediate_algebra-2046", "response": "Steps.\n\n# Answer\n\nThere are no real solutions.", "upstream": false}
+{"id": "math500-1497", "kind": "released", "case_id": "math500-counting_and_probability-159", "response": "Steps.\n\n# Answer\n\n1 / 79200", "upstream": false}
+{"id": "math500-1498", "kind": "released", "case_id": "math500-algebra-1282", "response": "Steps.\n\n# Answer\n\n1", "upstream": false}

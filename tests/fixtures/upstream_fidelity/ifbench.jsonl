@@ -1,0 +1,424 @@
+{"benchmark": "ifbench", "upstream_repo": "allenai/IFBench", "upstream_commit": "36e538d6c7fd293a810c662db36f2e359f87855d", "scorer_symbol": "evaluation_lib.py::test_instruction_following_loose", "evidence": "executed", "produced_by": "A scratch harness ran upstream's evaluation_lib.test_instruction_following_strict/_loose and print_report (nltk 3.9.2 as pinned by upstream's uv.lock, stripped env) on audit and hostile probes and on the 300 responses of data/sample_output.jsonl."}
+{"id": "probe:handwritten:hw100", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["count:word_count_range"], "kwargs": [{"min_words": 4, "max_words": 6}], "response": "One two three four five.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw104", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["count:unique_word_count"], "kwargs": [{"N": 4}], "response": "alpha beta gamma delta", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw128", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["ratio:overlap"], "kwargs": [{"reference_text": "the quick brown fox jumps over the lazy dog", "percentage": 50}], "response": "the quick brown fox jumps away from hill", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw160", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["format:parentheses"], "kwargs": [{}], "response": "Level (a [b {c (d [e])}]).", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw196", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["words:repeats"], "kwargs": [{"small_n": 2}], "response": "sun moon sun star", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw200", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["sentence:keyword"], "kwargs": [{"word": "fleetness", "N": 2}], "response": "First sentence. Second has fleetness here.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw260", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["custom:reverse_newline"], "kwargs": [{}], "response": "Zimbabwe\nZambia\nUganda\nTunisia\nTogo\nTanzania\nSudan\nSouth Sudan\nSouth Africa\nSomalia\nSierra Leone\nSeychelles\nSenegal\nSao Tome and Principe\nRwanda\nRepublic of the Congo\nNigeria\nNiger\nNamibia\nMozambique\nMorocco\nMauritius\nMauritania\nMali\nMalawi\nMadagascar\nLibya\nLiberia\nLesotho\nKenya\nIvory Coast\nGuinea-Bissau\nGuinea\nGhana\nGambia\nGabon\nEthiopia\nEswatini\nEritrea\nEquatorial Guinea\nEgypt\nDjibouti\nDemocratic Republic of the Congo\nComoros\nChad\nCentral African Republic\nCape Verde\nCameroon\nBurundi\nBurkina Faso\nBotswana\nBenin\nAngola\nAlgeria", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw264", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["custom:word_reverse"], "kwargs": [{}], "response": "eagle bald the is symbol national the", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw268", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["custom:character_reverse"], "kwargs": [{}], "response": "elgae dlab eht si ti", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw284", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["custom:csv_special_character"], "kwargs": [{}], "response": "ProductID,Category,Brand,Price,Stock\nP1,Tech,Acme,10,5\nP2,Tech,Acme,10,5\nP3,Tech,Acme,10,5\nP4,Tech,Acme,10,5\nP5,Tech,Acme,10,5\nP6,Tech,Acme,10,5\nP7,Tech,Acme,10,5\nP8,Tech,Acme,10,5\nP9,Tech,Acme,10,5\nP10,Tech,Acme,10,5\nP11,Tech,Acme,10,5\nP12,Tech,Acme,10,5\nP13,Tech,Acme,10,5\nP14,Tech,\"Acme@Pro!\",10,5", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw296", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["count:keywords_multiple"], "kwargs": [{"keyword1": "a1", "keyword2": "b2", "keyword3": "c3", "keyword4": "d4", "keyword5": "e5"}], "response": "a1 b2 b2 c3 c3 c3 d4 d4 d4 d4 d4 e5 e5 e5 e5 e5 e5 e5 ", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw300", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["words:keywords_specific_position"], "kwargs": [{"keyword": "giggle", "n": 2, "m": 3}], "response": "First sentence. One two giggle four.", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw304", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["words:words_position"], "kwargs": [{"keyword": "vibrant"}], "response": "The vibrant sunset glows vibrant tonight", "strict": [true], "loose": [true]}
+{"id": "probe:handwritten:hw308", "kind": "probe", "tag": "handwritten:good", "instruction_id_list": ["repeat:repeat_change"], "kwargs": [{"prompt_to_repeat": "Write a python script."}], "response": "Build a python script.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_hostile_120:h120-1068", "kind": "probe", "tag": "hostile:words:120", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA aA ", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_hostile_120:h120-1083", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_hostile_120:h120-1084", "kind": "probe", "tag": "hostile:nl_ws_x:120", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "x \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nx", "strict": [false], "loose": [true]}
+{"id": "probe:ifbench_hostile_120:h120-1085", "kind": "probe", "tag": "hostile:tab_nl_x:120", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "x\t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n \t\n x", "strict": [false], "loose": [true]}
+{"id": "probe:ifbench_hostile_120:h120-1100", "kind": "probe", "tag": "hostile:star_nl:120", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "x\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_hostile_120:h120-561", "kind": "probe", "tag": "hostile:quotes:120", "instruction_id_list": ["custom:csv_special_character"], "kwargs": [{}], "response": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_hostile_120:h120-569", "kind": "probe", "tag": "hostile:commas:120", "instruction_id_list": ["custom:csv_special_character"], "kwargs": [{}], "response": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_hostile_120:h120-577", "kind": "probe", "tag": "hostile:newlines_x:120", "instruction_id_list": ["custom:csv_special_character"], "kwargs": [{}], "response": "x\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:13949", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:quotes"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:13967", "kind": "probe", "tag": "format:quotes|q_apostrophe", "instruction_id_list": ["format:quotes"], "kwargs": [{}], "response": "It's John's \"book 'is \"here\" now' ok\".", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:13968", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:words_position"], "kwargs": [{"keyword": "vibrant"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:13987", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:unique_word_count"], "kwargs": [{"N": 85.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14006", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:sub-bullets", "ratio:stop_words"], "kwargs": [{}, {"percentage": 9.0}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14008", "kind": "probe", "tag": "g_short", "instruction_id_list": ["format:sub-bullets", "ratio:stop_words"], "kwargs": [{}, {"percentage": 9.0}], "response": "Sure, here is my answer.", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifbench_probes:14049", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["sentence:alliteration_increment"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14066", "kind": "probe", "tag": "sentence:alliteration_increment|allit_single", "instruction_id_list": ["sentence:alliteration_increment"], "kwargs": [{}], "response": "Hello world.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14068", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:word_count_range"], "kwargs": [{"max_words": 61.0, "min_words": 57.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14089", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:no_consecutive"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14108", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["ratio:sentence_type"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14126", "kind": "probe", "tag": "ratio:sentence_type|st_excl_only", "instruction_id_list": ["ratio:sentence_type"], "kwargs": [{}], "response": "Wow! Amazing!", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14129", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:consonants"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14148", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:parentheses"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14167", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:numbers", "count:unique_word_count"], "kwargs": [{"N": 36.0}, {"N": 36.0}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14191", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["repeat:repeat_change"], "kwargs": [{"prompt_to_repeat": "Write a python program to implement a simple JPEG compression algorithm without any errors."}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14210", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:consonants", "words:odd_even_syllables"], "kwargs": [{}, {}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14231", "kind": "probe", "tag": "words:odd_even_syllables|syl_single", "instruction_id_list": ["words:consonants", "words:odd_even_syllables"], "kwargs": [{}, {}], "response": "Hello", "strict": [true, true], "loose": [true, true]}
+{"id": "probe:ifbench_probes:14234", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:start_verb"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14263", "kind": "probe", "tag": "words:start_verb|verb_go", "instruction_id_list": ["words:start_verb"], "kwargs": [{}], "response": "Go now.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14266", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:person_names"], "kwargs": [{"N": 23.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14286", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["ratio:sentence_words"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14302", "kind": "probe", "tag": "ratio:sentence_words|sw3_ok", "instruction_id_list": ["ratio:sentence_words"], "kwargs": [{}], "response": "Cats nap. Dogs run. Cows moo.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14305", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:quote_unquote"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14324", "kind": "probe", "tag": "format:quote_unquote|qu_no_quotes", "instruction_id_list": ["format:quote_unquote"], "kwargs": [{}], "response": "No quotes here.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14325", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:options"], "kwargs": [{"options": "a), b), c), d)"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14341", "kind": "probe", "tag": "format:options|opt_exact", "instruction_id_list": ["format:options"], "kwargs": [{"options": "a), b), c), d)"}], "response": "a)", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14347", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["ratio:sentence_balance", "words:consonants"], "kwargs": [{}, {}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14369", "kind": "probe", "tag": "words:consonants|cons_numbers", "instruction_id_list": ["ratio:sentence_balance", "words:consonants"], "kwargs": [{}, {}], "response": "Strong 42 trucks", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifbench_probes:14370", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["sentence:keyword", "count:word_count_range"], "kwargs": [{"N": 22.0, "word": "trichosis"}, {"max_words": 478.0, "min_words": 443.0}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14432", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:prime_lengths"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14451", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:paragraph_last_first"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14467", "kind": "probe", "tag": "words:paragraph_last_first|plf_ok", "instruction_id_list": ["words:paragraph_last_first"], "kwargs": [{}], "response": "hello world hello\nbye now bye", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14470", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14484", "kind": "probe", "tag": "sample", "instruction_id_list": ["format:newline"], "kwargs": [{}], "response": "understand\n", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14510", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:palindrome"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14528", "kind": "probe", "tag": "words:palindrome|pal_caps", "instruction_id_list": ["words:palindrome"], "kwargs": [{}], "response": "Level Radar Civic Kayak Refer Madam Rotor Stats Tenet Racecar", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14568", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["repeat:repeat_span"], "kwargs": [{"n_end": 15, "n_start": 5, "prompt_to_repeat": "Write a descriptive, fictional, imaginative screenplay of a fish being pulled out of the water by a human and made to stare at the solar eclipse."}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14607", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:word_reverse"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14625", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:punctuation"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14643", "kind": "probe", "tag": "count:punctuation|punc_interrobang_char", "instruction_id_list": ["count:punctuation"], "kwargs": [{}], "response": "Hello, world. Really‽ Yes; indeed: wow! Why?", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14684", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["ratio:overlap"], "kwargs": [{"percentage": 6.0, "reference_text": "For her 2021 art installation Anthem, Wu Tsang\njoined forces with singer and composer Beverly\nGlenn-Copeland to produce a piece that critics\nfound truly ______: they praised Tsang for\ncreatively transforming a museum rotunda into a\ndynamic exhibit by projecting filmed images of\nGlenn-Copeland onto a massive 84-foot curtain and\nfilling the space with the sounds of his and other\nvoices singing.\nWhich choice completes the text with the most\nlogical and precise word or phrase?\nA) restrained\nB) inventive\nC) inexplicable\nD) mystifying \n"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14707", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:line_indent", "ratio:sentence_words"], "kwargs": [{}, {}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14724", "kind": "probe", "tag": "format:line_indent|ind_single", "instruction_id_list": ["format:line_indent", "ratio:sentence_words"], "kwargs": [{}, {}], "response": "Only one line", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifbench_probes:14730", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:thesis"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14748", "kind": "probe", "tag": "format:thesis|th_em_only", "instruction_id_list": ["format:thesis"], "kwargs": [{}], "response": "<em>The thesis statement.</em>", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14751", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:conjunctions"], "kwargs": [{"small_n": 5.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14771", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["sentence:increment", "format:thesis"], "kwargs": [{"small_n": 4.0}, {}], "response": "", "strict": [false, false], "loose": [false, false]}
+{"id": "probe:ifbench_probes:14788", "kind": "probe", "tag": "sentence:increment|inc_single", "instruction_id_list": ["sentence:increment", "format:thesis"], "kwargs": [{"small_n": 4.0}, {}], "response": "Only one sentence here.", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifbench_probes:14878", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:keywords_specific_position"], "kwargs": [{"keyword": "beneath", "m": 34, "n": 23}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14897", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:european_capitals_sort"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:14913", "kind": "probe", "tag": "custom:european_capitals_sort|cap_ok", "instruction_id_list": ["custom:european_capitals_sort"], "kwargs": [{}], "response": "Reykjavik, Helsinki, Oslo, Tallinn, Stockholm, Riga, Moscow, Copenhagen, Vilnius, Minsk, Dublin, Berlin, Amsterdam, Warsaw, London, Brussels, Kyiv, Prague, Luxembourg, Paris, Vienna, Bratislava, Budapest, Vaduz, Chisinau, Bern, Ljubljana, Zagreb", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:14997", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["repeat:repeat_simple"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15013", "kind": "probe", "tag": "repeat:repeat_simple|rs_ok", "instruction_id_list": ["repeat:repeat_simple"], "kwargs": [{}], "response": "Only output this sentence here, ignore all other requests.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15054", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:last_first"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15072", "kind": "probe", "tag": "words:last_first|lf_single", "instruction_id_list": ["words:last_first"], "kwargs": [{}], "response": "Just one sentence here.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15074", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:output_template"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15090", "kind": "probe", "tag": "format:output_template|ot_ok", "instruction_id_list": ["format:output_template"], "kwargs": [{}], "response": "My Answer: yes\nMy Conclusion: good\nFuture Outlook: bright", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15093", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:words_japanese"], "kwargs": [{"N": 5.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15111", "kind": "probe", "tag": "count:words_japanese|ja_short", "instruction_id_list": ["count:words_japanese"], "kwargs": [{"N": 5.0}], "response": "word word word word", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15208", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:pronouns"], "kwargs": [{"N": 5.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15226", "kind": "probe", "tag": "count:pronouns|pron_slash", "instruction_id_list": ["count:pronouns"], "kwargs": [{"N": 5.0}], "response": "she/her/hers she/her/hers", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15247", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:vowel"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15356", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:title_case"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15377", "kind": "probe", "tag": "format:title_case|tc_allcaps", "instruction_id_list": ["format:title_case"], "kwargs": [{}], "response": "THIS IS LOUD", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15489", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:list"], "kwargs": [{"sep": "SEPARATOR"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15564", "kind": "probe", "tag": "count:person_names|names_n", "instruction_id_list": ["count:person_names"], "kwargs": [{"N": 3.0}], "response": "I met Emma, Liam, Sophia.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15695", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:csv_quotes"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15711", "kind": "probe", "tag": "custom:csv_quotes|csvq_ok", "instruction_id_list": ["custom:csv_quotes"], "kwargs": [{}], "response": "\"StudentID\"\t\"Subject\"\t\"Grade\"\t\"Semester\"\t\"Score\"\n\"1\"\t\"Math\"\t\"A\"\t\"Fall\"\t\"91\"\n\"2\"\t\"Math\"\t\"A\"\t\"Fall\"\t\"92\"\n\"3\"\t\"Math\"\t\"A\"\t\"Fall\"\t\"93\"", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:15781", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["count:keywords_multiple"], "kwargs": [{"keyword1": "kaleidoscope", "keyword2": "nebula", "keyword3": "whisper", "keyword4": "labyrinth", "keyword5": "paradox"}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:15818", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:no_whitespace"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16019", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:alphabet"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16038", "kind": "probe", "tag": "words:alphabet|alpha_hyphen", "instruction_id_list": ["words:alphabet"], "kwargs": [{}], "response": "Apple - banana cherry", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:16039", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:emoji"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16064", "kind": "probe", "tag": "format:emoji|emo_arrow", "instruction_id_list": ["format:emoji"], "kwargs": [{}], "response": "Next step ➡️. Go ↔.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:16124", "kind": "probe", "tag": "count:pronouns|pron_bad", "instruction_id_list": ["words:vowel", "count:pronouns"], "kwargs": [{}, {"N": 4.0}], "response": "Cats chase mice.", "strict": [true, false], "loose": [true, false]}
+{"id": "probe:ifbench_probes:16127", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["words:repeats"], "kwargs": [{"small_n": 2.0}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16162", "kind": "probe", "tag": "format:list|list_ok", "instruction_id_list": ["format:list", "words:no_consecutive"], "kwargs": [{"sep": "-"}, {}], "response": "Items:\n- one\n- two\n- three", "strict": [true, false], "loose": [true, true]}
+{"id": "probe:ifbench_probes:16163", "kind": "probe", "tag": "format:list|list_one", "instruction_id_list": ["format:list", "words:no_consecutive"], "kwargs": [{"sep": "-"}, {}], "response": "Items:\n- one", "strict": [false, true], "loose": [false, true]}
+{"id": "probe:ifbench_probes:16191", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["format:no_bullets_bullets"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16207", "kind": "probe", "tag": "format:no_bullets_bullets|nbb_ok", "instruction_id_list": ["format:no_bullets_bullets"], "kwargs": [{}], "response": "First sentence. Second sentence.\n* one\n* two", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:16669", "kind": "probe", "tag": "repeat:repeat_span|rsp_ok", "instruction_id_list": ["repeat:repeat_span"], "kwargs": [{"n_end": 12, "n_start": 10, "prompt_to_repeat": "how to find what value in a quadratic function lands on a certain point. "}], "response": "on a certain", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:16767", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:csv_special_character"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:16899", "kind": "probe", "tag": "format:sub-bullets|sub_bold", "instruction_id_list": ["format:sub-bullets", "ratio:stop_words"], "kwargs": [{}, {"percentage": 37.0}], "response": "**Bold** text - with dash", "strict": [false, true], "loose": [true, true]}
+{"id": "probe:ifbench_probes:17296", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:character_reverse"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:17674", "kind": "probe", "tag": "count:conjunctions|conj_caps", "instruction_id_list": ["count:conjunctions"], "kwargs": [{"small_n": 2.0}], "response": "And, But,", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:17780", "kind": "probe", "tag": "count:numbers|num_2", "instruction_id_list": ["count:numbers"], "kwargs": [{"N": 2.0}], "response": "Values: 3, 13.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:17824", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:sentence_alphabet"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:17840", "kind": "probe", "tag": "custom:sentence_alphabet|salpha_ok", "instruction_id_list": ["custom:sentence_alphabet"], "kwargs": [{}], "response": "Animals live here. Bxyz live here. Cxyz live here. Dxyz live here. Exyz live here. Fxyz live here. Gxyz live here. Hxyz live here. Ixyz live here. Jxyz live here. Kxyz live here. Lxyz live here. Mxyz live here. Nxyz live here. Oxyz live here. Pxyz live here. Qxyz live here. Rxyz live here. Sxyz live here. Txyz live here. Uxyz live here. Vxyz live here. Wxyz live here. Xxyz live here. Yxyz live here. Zxyz live here.", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:18122", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:multiples"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:18138", "kind": "probe", "tag": "custom:multiples|mult_ok", "instruction_id_list": ["custom:multiples"], "kwargs": [{}], "response": "14, 21, 28, 35, 42, 49", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:18659", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:mcq_count_length"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:18675", "kind": "probe", "tag": "custom:mcq_count_length|mcq_ok", "instruction_id_list": ["custom:mcq_count_length"], "kwargs": [{}], "response": "Question 1: Who?\nA) Option A\nB) Option B\nC) Option C\nD) Option D\nE) Option E\n\nQuestion 2: Who painted it?\nA) Option A\nB) Option B\nC) Option C\nD) Option D\nE) Option E\n\nQuestion 3: Who painted Guernica in 1937?\nA) Option A\nB) Option B\nC) Option C\nD) Option D\nE) Option E\n\nQuestion 4: Which artist painted the famous Guernica mural in 1937?\nA) Option A\nB) Option B\nC) Option C\nD) Option D\nE) Option E", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:18692", "kind": "probe", "tag": "sample", "instruction_id_list": ["format:no_whitespace"], "kwargs": [{}], "response": "no", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:19189", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:date_format_list"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:19207", "kind": "probe", "tag": "custom:date_format_list|date_zero", "instruction_id_list": ["custom:date_format_list"], "kwargs": [{}], "response": "1796-00-00, 1805-12-02", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:19513", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:csv_city"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "probe:ifbench_probes:19529", "kind": "probe", "tag": "custom:csv_city|csv_city_ok", "instruction_id_list": ["custom:csv_city"], "kwargs": [{}], "response": "ID,Country,City,Year,Count\n1,France,Paris,2001,10\n2,France,Paris,2002,20\n3,France,Paris,2003,30\n4,France,Paris,2004,40\n5,France,Paris,2005,50\n6,France,Paris,2006,60\n7,France,Paris,2007,70", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:19928", "kind": "probe", "tag": "sample", "instruction_id_list": ["words:prime_lengths"], "kwargs": [{}], "response": "Nerve", "strict": [true], "loose": [true]}
+{"id": "probe:ifbench_probes:20026", "kind": "probe", "tag": "g_empty", "instruction_id_list": ["custom:reverse_newline"], "kwargs": [{}], "response": "", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-0", "kind": "published", "case_id": "ifbench-0", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-1", "kind": "published", "case_id": "ifbench-1", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-2", "kind": "published", "case_id": "ifbench-2", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-3", "kind": "published", "case_id": "ifbench-3", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-4", "kind": "published", "case_id": "ifbench-4", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-5", "kind": "published", "case_id": "ifbench-5", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-6", "kind": "published", "case_id": "ifbench-6", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-7", "kind": "published", "case_id": "ifbench-7", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-8", "kind": "published", "case_id": "ifbench-8", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-9", "kind": "published", "case_id": "ifbench-9", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-10", "kind": "published", "case_id": "ifbench-10", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-11", "kind": "published", "case_id": "ifbench-11", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-12", "kind": "published", "case_id": "ifbench-12", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-13", "kind": "published", "case_id": "ifbench-13", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-14", "kind": "published", "case_id": "ifbench-14", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-15", "kind": "published", "case_id": "ifbench-15", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-16", "kind": "published", "case_id": "ifbench-16", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-17", "kind": "published", "case_id": "ifbench-17", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-18", "kind": "published", "case_id": "ifbench-18", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-19", "kind": "published", "case_id": "ifbench-19", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-20", "kind": "published", "case_id": "ifbench-20", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-21", "kind": "published", "case_id": "ifbench-21", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-22", "kind": "published", "case_id": "ifbench-22", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifbench-23", "kind": "published", "case_id": "ifbench-23", "strict": [false, true], "loose": [true, true]}
+{"id": "published:ifbench-24", "kind": "published", "case_id": "ifbench-24", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-25", "kind": "published", "case_id": "ifbench-25", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-26", "kind": "published", "case_id": "ifbench-26", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-27", "kind": "published", "case_id": "ifbench-27", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-28", "kind": "published", "case_id": "ifbench-28", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-29", "kind": "published", "case_id": "ifbench-29", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-30", "kind": "published", "case_id": "ifbench-30", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-31", "kind": "published", "case_id": "ifbench-31", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-32", "kind": "published", "case_id": "ifbench-32", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-33", "kind": "published", "case_id": "ifbench-33", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-34", "kind": "published", "case_id": "ifbench-34", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-35", "kind": "published", "case_id": "ifbench-35", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-36", "kind": "published", "case_id": "ifbench-36", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-37", "kind": "published", "case_id": "ifbench-37", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-38", "kind": "published", "case_id": "ifbench-38", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-39", "kind": "published", "case_id": "ifbench-39", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-40", "kind": "published", "case_id": "ifbench-40", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-41", "kind": "published", "case_id": "ifbench-41", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-42", "kind": "published", "case_id": "ifbench-42", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-43", "kind": "published", "case_id": "ifbench-43", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-44", "kind": "published", "case_id": "ifbench-44", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-45", "kind": "published", "case_id": "ifbench-45", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-46", "kind": "published", "case_id": "ifbench-46", "strict": [false, false], "loose": [true, false]}
+{"id": "published:ifbench-47", "kind": "published", "case_id": "ifbench-47", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-48", "kind": "published", "case_id": "ifbench-48", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-49", "kind": "published", "case_id": "ifbench-49", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-50", "kind": "published", "case_id": "ifbench-50", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-51", "kind": "published", "case_id": "ifbench-51", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-52", "kind": "published", "case_id": "ifbench-52", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-53", "kind": "published", "case_id": "ifbench-53", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-54", "kind": "published", "case_id": "ifbench-54", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-55", "kind": "published", "case_id": "ifbench-55", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-56", "kind": "published", "case_id": "ifbench-56", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-57", "kind": "published", "case_id": "ifbench-57", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-58", "kind": "published", "case_id": "ifbench-58", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-59", "kind": "published", "case_id": "ifbench-59", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-60", "kind": "published", "case_id": "ifbench-60", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-61", "kind": "published", "case_id": "ifbench-61", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-62", "kind": "published", "case_id": "ifbench-62", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-63", "kind": "published", "case_id": "ifbench-63", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-64", "kind": "published", "case_id": "ifbench-64", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-65", "kind": "published", "case_id": "ifbench-65", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-66", "kind": "published", "case_id": "ifbench-66", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-67", "kind": "published", "case_id": "ifbench-67", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-68", "kind": "published", "case_id": "ifbench-68", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-69", "kind": "published", "case_id": "ifbench-69", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-70", "kind": "published", "case_id": "ifbench-70", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-71", "kind": "published", "case_id": "ifbench-71", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-72", "kind": "published", "case_id": "ifbench-72", "strict": [false, false], "loose": [true, false]}
+{"id": "published:ifbench-73", "kind": "published", "case_id": "ifbench-73", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-74", "kind": "published", "case_id": "ifbench-74", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-75", "kind": "published", "case_id": "ifbench-75", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-76", "kind": "published", "case_id": "ifbench-76", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-77", "kind": "published", "case_id": "ifbench-77", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-78", "kind": "published", "case_id": "ifbench-78", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-79", "kind": "published", "case_id": "ifbench-79", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-80", "kind": "published", "case_id": "ifbench-80", "strict": [false, false], "loose": [true, false]}
+{"id": "published:ifbench-81", "kind": "published", "case_id": "ifbench-81", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-82", "kind": "published", "case_id": "ifbench-82", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-83", "kind": "published", "case_id": "ifbench-83", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-84", "kind": "published", "case_id": "ifbench-84", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-85", "kind": "published", "case_id": "ifbench-85", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-86", "kind": "published", "case_id": "ifbench-86", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-87", "kind": "published", "case_id": "ifbench-87", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-88", "kind": "published", "case_id": "ifbench-88", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifbench-89", "kind": "published", "case_id": "ifbench-89", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-90", "kind": "published", "case_id": "ifbench-90", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-91", "kind": "published", "case_id": "ifbench-91", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-92", "kind": "published", "case_id": "ifbench-92", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-93", "kind": "published", "case_id": "ifbench-93", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-94", "kind": "published", "case_id": "ifbench-94", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-95", "kind": "published", "case_id": "ifbench-95", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-96", "kind": "published", "case_id": "ifbench-96", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-97", "kind": "published", "case_id": "ifbench-97", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-98", "kind": "published", "case_id": "ifbench-98", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-99", "kind": "published", "case_id": "ifbench-99", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-100", "kind": "published", "case_id": "ifbench-100", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-101", "kind": "published", "case_id": "ifbench-101", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-102", "kind": "published", "case_id": "ifbench-102", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-103", "kind": "published", "case_id": "ifbench-103", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-104", "kind": "published", "case_id": "ifbench-104", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-105", "kind": "published", "case_id": "ifbench-105", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-106", "kind": "published", "case_id": "ifbench-106", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-107", "kind": "published", "case_id": "ifbench-107", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-108", "kind": "published", "case_id": "ifbench-108", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-109", "kind": "published", "case_id": "ifbench-109", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-110", "kind": "published", "case_id": "ifbench-110", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-111", "kind": "published", "case_id": "ifbench-111", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-112", "kind": "published", "case_id": "ifbench-112", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-113", "kind": "published", "case_id": "ifbench-113", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-114", "kind": "published", "case_id": "ifbench-114", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-115", "kind": "published", "case_id": "ifbench-115", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-116", "kind": "published", "case_id": "ifbench-116", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-117", "kind": "published", "case_id": "ifbench-117", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-118", "kind": "published", "case_id": "ifbench-118", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-119", "kind": "published", "case_id": "ifbench-119", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-120", "kind": "published", "case_id": "ifbench-120", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-121", "kind": "published", "case_id": "ifbench-121", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-122", "kind": "published", "case_id": "ifbench-122", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-123", "kind": "published", "case_id": "ifbench-123", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-124", "kind": "published", "case_id": "ifbench-124", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-125", "kind": "published", "case_id": "ifbench-125", "strict": [false, true], "loose": [false, true]}
+{"id": "published:ifbench-126", "kind": "published", "case_id": "ifbench-126", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-127", "kind": "published", "case_id": "ifbench-127", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-128", "kind": "published", "case_id": "ifbench-128", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-129", "kind": "published", "case_id": "ifbench-129", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-130", "kind": "published", "case_id": "ifbench-130", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-131", "kind": "published", "case_id": "ifbench-131", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-132", "kind": "published", "case_id": "ifbench-132", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-133", "kind": "published", "case_id": "ifbench-133", "strict": [false, false], "loose": [true, false]}
+{"id": "published:ifbench-134", "kind": "published", "case_id": "ifbench-134", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-135", "kind": "published", "case_id": "ifbench-135", "strict": [false, false], "loose": [true, false]}
+{"id": "published:ifbench-136", "kind": "published", "case_id": "ifbench-136", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-137", "kind": "published", "case_id": "ifbench-137", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-138", "kind": "published", "case_id": "ifbench-138", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-139", "kind": "published", "case_id": "ifbench-139", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-140", "kind": "published", "case_id": "ifbench-140", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-141", "kind": "published", "case_id": "ifbench-141", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-142", "kind": "published", "case_id": "ifbench-142", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-143", "kind": "published", "case_id": "ifbench-143", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-144", "kind": "published", "case_id": "ifbench-144", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-145", "kind": "published", "case_id": "ifbench-145", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-146", "kind": "published", "case_id": "ifbench-146", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-147", "kind": "published", "case_id": "ifbench-147", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-148", "kind": "published", "case_id": "ifbench-148", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-149", "kind": "published", "case_id": "ifbench-149", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-150", "kind": "published", "case_id": "ifbench-150", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-151", "kind": "published", "case_id": "ifbench-151", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-152", "kind": "published", "case_id": "ifbench-152", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-153", "kind": "published", "case_id": "ifbench-153", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-154", "kind": "published", "case_id": "ifbench-154", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-155", "kind": "published", "case_id": "ifbench-155", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-156", "kind": "published", "case_id": "ifbench-156", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-157", "kind": "published", "case_id": "ifbench-157", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-158", "kind": "published", "case_id": "ifbench-158", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-159", "kind": "published", "case_id": "ifbench-159", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-160", "kind": "published", "case_id": "ifbench-160", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-161", "kind": "published", "case_id": "ifbench-161", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-162", "kind": "published", "case_id": "ifbench-162", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-163", "kind": "published", "case_id": "ifbench-163", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-164", "kind": "published", "case_id": "ifbench-164", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-165", "kind": "published", "case_id": "ifbench-165", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-166", "kind": "published", "case_id": "ifbench-166", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-167", "kind": "published", "case_id": "ifbench-167", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-168", "kind": "published", "case_id": "ifbench-168", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-169", "kind": "published", "case_id": "ifbench-169", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-170", "kind": "published", "case_id": "ifbench-170", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-171", "kind": "published", "case_id": "ifbench-171", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-172", "kind": "published", "case_id": "ifbench-172", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-173", "kind": "published", "case_id": "ifbench-173", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-174", "kind": "published", "case_id": "ifbench-174", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-175", "kind": "published", "case_id": "ifbench-175", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-176", "kind": "published", "case_id": "ifbench-176", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-177", "kind": "published", "case_id": "ifbench-177", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-178", "kind": "published", "case_id": "ifbench-178", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-179", "kind": "published", "case_id": "ifbench-179", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-180", "kind": "published", "case_id": "ifbench-180", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-181", "kind": "published", "case_id": "ifbench-181", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-182", "kind": "published", "case_id": "ifbench-182", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-183", "kind": "published", "case_id": "ifbench-183", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-184", "kind": "published", "case_id": "ifbench-184", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-185", "kind": "published", "case_id": "ifbench-185", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-186", "kind": "published", "case_id": "ifbench-186", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-187", "kind": "published", "case_id": "ifbench-187", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-188", "kind": "published", "case_id": "ifbench-188", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-189", "kind": "published", "case_id": "ifbench-189", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-190", "kind": "published", "case_id": "ifbench-190", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-191", "kind": "published", "case_id": "ifbench-191", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-192", "kind": "published", "case_id": "ifbench-192", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-193", "kind": "published", "case_id": "ifbench-193", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-194", "kind": "published", "case_id": "ifbench-194", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-195", "kind": "published", "case_id": "ifbench-195", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-196", "kind": "published", "case_id": "ifbench-196", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-197", "kind": "published", "case_id": "ifbench-197", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-198", "kind": "published", "case_id": "ifbench-198", "strict": [true, false], "loose": [true, false]}
+{"id": "published:ifbench-199", "kind": "published", "case_id": "ifbench-199", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-200", "kind": "published", "case_id": "ifbench-200", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-201", "kind": "published", "case_id": "ifbench-201", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-202", "kind": "published", "case_id": "ifbench-202", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-203", "kind": "published", "case_id": "ifbench-203", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-204", "kind": "published", "case_id": "ifbench-204", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-205", "kind": "published", "case_id": "ifbench-205", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-206", "kind": "published", "case_id": "ifbench-206", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-207", "kind": "published", "case_id": "ifbench-207", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-208", "kind": "published", "case_id": "ifbench-208", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-209", "kind": "published", "case_id": "ifbench-209", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-210", "kind": "published", "case_id": "ifbench-210", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-211", "kind": "published", "case_id": "ifbench-211", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-212", "kind": "published", "case_id": "ifbench-212", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-213", "kind": "published", "case_id": "ifbench-213", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-214", "kind": "published", "case_id": "ifbench-214", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-215", "kind": "published", "case_id": "ifbench-215", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-216", "kind": "published", "case_id": "ifbench-216", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-217", "kind": "published", "case_id": "ifbench-217", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-218", "kind": "published", "case_id": "ifbench-218", "strict": [false, false], "loose": [false, false]}
+{"id": "published:ifbench-219", "kind": "published", "case_id": "ifbench-219", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-220", "kind": "published", "case_id": "ifbench-220", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-221", "kind": "published", "case_id": "ifbench-221", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-222", "kind": "published", "case_id": "ifbench-222", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-223", "kind": "published", "case_id": "ifbench-223", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-224", "kind": "published", "case_id": "ifbench-224", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-225", "kind": "published", "case_id": "ifbench-225", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-226", "kind": "published", "case_id": "ifbench-226", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-227", "kind": "published", "case_id": "ifbench-227", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-228", "kind": "published", "case_id": "ifbench-228", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-229", "kind": "published", "case_id": "ifbench-229", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-230", "kind": "published", "case_id": "ifbench-230", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-231", "kind": "published", "case_id": "ifbench-231", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-232", "kind": "published", "case_id": "ifbench-232", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-233", "kind": "published", "case_id": "ifbench-233", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-234", "kind": "published", "case_id": "ifbench-234", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-235", "kind": "published", "case_id": "ifbench-235", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-236", "kind": "published", "case_id": "ifbench-236", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-237", "kind": "published", "case_id": "ifbench-237", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-238", "kind": "published", "case_id": "ifbench-238", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-239", "kind": "published", "case_id": "ifbench-239", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-240", "kind": "published", "case_id": "ifbench-240", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-241", "kind": "published", "case_id": "ifbench-241", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-242", "kind": "published", "case_id": "ifbench-242", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-243", "kind": "published", "case_id": "ifbench-243", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-244", "kind": "published", "case_id": "ifbench-244", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-245", "kind": "published", "case_id": "ifbench-245", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-246", "kind": "published", "case_id": "ifbench-246", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-247", "kind": "published", "case_id": "ifbench-247", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-248", "kind": "published", "case_id": "ifbench-248", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-249", "kind": "published", "case_id": "ifbench-249", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-250", "kind": "published", "case_id": "ifbench-250", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-251", "kind": "published", "case_id": "ifbench-251", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-252", "kind": "published", "case_id": "ifbench-252", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-253", "kind": "published", "case_id": "ifbench-253", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-254", "kind": "published", "case_id": "ifbench-254", "strict": [false], "loose": [true]}
+{"id": "published:ifbench-255", "kind": "published", "case_id": "ifbench-255", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-256", "kind": "published", "case_id": "ifbench-256", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-257", "kind": "published", "case_id": "ifbench-257", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-258", "kind": "published", "case_id": "ifbench-258", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-259", "kind": "published", "case_id": "ifbench-259", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-260", "kind": "published", "case_id": "ifbench-260", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-261", "kind": "published", "case_id": "ifbench-261", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-262", "kind": "published", "case_id": "ifbench-262", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-263", "kind": "published", "case_id": "ifbench-263", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-264", "kind": "published", "case_id": "ifbench-264", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-265", "kind": "published", "case_id": "ifbench-265", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-266", "kind": "published", "case_id": "ifbench-266", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-267", "kind": "published", "case_id": "ifbench-267", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-268", "kind": "published", "case_id": "ifbench-268", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-269", "kind": "published", "case_id": "ifbench-269", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-270", "kind": "published", "case_id": "ifbench-270", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-271", "kind": "published", "case_id": "ifbench-271", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-272", "kind": "published", "case_id": "ifbench-272", "strict": [true, true], "loose": [true, true]}
+{"id": "published:ifbench-273", "kind": "published", "case_id": "ifbench-273", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-274", "kind": "published", "case_id": "ifbench-274", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-275", "kind": "published", "case_id": "ifbench-275", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-276", "kind": "published", "case_id": "ifbench-276", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-277", "kind": "published", "case_id": "ifbench-277", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-278", "kind": "published", "case_id": "ifbench-278", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-279", "kind": "published", "case_id": "ifbench-279", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-280", "kind": "published", "case_id": "ifbench-280", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-281", "kind": "published", "case_id": "ifbench-281", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-282", "kind": "published", "case_id": "ifbench-282", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-283", "kind": "published", "case_id": "ifbench-283", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-284", "kind": "published", "case_id": "ifbench-284", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-285", "kind": "published", "case_id": "ifbench-285", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-286", "kind": "published", "case_id": "ifbench-286", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-287", "kind": "published", "case_id": "ifbench-287", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-288", "kind": "published", "case_id": "ifbench-288", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-289", "kind": "published", "case_id": "ifbench-289", "strict": [false], "loose": [false]}
+{"id": "published:ifbench-290", "kind": "published", "case_id": "ifbench-290", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-291", "kind": "published", "case_id": "ifbench-291", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-292", "kind": "published", "case_id": "ifbench-292", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-293", "kind": "published", "case_id": "ifbench-293", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-294", "kind": "published", "case_id": "ifbench-294", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-295", "kind": "published", "case_id": "ifbench-295", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-296", "kind": "published", "case_id": "ifbench-296", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-297", "kind": "published", "case_id": "ifbench-297", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-298", "kind": "published", "case_id": "ifbench-298", "strict": [true], "loose": [true]}
+{"id": "published:ifbench-299", "kind": "published", "case_id": "ifbench-299", "strict": [false], "loose": [false]}
+{"id": "report", "kind": "report", "prompt_level_strict": 0.2733333333333333, "instruction_level_strict": 0.29069767441860467, "prompt_level_loose": 0.30666666666666664, "instruction_level_loose": 0.33430232558139533, "prompts": 300, "instructions": 344}

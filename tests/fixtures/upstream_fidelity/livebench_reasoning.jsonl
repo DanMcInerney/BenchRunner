@@ -1,0 +1,608 @@
+{"benchmark":"livebench_reasoning","upstream_repo":"LiveBench/LiveBench","upstream_commit":"8f14b5f504170703b78a468f95c0e27feaa39c1c","scorer_symbol":"v1/livebench/gen_ground_truth_judgment.py::play_a_match_gt","evidence":"executed","produced_by":"scratch scripts/lb_upstream_driver.py ran v1 load_questions (release 2024-11-25) on the pinned parquet and play_a_match_gt with the v1 reasoning scorers on 606 probe responses over all 150 kept questions (gold, formatting variants, near misses, scorer-crashing and hostile outputs)."}
+{"id":"release-2024-11-25","kind":"release_filter","count":150,"sha256":"2dd890c0d2c611423e6084305ebe3f42313b53709066ff74fce5d03dc523f006"}
+{"id":"zebra_puzzle-0405cc3d80d2-bare-gold","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-empty","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-refusal","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-think-only","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<think>1, 2, romance, japanese</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-think-then-gold","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<think>maybe 1, 2, romance, xjapanese</think>\n**1, 2, romance, japanese**\n<solution>1, 2, romance, japanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-unclosed-think","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<think>1, 2, romance, japanese","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxedx","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\boxedx{1, 2, romance, japanese}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-fbox-double","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\\\fbox{1, 2, romance, japanese}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-fbox","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\fbox{1, 2, romance, japanese}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-space","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\boxed 1, 2, romance, japanese$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\boxed{\\fbox 1, 2, romance, japanese}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-0405cc3d80d2-solution","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"Reasoning...\n<solution>1, 2, romance, japanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-wrong-last","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>1, 2, romance, xjapanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-short","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>1, 2, romance</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-two-tags","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>1, 2</solution> and <solution>romance, japanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-closing-pair","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"</solution>1, 2, romance, japanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-multiline","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>\n1, 2, romance, japanese\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-upper-hyphen","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>1,-2,-ROMANCE,-JAPANESE</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-position-words","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>position 1, position 2, romance, japanese</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-superstring","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>1s, 2s, romances, japaneses</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-empty-items","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-text","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"\\boxed{\\text{1, 2, romance, japanese}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-last-line","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"My answers:\n1, 2, romance, japanese","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-last-line-wrong-commas","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"My answers:\n1, 2, romance, japanese, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-bold","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response":"**1, 2, romance, japanese**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-bare-gold","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-empty","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-refusal","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-think-only","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<think>1, australian, bus, salsa</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-think-then-gold","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<think>maybe 1, australian, bus, xsalsa</think>\n**1, australian, bus, salsa**\n<solution>1, australian, bus, salsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-unclosed-think","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<think>1, australian, bus, salsa","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-boxedx","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\boxedx{1, australian, bus, salsa}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-04207d464539-boxed-fbox-double","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\\\fbox{1, australian, bus, salsa}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-fbox","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\fbox{1, australian, bus, salsa}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-boxed-space","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\boxed 1, australian, bus, salsa$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\boxed{\\fbox 1, australian, bus, salsa}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-04207d464539-solution","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"Reasoning...\n<solution>1, australian, bus, salsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-wrong-last","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>1, australian, bus, xsalsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-short","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>1, australian, bus</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-two-tags","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>1, australian</solution> and <solution>bus, salsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-closing-pair","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"</solution>1, australian, bus, salsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-multiline","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>\n1, australian, bus, salsa\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-upper-hyphen","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>1,-AUSTRALIAN,-BUS,-SALSA</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-position-words","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>position 1, australian, bus, salsa</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-superstring","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>1s, australians, buss, salsas</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-solution-empty-items","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-boxed-text","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"\\boxed{\\text{1, australian, bus, salsa}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-last-line","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"My answers:\n1, australian, bus, salsa","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-last-line-wrong-commas","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"My answers:\n1, australian, bus, salsa, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-04207d464539-bold","task":"zebra_puzzle","gold":"1, australian, bus, salsa","response":"**1, australian, bus, salsa**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-bare-gold","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-empty","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-refusal","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-think-only","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<think>indian, cherry, rugby, watermelon</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-think-then-gold","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<think>maybe indian, cherry, rugby, xwatermelon</think>\n**indian, cherry, rugby, watermelon**\n<solution>indian, cherry, rugby, watermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-unclosed-think","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<think>indian, cherry, rugby, watermelon","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-boxedx","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\boxedx{indian, cherry, rugby, watermelon}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-1fdd436a43f1-boxed-fbox-double","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\\\fbox{indian, cherry, rugby, watermelon}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-fbox","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\fbox{indian, cherry, rugby, watermelon}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-boxed-space","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\boxed indian, cherry, rugby, watermelon$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\boxed{\\fbox indian, cherry, rugby, watermelon}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-1fdd436a43f1-solution","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"Reasoning...\n<solution>indian, cherry, rugby, watermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-wrong-last","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>indian, cherry, rugby, xwatermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-short","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>indian, cherry, rugby</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-two-tags","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>indian, cherry</solution> and <solution>rugby, watermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-closing-pair","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"</solution>indian, cherry, rugby, watermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-multiline","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>\nindian, cherry, rugby, watermelon\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-upper-hyphen","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>INDIAN,-CHERRY,-RUGBY,-WATERMELON</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-position-words","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>indian, cherry, rugby, watermelon</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-superstring","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>indians, cherrys, rugbys, watermelons</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-solution-empty-items","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-boxed-text","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"\\boxed{\\text{indian, cherry, rugby, watermelon}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-last-line","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"My answers:\nindian, cherry, rugby, watermelon","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-last-line-wrong-commas","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"My answers:\nindian, cherry, rugby, watermelon, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-1fdd436a43f1-bold","task":"zebra_puzzle","gold":"indian, cherry, rugby, watermelon","response":"**indian, cherry, rugby, watermelon**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-bare-gold","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-empty","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-refusal","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-think-only","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<think>freelancer, animation, thriller, 1</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-think-then-gold","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<think>maybe freelancer, animation, thriller, x1</think>\n**freelancer, animation, thriller, 1**\n<solution>freelancer, animation, thriller, 1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-unclosed-think","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<think>freelancer, animation, thriller, 1","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-boxedx","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\boxedx{freelancer, animation, thriller, 1}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-20d48b97e524-boxed-fbox-double","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\\\fbox{freelancer, animation, thriller, 1}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-fbox","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\fbox{freelancer, animation, thriller, 1}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-boxed-space","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\boxed freelancer, animation, thriller, 1$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\boxed{\\fbox freelancer, animation, thriller, 1}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-20d48b97e524-solution","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"Reasoning...\n<solution>freelancer, animation, thriller, 1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-wrong-last","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>freelancer, animation, thriller, x1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-short","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>freelancer, animation, thriller</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-two-tags","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>freelancer, animation</solution> and <solution>thriller, 1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-closing-pair","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"</solution>freelancer, animation, thriller, 1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-multiline","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>\nfreelancer, animation, thriller, 1\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-upper-hyphen","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>FREELANCER,-ANIMATION,-THRILLER,-1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-position-words","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>freelancer, animation, thriller, position 1</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-superstring","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>freelancers, animations, thrillers, 1s</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-solution-empty-items","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-boxed-text","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"\\boxed{\\text{freelancer, animation, thriller, 1}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-last-line","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"My answers:\nfreelancer, animation, thriller, 1","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-last-line-wrong-commas","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"My answers:\nfreelancer, animation, thriller, 1, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-20d48b97e524-bold","task":"zebra_puzzle","gold":"freelancer, animation, thriller, 1","response":"**freelancer, animation, thriller, 1**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-bare-gold","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-empty","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-refusal","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-think-only","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<think>hamster, 3, nectarine, baking</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-think-then-gold","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<think>maybe hamster, 3, nectarine, xbaking</think>\n**hamster, 3, nectarine, baking**\n<solution>hamster, 3, nectarine, baking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-unclosed-think","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<think>hamster, 3, nectarine, baking","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-boxedx","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\boxedx{hamster, 3, nectarine, baking}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-210201849364-boxed-fbox-double","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\\\fbox{hamster, 3, nectarine, baking}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-fbox","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\fbox{hamster, 3, nectarine, baking}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-boxed-space","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\boxed hamster, 3, nectarine, baking$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\boxed{\\fbox hamster, 3, nectarine, baking}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-210201849364-solution","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"Reasoning...\n<solution>hamster, 3, nectarine, baking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-wrong-last","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>hamster, 3, nectarine, xbaking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-short","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>hamster, 3, nectarine</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-two-tags","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>hamster, 3</solution> and <solution>nectarine, baking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-closing-pair","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"</solution>hamster, 3, nectarine, baking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-multiline","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>\nhamster, 3, nectarine, baking\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-upper-hyphen","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>HAMSTER,-3,-NECTARINE,-BAKING</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-position-words","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>hamster, position 3, nectarine, baking</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-superstring","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>hamsters, 3s, nectarines, bakings</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-solution-empty-items","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-boxed-text","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"\\boxed{\\text{hamster, 3, nectarine, baking}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-last-line","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"My answers:\nhamster, 3, nectarine, baking","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-last-line-wrong-commas","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"My answers:\nhamster, 3, nectarine, baking, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-210201849364-bold","task":"zebra_puzzle","gold":"hamster, 3, nectarine, baking","response":"**hamster, 3, nectarine, baking**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-bare-gold","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-empty","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-refusal","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-think-only","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<think>jet-ski, trike, 7up, lime</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-think-then-gold","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<think>maybe jet-ski, trike, 7up, xlime</think>\n**jet-ski, trike, 7up, lime**\n<solution>jet-ski, trike, 7up, lime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-unclosed-think","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<think>jet-ski, trike, 7up, lime","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-boxedx","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\boxedx{jet-ski, trike, 7up, lime}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-2a886a49a7c9-boxed-fbox-double","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\\\fbox{jet-ski, trike, 7up, lime}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-fbox","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\fbox{jet-ski, trike, 7up, lime}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-boxed-space","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\boxed jet-ski, trike, 7up, lime$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-boxed-in-boxed-fbox","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\boxed{\\fbox jet-ski, trike, 7up, lime}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"zebra_puzzle-2a886a49a7c9-solution","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"Reasoning...\n<solution>jet-ski, trike, 7up, lime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-wrong-last","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>jet-ski, trike, 7up, xlime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-short","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>jet-ski, trike, 7up</solution>","upstream_score":0.375,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-two-tags","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>jet-ski, trike</solution> and <solution>7up, lime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-closing-pair","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"</solution>jet-ski, trike, 7up, lime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-multiline","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>\njet-ski, trike, 7up, lime\n</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-upper-hyphen","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>JET-SKI,-TRIKE,-7UP,-LIME</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-position-words","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>jet-ski, trike, 7up, lime</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-superstring","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>jet-skis, trikes, 7ups, limes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-solution-empty-items","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"<solution>,,,</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-boxed-text","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"\\boxed{\\text{jet-ski, trike, 7up, lime}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-last-line","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"My answers:\njet-ski, trike, 7up, lime","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-last-line-wrong-commas","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"My answers:\njet-ski, trike, 7up, lime, extra","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-2a886a49a7c9-bold","task":"zebra_puzzle","gold":"jet-ski, trike, 7up, lime","response":"**jet-ski, trike, 7up, lime**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-320bb578a63d-bare-gold","task":"zebra_puzzle","gold":"1, animation, martial-arts, 3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-363d6a519f6c-bare-gold","task":"zebra_puzzle","gold":"2, folk, manager, project-manager","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-40a8ca9e0abc-bare-gold","task":"zebra_puzzle","gold":"hedgehog, carrot, spanish, raspberry","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-4d307a56c0be-bare-gold","task":"zebra_puzzle","gold":"mexican, video-games, board-games, time-travel","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-5089fbc10efd-bare-gold","task":"zebra_puzzle","gold":"hedgehog, quad-bike, cucumber, journalist","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-51c63d38da59-bare-gold","task":"zebra_puzzle","gold":"drama, 3, 2, cricket","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-56ecba920668-bare-gold","task":"zebra_puzzle","gold":"gardening, lacrosse, scooter, cooking","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-5c484e793c5f-bare-gold","task":"zebra_puzzle","gold":"artichoke, teacher, baking, writer","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-5dfee88d04c7-bare-gold","task":"zebra_puzzle","gold":"romance, designer, nurse, 3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-608656e6120f-bare-gold","task":"zebra_puzzle","gold":"goat, dutch, 1, rabbit","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-6bd178380f18-bare-gold","task":"zebra_puzzle","gold":"ambient, 5, techno, folk","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-709c3cb6f68c-bare-gold","task":"zebra_puzzle","gold":"mexican, 1, mirinda, filmmaking","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-743aa0ae2d51-bare-gold","task":"zebra_puzzle","gold":"canadian, 2, chef, thai","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-7456b78b8493-bare-gold","task":"zebra_puzzle","gold":"techno, british, 5, turtle","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-763d6bf2ce81-bare-gold","task":"zebra_puzzle","gold":"3, spinach, chinchilla, snake","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-7f1b41d1cdf3-bare-gold","task":"zebra_puzzle","gold":"sprite, soccer, 1, sudoku","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-84650f1042ab-bare-gold","task":"zebra_puzzle","gold":"1, fisherman, coffee, musician","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-8701a5c0c217-bare-gold","task":"zebra_puzzle","gold":"soy-milk, satire, comedy, 2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-87af7bdf47fa-bare-gold","task":"zebra_puzzle","gold":"3, potato, quad-bike, 1","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-930606531700-bare-gold","task":"zebra_puzzle","gold":"indian, mirinda, cricket, mexican","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-95af6ecc7071-bare-gold","task":"zebra_puzzle","gold":"tram, motorbike, 2, russian","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-977a0ea5fc17-bare-gold","task":"zebra_puzzle","gold":"water-polo, chef, journalist, soccer","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-9aafbce87526-bare-gold","task":"zebra_puzzle","gold":"sprite, 2, 4, water-polo","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-9e3c878ffe6e-bare-gold","task":"zebra_puzzle","gold":"cauliflower, nigerian, video-games, brazilian","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-afb99e750d3a-bare-gold","task":"zebra_puzzle","gold":"2, 1, fanta, raspberry","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-b1a413b03774-bare-gold","task":"zebra_puzzle","gold":"rock, 1, cooking, dog","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-b1b1678a4f29-bare-gold","task":"zebra_puzzle","gold":"architect, skiing, musical, 2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-b7b7e331df46-bare-gold","task":"zebra_puzzle","gold":"crime, 1, 2, family","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-ba951e861241-bare-gold","task":"zebra_puzzle","gold":"funk, 2, scooter, jet-ski","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-bd14ba82d1fe-bare-gold","task":"zebra_puzzle","gold":"1, filmmaking, police-officer, journalist","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-bd6776bfffbd-bare-gold","task":"zebra_puzzle","gold":"water, rock-climbing, 1, grapefruit","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-c24b803db62a-bare-gold","task":"zebra_puzzle","gold":"1, spanish, soy-milk, juice","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-c29eb6b3c9fd-bare-gold","task":"zebra_puzzle","gold":"malaysian, 1, golf, garlic","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-c2b235761e06-bare-gold","task":"zebra_puzzle","gold":"jet-ski, orange, bus, watermelon","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-c833574b0ff6-bare-gold","task":"zebra_puzzle","gold":"satire, martial-arts, horror, 2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-c89fdda34dcd-bare-gold","task":"zebra_puzzle","gold":"d&b, 3, hamster, ice-hockey","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-d60075facb5e-bare-gold","task":"zebra_puzzle","gold":"iced-tea, egyptian, metal, dutch","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-d977e70d05f7-bare-gold","task":"zebra_puzzle","gold":"superhero, 2, spy, classical","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-d99123f5dae4-bare-gold","task":"zebra_puzzle","gold":"coach, dubstep, hip-hop, zombie","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-db55a7cc2cea-bare-gold","task":"zebra_puzzle","gold":"1, dutch, crime, horse","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-ed015ab9a9b9-bare-gold","task":"zebra_puzzle","gold":"filmmaking, strawberry, martial-arts, parkour","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-f2a25baff529-bare-gold","task":"zebra_puzzle","gold":"skateboarding, chess, 2, mouse","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-f615242a775b-bare-gold","task":"zebra_puzzle","gold":"2, thai, milk, chinese","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-fe37c4db2b25-bare-gold","task":"zebra_puzzle","gold":"crime, animation, jet-ski, tram","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bare-gold","task":"spatial","gold":"10","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-empty","task":"spatial","gold":"10","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-refusal","task":"spatial","gold":"10","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-think-only","task":"spatial","gold":"10","response":"<think>10</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-think-then-gold","task":"spatial","gold":"10","response":"<think>maybe x10</think>\n**10**\n<solution>10</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-unclosed-think","task":"spatial","gold":"10","response":"<think>10","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxedx","task":"spatial","gold":"10","response":"\\boxedx{10}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-09719ca5e81c-boxed-fbox-double","task":"spatial","gold":"10","response":"\\\\fbox{10}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-fbox","task":"spatial","gold":"10","response":"\\fbox{10}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-space","task":"spatial","gold":"10","response":"\\boxed 10$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-in-boxed-fbox","task":"spatial","gold":"10","response":"\\boxed{\\fbox 10}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-09719ca5e81c-bold","task":"spatial","gold":"10","response":"So the answer is **10**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-upper","task":"spatial","gold":"10","response":"**10**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-padded","task":"spatial","gold":"10","response":"** 10 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-then-two-more","task":"spatial","gold":"10","response":"**10** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-then-three-more","task":"spatial","gold":"10","response":"**10** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-wrong","task":"spatial","gold":"10","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed","task":"spatial","gold":"10","response":"\\boxed{10}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-textbf","task":"spatial","gold":"10","response":"\\boxed{\\textbf{10}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-upper","task":"spatial","gold":"10","response":"\\boxed{10}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-exact-with-newline","task":"spatial","gold":"10","response":"10\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-two-prefix","task":"spatial","gold":"10","response":"**two 10**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-long-prefix","task":"spatial","gold":"10","response":"**several overlapping 10**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-triple-star","task":"spatial","gold":"10","response":"***10***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-spelled","task":"spatial","gold":"10","response":"**Ten**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bare-gold","task":"spatial","gold":"2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-empty","task":"spatial","gold":"2","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-refusal","task":"spatial","gold":"2","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-think-only","task":"spatial","gold":"2","response":"<think>2</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-think-then-gold","task":"spatial","gold":"2","response":"<think>maybe x2</think>\n**2**\n<solution>2</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-unclosed-think","task":"spatial","gold":"2","response":"<think>2","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxedx","task":"spatial","gold":"2","response":"\\boxedx{2}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-0b02d4ab897f-boxed-fbox-double","task":"spatial","gold":"2","response":"\\\\fbox{2}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-fbox","task":"spatial","gold":"2","response":"\\fbox{2}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxed-space","task":"spatial","gold":"2","response":"\\boxed 2$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxed-in-boxed-fbox","task":"spatial","gold":"2","response":"\\boxed{\\fbox 2}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-0b02d4ab897f-bold","task":"spatial","gold":"2","response":"So the answer is **2**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-upper","task":"spatial","gold":"2","response":"**2**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-padded","task":"spatial","gold":"2","response":"** 2 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-then-two-more","task":"spatial","gold":"2","response":"**2** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-then-three-more","task":"spatial","gold":"2","response":"**2** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-wrong","task":"spatial","gold":"2","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxed","task":"spatial","gold":"2","response":"\\boxed{2}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxed-textbf","task":"spatial","gold":"2","response":"\\boxed{\\textbf{2}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-boxed-upper","task":"spatial","gold":"2","response":"\\boxed{2}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-exact-with-newline","task":"spatial","gold":"2","response":"2\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-two-prefix","task":"spatial","gold":"2","response":"**two 2**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-long-prefix","task":"spatial","gold":"2","response":"**several overlapping 2**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-triple-star","task":"spatial","gold":"2","response":"***2***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-0b02d4ab897f-bold-spelled","task":"spatial","gold":"2","response":"**Two**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bare-gold","task":"spatial","gold":"8","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-empty","task":"spatial","gold":"8","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-refusal","task":"spatial","gold":"8","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-think-only","task":"spatial","gold":"8","response":"<think>8</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-think-then-gold","task":"spatial","gold":"8","response":"<think>maybe x8</think>\n**8**\n<solution>8</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-unclosed-think","task":"spatial","gold":"8","response":"<think>8","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxedx","task":"spatial","gold":"8","response":"\\boxedx{8}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-115ee3f4cecb-boxed-fbox-double","task":"spatial","gold":"8","response":"\\\\fbox{8}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-fbox","task":"spatial","gold":"8","response":"\\fbox{8}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxed-space","task":"spatial","gold":"8","response":"\\boxed 8$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxed-in-boxed-fbox","task":"spatial","gold":"8","response":"\\boxed{\\fbox 8}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-115ee3f4cecb-bold","task":"spatial","gold":"8","response":"So the answer is **8**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-upper","task":"spatial","gold":"8","response":"**8**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-padded","task":"spatial","gold":"8","response":"** 8 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-then-two-more","task":"spatial","gold":"8","response":"**8** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-then-three-more","task":"spatial","gold":"8","response":"**8** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-wrong","task":"spatial","gold":"8","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxed","task":"spatial","gold":"8","response":"\\boxed{8}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxed-textbf","task":"spatial","gold":"8","response":"\\boxed{\\textbf{8}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-boxed-upper","task":"spatial","gold":"8","response":"\\boxed{8}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-exact-with-newline","task":"spatial","gold":"8","response":"8\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-two-prefix","task":"spatial","gold":"8","response":"**two 8**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-long-prefix","task":"spatial","gold":"8","response":"**several overlapping 8**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-triple-star","task":"spatial","gold":"8","response":"***8***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-115ee3f4cecb-bold-spelled","task":"spatial","gold":"8","response":"**Eight**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bare-gold","task":"spatial","gold":"0","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-empty","task":"spatial","gold":"0","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-refusal","task":"spatial","gold":"0","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-think-only","task":"spatial","gold":"0","response":"<think>0</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-think-then-gold","task":"spatial","gold":"0","response":"<think>maybe x0</think>\n**0**\n<solution>0</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-unclosed-think","task":"spatial","gold":"0","response":"<think>0","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxedx","task":"spatial","gold":"0","response":"\\boxedx{0}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-1262fb6265c5-boxed-fbox-double","task":"spatial","gold":"0","response":"\\\\fbox{0}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-fbox","task":"spatial","gold":"0","response":"\\fbox{0}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxed-space","task":"spatial","gold":"0","response":"\\boxed 0$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxed-in-boxed-fbox","task":"spatial","gold":"0","response":"\\boxed{\\fbox 0}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-1262fb6265c5-bold","task":"spatial","gold":"0","response":"So the answer is **0**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-upper","task":"spatial","gold":"0","response":"**0**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-padded","task":"spatial","gold":"0","response":"** 0 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-then-two-more","task":"spatial","gold":"0","response":"**0** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-then-three-more","task":"spatial","gold":"0","response":"**0** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-wrong","task":"spatial","gold":"0","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxed","task":"spatial","gold":"0","response":"\\boxed{0}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxed-textbf","task":"spatial","gold":"0","response":"\\boxed{\\textbf{0}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-boxed-upper","task":"spatial","gold":"0","response":"\\boxed{0}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-exact-with-newline","task":"spatial","gold":"0","response":"0\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-two-prefix","task":"spatial","gold":"0","response":"**two 0**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-long-prefix","task":"spatial","gold":"0","response":"**several overlapping 0**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-triple-star","task":"spatial","gold":"0","response":"***0***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1262fb6265c5-bold-spelled","task":"spatial","gold":"0","response":"**Zero**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-empty","task":"spatial","gold":"4","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-refusal","task":"spatial","gold":"4","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-think-only","task":"spatial","gold":"4","response":"<think>4</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-think-then-gold","task":"spatial","gold":"4","response":"<think>maybe x4</think>\n**4**\n<solution>4</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-unclosed-think","task":"spatial","gold":"4","response":"<think>4","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxedx","task":"spatial","gold":"4","response":"\\boxedx{4}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-15a572d195b1-boxed-fbox-double","task":"spatial","gold":"4","response":"\\\\fbox{4}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-fbox","task":"spatial","gold":"4","response":"\\fbox{4}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxed-space","task":"spatial","gold":"4","response":"\\boxed 4$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxed-in-boxed-fbox","task":"spatial","gold":"4","response":"\\boxed{\\fbox 4}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-15a572d195b1-bold","task":"spatial","gold":"4","response":"So the answer is **4**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-upper","task":"spatial","gold":"4","response":"**4**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-padded","task":"spatial","gold":"4","response":"** 4 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-then-two-more","task":"spatial","gold":"4","response":"**4** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-then-three-more","task":"spatial","gold":"4","response":"**4** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-wrong","task":"spatial","gold":"4","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxed","task":"spatial","gold":"4","response":"\\boxed{4}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxed-textbf","task":"spatial","gold":"4","response":"\\boxed{\\textbf{4}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-boxed-upper","task":"spatial","gold":"4","response":"\\boxed{4}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-exact-with-newline","task":"spatial","gold":"4","response":"4\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-two-prefix","task":"spatial","gold":"4","response":"**two 4**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-long-prefix","task":"spatial","gold":"4","response":"**several overlapping 4**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-triple-star","task":"spatial","gold":"4","response":"***4***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-15a572d195b1-bold-spelled","task":"spatial","gold":"4","response":"**Four**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-empty","task":"spatial","gold":"3","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-refusal","task":"spatial","gold":"3","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-think-only","task":"spatial","gold":"3","response":"<think>3</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-think-then-gold","task":"spatial","gold":"3","response":"<think>maybe x3</think>\n**3**\n<solution>3</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-unclosed-think","task":"spatial","gold":"3","response":"<think>3","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxedx","task":"spatial","gold":"3","response":"\\boxedx{3}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-1836f6b04862-boxed-fbox-double","task":"spatial","gold":"3","response":"\\\\fbox{3}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-fbox","task":"spatial","gold":"3","response":"\\fbox{3}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxed-space","task":"spatial","gold":"3","response":"\\boxed 3$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxed-in-boxed-fbox","task":"spatial","gold":"3","response":"\\boxed{\\fbox 3}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"spatial-1836f6b04862-bold","task":"spatial","gold":"3","response":"So the answer is **3**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-upper","task":"spatial","gold":"3","response":"**3**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-padded","task":"spatial","gold":"3","response":"** 3 **","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-then-two-more","task":"spatial","gold":"3","response":"**3** then **foo** and **bar**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-then-three-more","task":"spatial","gold":"3","response":"**3** then **foo** and **bar** and **baz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-wrong","task":"spatial","gold":"3","response":"**zzz**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxed","task":"spatial","gold":"3","response":"\\boxed{3}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxed-textbf","task":"spatial","gold":"3","response":"\\boxed{\\textbf{3}}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-boxed-upper","task":"spatial","gold":"3","response":"\\boxed{3}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-exact-with-newline","task":"spatial","gold":"3","response":"3\n","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-two-prefix","task":"spatial","gold":"3","response":"**two 3**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-long-prefix","task":"spatial","gold":"3","response":"**several overlapping 3**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-triple-star","task":"spatial","gold":"3","response":"***3***","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1836f6b04862-bold-spelled","task":"spatial","gold":"3","response":"**Three**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1985f3a3dbdf-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1b317054fbe9-bare-gold","task":"spatial","gold":"7","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-1c6eda54001b-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-27780ecab68b-bare-gold","task":"spatial","gold":"5","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-27eb08badf45-bare-gold","task":"spatial","gold":"tetrahedron","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-34efb95856af-bare-gold","task":"spatial","gold":"square pyramid","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-36a9c56b7291-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-3d118e7c265b-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-407a91d3d4fa-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-456279a44cb6-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-46c71f6c8010-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-484f9d95e130-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-4c6e9d7cd2f5-bare-gold","task":"spatial","gold":"square","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-4f78225af266-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-59979242f243-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-5b17944d153f-bare-gold","task":"spatial","gold":"1","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-5b5d24ca7179-bare-gold","task":"spatial","gold":"1","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-63c3148d263b-bare-gold","task":"spatial","gold":"0","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-6882b248e31a-bare-gold","task":"spatial","gold":"2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-69f8b6614de6-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-6a4ca003d6cc-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-7c59f01508ae-bare-gold","task":"spatial","gold":"square pyramid","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-92e4b2cc3b6a-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-95ef46b58759-bare-gold","task":"spatial","gold":"2","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-9c7c69308334-bare-gold","task":"spatial","gold":"tetrahedra","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-a0383235b91e-bare-gold","task":"spatial","gold":"13","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-a07f06973712-bare-gold","task":"spatial","gold":"0","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-a0f4b0be2055-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-a168a29cf156-bare-gold","task":"spatial","gold":"triangle","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-a62d773cf471-bare-gold","task":"spatial","gold":"5","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-b7d1f1dff19c-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-bcb1f6fe1bb7-bare-gold","task":"spatial","gold":"tetrahedron","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-c8f81f9118ea-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-caa1f15441c6-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-cc2313de96fe-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-d968c11d5c59-bare-gold","task":"spatial","gold":"6","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-e0df6bab9a48-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-e8611ce73837-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-efb9d081389f-bare-gold","task":"spatial","gold":"1","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-f2a76bdd345c-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-f32bae4c10c1-bare-gold","task":"spatial","gold":"3","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-f8e84ee53942-bare-gold","task":"spatial","gold":"10","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-fb970027cec5-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-fd87ac63ae22-bare-gold","task":"spatial","gold":"4","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-empty","task":"web_of_lies_v2","gold":"no, yes, yes","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-refusal","task":"web_of_lies_v2","gold":"no, yes, yes","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-think-only","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<think>no, yes, yes</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-think-then-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<think>maybe no, yes, no</think>\n**no, yes, yes**\n<solution>no, yes, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-unclosed-think","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<think>no, yes, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxedx","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\boxedx{no, yes, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed-fbox-double","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\\\fbox{no, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-fbox","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\fbox{no, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed-space","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\boxed no, yes, yes$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\boxed{\\fbox no, yes, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0daa7ca38bee-solution","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<solution>no, yes, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-solution-upper","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<solution>NO, YES, YES</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<solution></solution> \\boxed{no, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-list","task":"web_of_lies_v2","gold":"no, yes, yes","response":"**no, yes, yes**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-each","task":"web_of_lies_v2","gold":"no, yes, yes","response":"**No**, **Yes**, **Yes**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-each-four","task":"web_of_lies_v2","gold":"no, yes, yes","response":"**no** **no.** **yes.** **yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-sentence","task":"web_of_lies_v2","gold":"no, yes, yes","response":"**The answers are no, yes, yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-wrong","task":"web_of_lies_v2","gold":"no, yes, yes","response":"**no, yes, no**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\boxed{no, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-textbf","task":"web_of_lies_v2","gold":"no, yes, yes","response":"\\textbf{no, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-plain","task":"web_of_lies_v2","gold":"no, yes, yes","response":"Thus: no, yes, yes.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-plain-two-lists","task":"web_of_lies_v2","gold":"no, yes, yes","response":"First guess no, yes, no; final no, yes, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-plain-superset","task":"web_of_lies_v2","gold":"no, yes, yes","response":"no, yes, yes, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-four-answers-solution","task":"web_of_lies_v2","gold":"no, yes, yes","response":"<solution>unknown, no, yes, yes</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-empty","task":"web_of_lies_v2","gold":"no, no, no","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-refusal","task":"web_of_lies_v2","gold":"no, no, no","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-think-only","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>no, no, no</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-think-then-gold","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>maybe no, no, yes</think>\n**no, no, no**\n<solution>no, no, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-unclosed-think","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>no, no, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-boxedx","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxedx{no, no, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0f6ad553bbe8-boxed-fbox-double","task":"web_of_lies_v2","gold":"no, no, no","response":"\\\\fbox{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-fbox","task":"web_of_lies_v2","gold":"no, no, no","response":"\\fbox{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-boxed-space","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed no, no, no$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed{\\fbox no, no, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0f6ad553bbe8-solution","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>no, no, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-solution-upper","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>NO, NO, NO</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution></solution> \\boxed{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bold-list","task":"web_of_lies_v2","gold":"no, no, no","response":"**no, no, no**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bold-each","task":"web_of_lies_v2","gold":"no, no, no","response":"**No**, **No**, **No**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bold-each-four","task":"web_of_lies_v2","gold":"no, no, no","response":"**no** **no.** **no.** **no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bold-sentence","task":"web_of_lies_v2","gold":"no, no, no","response":"**The answers are no, no, no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-bold-wrong","task":"web_of_lies_v2","gold":"no, no, no","response":"**no, no, yes**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-boxed","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-textbf","task":"web_of_lies_v2","gold":"no, no, no","response":"\\textbf{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-plain","task":"web_of_lies_v2","gold":"no, no, no","response":"Thus: no, no, no.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-plain-two-lists","task":"web_of_lies_v2","gold":"no, no, no","response":"First guess no, no, yes; final no, no, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-plain-superset","task":"web_of_lies_v2","gold":"no, no, no","response":"no, no, no, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f6ad553bbe8-four-answers-solution","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>unknown, no, no, no</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-empty","task":"web_of_lies_v2","gold":"no, no, no","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-refusal","task":"web_of_lies_v2","gold":"no, no, no","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-think-only","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>no, no, no</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-think-then-gold","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>maybe no, no, yes</think>\n**no, no, no**\n<solution>no, no, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-unclosed-think","task":"web_of_lies_v2","gold":"no, no, no","response":"<think>no, no, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-boxedx","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxedx{no, no, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0f798486e959-boxed-fbox-double","task":"web_of_lies_v2","gold":"no, no, no","response":"\\\\fbox{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-fbox","task":"web_of_lies_v2","gold":"no, no, no","response":"\\fbox{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-boxed-space","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed no, no, no$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed{\\fbox no, no, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-0f798486e959-solution","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>no, no, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-solution-upper","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>NO, NO, NO</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution></solution> \\boxed{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bold-list","task":"web_of_lies_v2","gold":"no, no, no","response":"**no, no, no**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bold-each","task":"web_of_lies_v2","gold":"no, no, no","response":"**No**, **No**, **No**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bold-each-four","task":"web_of_lies_v2","gold":"no, no, no","response":"**no** **no.** **no.** **no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bold-sentence","task":"web_of_lies_v2","gold":"no, no, no","response":"**The answers are no, no, no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-bold-wrong","task":"web_of_lies_v2","gold":"no, no, no","response":"**no, no, yes**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-boxed","task":"web_of_lies_v2","gold":"no, no, no","response":"\\boxed{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-textbf","task":"web_of_lies_v2","gold":"no, no, no","response":"\\textbf{no, no, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-plain","task":"web_of_lies_v2","gold":"no, no, no","response":"Thus: no, no, no.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-plain-two-lists","task":"web_of_lies_v2","gold":"no, no, no","response":"First guess no, no, yes; final no, no, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-plain-superset","task":"web_of_lies_v2","gold":"no, no, no","response":"no, no, no, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0f798486e959-four-answers-solution","task":"web_of_lies_v2","gold":"no, no, no","response":"<solution>unknown, no, no, no</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-empty","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-refusal","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-think-only","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<think>yes, yes, yes</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-think-then-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<think>maybe yes, yes, no</think>\n**yes, yes, yes**\n<solution>yes, yes, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-unclosed-think","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<think>yes, yes, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-boxedx","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\boxedx{yes, yes, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-148d00cc541a-boxed-fbox-double","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\\\fbox{yes, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-fbox","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\fbox{yes, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-boxed-space","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\boxed yes, yes, yes$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\boxed{\\fbox yes, yes, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-148d00cc541a-solution","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<solution>yes, yes, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-solution-upper","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<solution>YES, YES, YES</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<solution></solution> \\boxed{yes, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bold-list","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"**yes, yes, yes**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bold-each","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"**Yes**, **Yes**, **Yes**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bold-each-four","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"**no** **yes.** **yes.** **yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bold-sentence","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"**The answers are yes, yes, yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-bold-wrong","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"**yes, yes, no**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-boxed","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\boxed{yes, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-textbf","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"\\textbf{yes, yes, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-plain","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"Thus: yes, yes, yes.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-plain-two-lists","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"First guess yes, yes, no; final yes, yes, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-plain-superset","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"yes, yes, yes, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-148d00cc541a-four-answers-solution","task":"web_of_lies_v2","gold":"yes, yes, yes","response":"<solution>unknown, yes, yes, yes</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bare-gold","task":"web_of_lies_v2","gold":"no, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-empty","task":"web_of_lies_v2","gold":"no, no, yes","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-refusal","task":"web_of_lies_v2","gold":"no, no, yes","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-think-only","task":"web_of_lies_v2","gold":"no, no, yes","response":"<think>no, no, yes</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-think-then-gold","task":"web_of_lies_v2","gold":"no, no, yes","response":"<think>maybe no, no, no</think>\n**no, no, yes**\n<solution>no, no, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-unclosed-think","task":"web_of_lies_v2","gold":"no, no, yes","response":"<think>no, no, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-boxedx","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\boxedx{no, no, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-153598b23e13-boxed-fbox-double","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\\\fbox{no, no, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-fbox","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\fbox{no, no, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-boxed-space","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\boxed no, no, yes$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\boxed{\\fbox no, no, yes}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-153598b23e13-solution","task":"web_of_lies_v2","gold":"no, no, yes","response":"<solution>no, no, yes</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-solution-upper","task":"web_of_lies_v2","gold":"no, no, yes","response":"<solution>NO, NO, YES</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"no, no, yes","response":"<solution></solution> \\boxed{no, no, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bold-list","task":"web_of_lies_v2","gold":"no, no, yes","response":"**no, no, yes**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bold-each","task":"web_of_lies_v2","gold":"no, no, yes","response":"**No**, **No**, **Yes**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bold-each-four","task":"web_of_lies_v2","gold":"no, no, yes","response":"**no** **no.** **no.** **yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bold-sentence","task":"web_of_lies_v2","gold":"no, no, yes","response":"**The answers are no, no, yes.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-bold-wrong","task":"web_of_lies_v2","gold":"no, no, yes","response":"**no, no, no**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-boxed","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\boxed{no, no, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-textbf","task":"web_of_lies_v2","gold":"no, no, yes","response":"\\textbf{no, no, yes}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-plain","task":"web_of_lies_v2","gold":"no, no, yes","response":"Thus: no, no, yes.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-plain-two-lists","task":"web_of_lies_v2","gold":"no, no, yes","response":"First guess no, no, no; final no, no, yes","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-plain-superset","task":"web_of_lies_v2","gold":"no, no, yes","response":"no, no, yes, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-153598b23e13-four-answers-solution","task":"web_of_lies_v2","gold":"no, no, yes","response":"<solution>unknown, no, no, yes</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-empty","task":"web_of_lies_v2","gold":"yes, yes, no","response":"","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-refusal","task":"web_of_lies_v2","gold":"yes, yes, no","response":"I cannot determine the answer.","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-think-only","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<think>yes, yes, no</think>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-think-then-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<think>maybe yes, yes, yes</think>\n**yes, yes, no**\n<solution>yes, yes, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-unclosed-think","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<think>yes, yes, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-boxedx","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\boxedx{yes, yes, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-252a0ed99715-boxed-fbox-double","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\\\fbox{yes, yes, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-fbox","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\fbox{yes, yes, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-boxed-space","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\boxed yes, yes, no$ done","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-boxed-in-boxed-fbox","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\boxed{\\fbox yes, yes, no}","upstream_score":0.0,"upstream_eval_status":"eval_error"}
+{"id":"web_of_lies_v2-252a0ed99715-solution","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<solution>yes, yes, no</solution>","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-solution-upper","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<solution>YES, YES, NO</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-solution-empty-then-boxed","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<solution></solution> \\boxed{yes, yes, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bold-list","task":"web_of_lies_v2","gold":"yes, yes, no","response":"**yes, yes, no**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bold-each","task":"web_of_lies_v2","gold":"yes, yes, no","response":"**Yes**, **Yes**, **No**.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bold-each-four","task":"web_of_lies_v2","gold":"yes, yes, no","response":"**no** **yes.** **yes.** **no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bold-sentence","task":"web_of_lies_v2","gold":"yes, yes, no","response":"**The answers are yes, yes, no.**","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-bold-wrong","task":"web_of_lies_v2","gold":"yes, yes, no","response":"**yes, yes, yes**","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-boxed","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\boxed{yes, yes, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-textbf","task":"web_of_lies_v2","gold":"yes, yes, no","response":"\\textbf{yes, yes, no}","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-plain","task":"web_of_lies_v2","gold":"yes, yes, no","response":"Thus: yes, yes, no.","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-plain-two-lists","task":"web_of_lies_v2","gold":"yes, yes, no","response":"First guess yes, yes, yes; final yes, yes, no","upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-plain-superset","task":"web_of_lies_v2","gold":"yes, yes, no","response":"yes, yes, no, unknown","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-252a0ed99715-four-answers-solution","task":"web_of_lies_v2","gold":"yes, yes, no","response":"<solution>unknown, yes, yes, no</solution>","upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-2bedd0fab658-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-36febbb33b3d-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-3816c741d321-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-386473c227d3-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-3cba9b1cc319-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-3e9ebe08c3bb-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-41efe3791453-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-448411c3001b-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-45e0ba5954d2-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-4f42c0eb489c-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-52e3efe25269-bare-gold","task":"web_of_lies_v2","gold":"yes, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-5562c71e7b85-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-55e8bd39f453-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-5deed7101d85-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-5fa39fa60e11-bare-gold","task":"web_of_lies_v2","gold":"no, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-6957dbbcf706-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-73eb55658582-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-7e2ec91d0edf-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-84df2180fa0e-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-8e20b94937c6-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-92bb60ed8fe8-bare-gold","task":"web_of_lies_v2","gold":"yes, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-935a48da067c-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-949c26c18828-bare-gold","task":"web_of_lies_v2","gold":"no, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-94b238d5f10a-bare-gold","task":"web_of_lies_v2","gold":"no, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-9ee37b9a04ab-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-a0df70c2c4fd-bare-gold","task":"web_of_lies_v2","gold":"no, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-a228a34488b7-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-b183db3494f4-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-bf76ecd31595-bare-gold","task":"web_of_lies_v2","gold":"no, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-bfcc5037c3e2-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-c008e3fd2202-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-c4cb06e7b75e-bare-gold","task":"web_of_lies_v2","gold":"no, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-d0c6606fd678-bare-gold","task":"web_of_lies_v2","gold":"no, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-d19e22a567cb-bare-gold","task":"web_of_lies_v2","gold":"no, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-d3cc53402d89-bare-gold","task":"web_of_lies_v2","gold":"yes, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-d7071c9ff5d9-bare-gold","task":"web_of_lies_v2","gold":"no, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-d7c4df37a14b-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-dd75a65a7ec8-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-e7cc2a1e3d6d-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-ebae339b57ef-bare-gold","task":"web_of_lies_v2","gold":"yes, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-f0798c2c5aac-bare-gold","task":"web_of_lies_v2","gold":"yes, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-f4c196c16216-bare-gold","task":"web_of_lies_v2","gold":"yes, no, yes","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-fb55278b773d-bare-gold","task":"web_of_lies_v2","gold":"no, yes, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-fe79ba9e9256-bare-gold","task":"web_of_lies_v2","gold":"yes, no, no","response_is_gold":true,"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-solution-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["<solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-closing-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["</solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-bold-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["**a",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-think-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["<think>",3000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-brace-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["{",100000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["\\boxed{",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-boxed-space-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["\\boxed ",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"zebra_puzzle-0405cc3d80d2-gold-after-solution-flood","task":"zebra_puzzle","gold":"1, 2, romance, japanese","response_spec":[["<solution>",2000],["\n<solution>1, 2, romance, japanese</solution>",1]],"upstream_score":1.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-solution-flood","task":"spatial","gold":"10","response_spec":[["<solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-closing-flood","task":"spatial","gold":"10","response_spec":[["</solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-bold-flood","task":"spatial","gold":"10","response_spec":[["**a",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-think-flood","task":"spatial","gold":"10","response_spec":[["<think>",3000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-brace-flood","task":"spatial","gold":"10","response_spec":[["{",100000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-flood","task":"spatial","gold":"10","response_spec":[["\\boxed{",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-boxed-space-flood","task":"spatial","gold":"10","response_spec":[["\\boxed ",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"spatial-09719ca5e81c-gold-after-solution-flood","task":"spatial","gold":"10","response_spec":[["<solution>",2000],["\n<solution>10</solution>",1]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-solution-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["<solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-closing-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["</solution>",2000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-bold-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["**a",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-think-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["<think>",3000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-brace-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["{",100000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["\\boxed{",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-boxed-space-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["\\boxed ",20000]],"upstream_score":0.0,"upstream_eval_status":""}
+{"id":"web_of_lies_v2-0daa7ca38bee-gold-after-solution-flood","task":"web_of_lies_v2","gold":"no, yes, yes","response_spec":[["<solution>",2000],["\n<solution>no, yes, yes</solution>",1]],"upstream_score":1.0,"upstream_eval_status":""}

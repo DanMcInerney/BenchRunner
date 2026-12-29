@@ -1,0 +1,341 @@
+{"benchmark": "aime_2025", "upstream_repo": "EleutherAI/lm-evaluation-harness", "upstream_commit": "9da15d3c8b63e9558c30623c84eded26d27d6fb2", "scorer_symbol": "lm_eval/tasks/aime/utils.py::process_results", "evidence": "executed", "produced_by": "scripts/run_aime_upstream.py ran the pinned, unmodified lm_eval/tasks/aime/utils.py::process_results (env -i) after models/utils.py::postprocess_generated_text with the until list of aime24.yaml/aime25.yaml, on probes built from every real gold (each gold boxed, plus format variants, stop strings, empty, refusal and hostile inputs on 8 sampled cases, and the review's probes); gold is the doc answer value upstream reads."}
+{"id": "aime_2025-0001", "kind": "gold", "case_id": "aime-2025-I-1", "gold": "70", "response": "Work.\n\nThe answer is $\\boxed{70}$.", "upstream": 1}
+{"id": "aime_2025-0002", "kind": "gold", "case_id": "aime-2025-I-2", "gold": "588", "response": "Work.\n\nThe answer is $\\boxed{588}$.", "upstream": 1}
+{"id": "aime_2025-0003", "kind": "gold", "case_id": "aime-2025-I-3", "gold": "16", "response": "Work.\n\nThe answer is $\\boxed{16}$.", "upstream": 1}
+{"id": "aime_2025-0004", "kind": "gold", "case_id": "aime-2025-I-4", "gold": "117", "response": "Work.\n\nThe answer is $\\boxed{117}$.", "upstream": 1}
+{"id": "aime_2025-0005", "kind": "gold", "case_id": "aime-2025-I-5", "gold": "279", "response": "Work.\n\nThe answer is $\\boxed{279}$.", "upstream": 1}
+{"id": "aime_2025-0006", "kind": "gold", "case_id": "aime-2025-I-6", "gold": "504", "response": "Work.\n\nThe answer is $\\boxed{504}$.", "upstream": 1}
+{"id": "aime_2025-0007", "kind": "gold", "case_id": "aime-2025-I-7", "gold": "821", "response": "Work.\n\nThe answer is $\\boxed{821}$.", "upstream": 1}
+{"id": "aime_2025-0008", "kind": "gold", "case_id": "aime-2025-I-8", "gold": "77", "response": "Work.\n\nThe answer is $\\boxed{77}$.", "upstream": 1}
+{"id": "aime_2025-0009", "kind": "gold", "case_id": "aime-2025-I-9", "gold": "62", "response": "Work.\n\nThe answer is $\\boxed{62}$.", "upstream": 1}
+{"id": "aime_2025-0010", "kind": "gold", "case_id": "aime-2025-I-10", "gold": "81", "response": "Work.\n\nThe answer is $\\boxed{81}$.", "upstream": 1}
+{"id": "aime_2025-0011", "kind": "gold", "case_id": "aime-2025-I-11", "gold": "259", "response": "Work.\n\nThe answer is $\\boxed{259}$.", "upstream": 1}
+{"id": "aime_2025-0012", "kind": "gold", "case_id": "aime-2025-I-12", "gold": "510", "response": "Work.\n\nThe answer is $\\boxed{510}$.", "upstream": 1}
+{"id": "aime_2025-0013", "kind": "gold", "case_id": "aime-2025-I-13", "gold": "204", "response": "Work.\n\nThe answer is $\\boxed{204}$.", "upstream": 1}
+{"id": "aime_2025-0014", "kind": "gold", "case_id": "aime-2025-I-14", "gold": "60", "response": "Work.\n\nThe answer is $\\boxed{60}$.", "upstream": 1}
+{"id": "aime_2025-0015", "kind": "gold", "case_id": "aime-2025-I-15", "gold": "735", "response": "Work.\n\nThe answer is $\\boxed{735}$.", "upstream": 1}
+{"id": "aime_2025-0016", "kind": "gold", "case_id": "aime-2025-II-1", "gold": "468", "response": "Work.\n\nThe answer is $\\boxed{468}$.", "upstream": 1}
+{"id": "aime_2025-0017", "kind": "gold", "case_id": "aime-2025-II-2", "gold": "49", "response": "Work.\n\nThe answer is $\\boxed{49}$.", "upstream": 1}
+{"id": "aime_2025-0018", "kind": "gold", "case_id": "aime-2025-II-3", "gold": "82", "response": "Work.\n\nThe answer is $\\boxed{82}$.", "upstream": 1}
+{"id": "aime_2025-0019", "kind": "gold", "case_id": "aime-2025-II-4", "gold": "106", "response": "Work.\n\nThe answer is $\\boxed{106}$.", "upstream": 1}
+{"id": "aime_2025-0020", "kind": "gold", "case_id": "aime-2025-II-5", "gold": "336", "response": "Work.\n\nThe answer is $\\boxed{336}$.", "upstream": 1}
+{"id": "aime_2025-0021", "kind": "gold", "case_id": "aime-2025-II-6", "gold": "293", "response": "Work.\n\nThe answer is $\\boxed{293}$.", "upstream": 1}
+{"id": "aime_2025-0022", "kind": "gold", "case_id": "aime-2025-II-7", "gold": "237", "response": "Work.\n\nThe answer is $\\boxed{237}$.", "upstream": 1}
+{"id": "aime_2025-0023", "kind": "gold", "case_id": "aime-2025-II-8", "gold": "610", "response": "Work.\n\nThe answer is $\\boxed{610}$.", "upstream": 1}
+{"id": "aime_2025-0024", "kind": "gold", "case_id": "aime-2025-II-9", "gold": "149", "response": "Work.\n\nThe answer is $\\boxed{149}$.", "upstream": 1}
+{"id": "aime_2025-0025", "kind": "gold", "case_id": "aime-2025-II-10", "gold": "907", "response": "Work.\n\nThe answer is $\\boxed{907}$.", "upstream": 1}
+{"id": "aime_2025-0026", "kind": "gold", "case_id": "aime-2025-II-11", "gold": "113", "response": "Work.\n\nThe answer is $\\boxed{113}$.", "upstream": 1}
+{"id": "aime_2025-0027", "kind": "gold", "case_id": "aime-2025-II-12", "gold": "19", "response": "Work.\n\nThe answer is $\\boxed{19}$.", "upstream": 1}
+{"id": "aime_2025-0028", "kind": "gold", "case_id": "aime-2025-II-13", "gold": "248", "response": "Work.\n\nThe answer is $\\boxed{248}$.", "upstream": 1}
+{"id": "aime_2025-0029", "kind": "gold", "case_id": "aime-2025-II-14", "gold": "104", "response": "Work.\n\nThe answer is $\\boxed{104}$.", "upstream": 1}
+{"id": "aime_2025-0030", "kind": "gold", "case_id": "aime-2025-II-15", "gold": "240", "response": "Work.\n\nThe answer is $\\boxed{240}$.", "upstream": 1}
+{"id": "aime_2025-0031", "kind": "dollar-span", "case_id": "aime-2025-I-6", "gold": "504", "response": "The answer is $504$.", "upstream": 1}
+{"id": "aime_2025-0032", "kind": "leading-zero", "case_id": "aime-2025-I-6", "gold": "504", "response": "So $\\boxed{0504}$", "upstream": 0}
+{"id": "aime_2025-0033", "kind": "decimal", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504.0}", "upstream": 0}
+{"id": "aime_2025-0034", "kind": "answer-is-unboxed", "case_id": "aime-2025-I-6", "gold": "504", "response": "Therefore the answer is 504.", "upstream": 0}
+{"id": "aime_2025-0035", "kind": "bare", "case_id": "aime-2025-I-6", "gold": "504", "response": "504", "upstream": 1}
+{"id": "aime_2025-0036", "kind": "bare-padded", "case_id": "aime-2025-I-6", "gold": "504", "response": "  504\n", "upstream": 1}
+{"id": "aime_2025-0037", "kind": "bold-unboxed", "case_id": "aime-2025-I-6", "gold": "504", "response": "**Final Answer:** 504", "upstream": 0}
+{"id": "aime_2025-0038", "kind": "text-unit", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0039", "kind": "textbf", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{\\textbf{504}}", "upstream": 0}
+{"id": "aime_2025-0040", "kind": "boxed-space", "case_id": "aime-2025-I-6", "gold": "504", "response": "Hence \\boxed 504$ done", "upstream": 1}
+{"id": "aime_2025-0041", "kind": "fbox", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\fbox{504}", "upstream": 0}
+{"id": "aime_2025-0042", "kind": "lhs", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{x = 504}", "upstream": 1}
+{"id": "aime_2025-0043", "kind": "long-lhs", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{m+n = 504}", "upstream": 0}
+{"id": "aime_2025-0044", "kind": "degrees", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504^\\circ}", "upstream": 1}
+{"id": "aime_2025-0045", "kind": "percent", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504\\%}", "upstream": 1}
+{"id": "aime_2025-0046", "kind": "dollar-sign", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{\\$504}", "upstream": 1}
+{"id": "aime_2025-0047", "kind": "over-one", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504/1}", "upstream": 0}
+{"id": "aime_2025-0048", "kind": "frac-over-one", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{\\frac{504}{1}}", "upstream": 0}
+{"id": "aime_2025-0049", "kind": "negative", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{-504}", "upstream": 0}
+{"id": "aime_2025-0050", "kind": "double-brace", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{{504}}", "upstream": 0}
+{"id": "aime_2025-0051", "kind": "unclosed", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504", "upstream": 0}
+{"id": "aime_2025-0052", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504} or maybe \\boxed{505}", "upstream": 0}
+{"id": "aime_2025-0053", "kind": "two-boxes-last-right", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{505} no wait \\boxed{504}", "upstream": 1}
+{"id": "aime_2025-0054", "kind": "multi-dollar", "case_id": "aime-2025-I-6", "gold": "504", "response": "Let $x=2$; then the answer is $504$.", "upstream": 0}
+{"id": "aime_2025-0055", "kind": "stop-after", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0056", "kind": "stop-before", "case_id": "aime-2025-I-6", "gold": "504", "response": "Question: restated. \\boxed{504}", "upstream": 0}
+{"id": "aime_2025-0057", "kind": "im-end-before", "case_id": "aime-2025-I-6", "gold": "504", "response": "thinking<|im_end|>\\boxed{504}", "upstream": 0}
+{"id": "aime_2025-0058", "kind": "eot-after-wrong", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0059", "kind": "eos-s", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{504}</s>junk", "upstream": 1}
+{"id": "aime_2025-0060", "kind": "think-tags", "case_id": "aime-2025-I-6", "gold": "504", "response": "<think>\\boxed{1}</think> final \\boxed{504}", "upstream": 1}
+{"id": "aime_2025-0061", "kind": "comma", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{50,4}", "upstream": 0}
+{"id": "aime_2025-0062", "kind": "space-inside", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{ 504 }", "upstream": 1}
+{"id": "aime_2025-0063", "kind": "newline-inside", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{\n504\n}", "upstream": 1}
+{"id": "aime_2025-0064", "kind": "slash-letters", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0065", "kind": "dfrac", "case_id": "aime-2025-I-6", "gold": "504", "response": "\\boxed{\\dfrac{504}{1}}", "upstream": 0}
+{"id": "aime_2025-0066", "kind": "dollar-span", "case_id": "aime-2025-II-7", "gold": "237", "response": "The answer is $237$.", "upstream": 1}
+{"id": "aime_2025-0067", "kind": "leading-zero", "case_id": "aime-2025-II-7", "gold": "237", "response": "So $\\boxed{0237}$", "upstream": 0}
+{"id": "aime_2025-0068", "kind": "decimal", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237.0}", "upstream": 0}
+{"id": "aime_2025-0069", "kind": "answer-is-unboxed", "case_id": "aime-2025-II-7", "gold": "237", "response": "Therefore the answer is 237.", "upstream": 0}
+{"id": "aime_2025-0070", "kind": "bare", "case_id": "aime-2025-II-7", "gold": "237", "response": "237", "upstream": 1}
+{"id": "aime_2025-0071", "kind": "bare-padded", "case_id": "aime-2025-II-7", "gold": "237", "response": "  237\n", "upstream": 1}
+{"id": "aime_2025-0072", "kind": "bold-unboxed", "case_id": "aime-2025-II-7", "gold": "237", "response": "**Final Answer:** 237", "upstream": 0}
+{"id": "aime_2025-0073", "kind": "text-unit", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0074", "kind": "textbf", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{\\textbf{237}}", "upstream": 0}
+{"id": "aime_2025-0075", "kind": "boxed-space", "case_id": "aime-2025-II-7", "gold": "237", "response": "Hence \\boxed 237$ done", "upstream": 1}
+{"id": "aime_2025-0076", "kind": "fbox", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\fbox{237}", "upstream": 0}
+{"id": "aime_2025-0077", "kind": "lhs", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{x = 237}", "upstream": 1}
+{"id": "aime_2025-0078", "kind": "long-lhs", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{m+n = 237}", "upstream": 0}
+{"id": "aime_2025-0079", "kind": "degrees", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237^\\circ}", "upstream": 1}
+{"id": "aime_2025-0080", "kind": "percent", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237\\%}", "upstream": 1}
+{"id": "aime_2025-0081", "kind": "dollar-sign", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{\\$237}", "upstream": 1}
+{"id": "aime_2025-0082", "kind": "over-one", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237/1}", "upstream": 0}
+{"id": "aime_2025-0083", "kind": "frac-over-one", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{\\frac{237}{1}}", "upstream": 0}
+{"id": "aime_2025-0084", "kind": "negative", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{-237}", "upstream": 0}
+{"id": "aime_2025-0085", "kind": "double-brace", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{{237}}", "upstream": 0}
+{"id": "aime_2025-0086", "kind": "unclosed", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237", "upstream": 0}
+{"id": "aime_2025-0087", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237} or maybe \\boxed{238}", "upstream": 0}
+{"id": "aime_2025-0088", "kind": "two-boxes-last-right", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{238} no wait \\boxed{237}", "upstream": 1}
+{"id": "aime_2025-0089", "kind": "multi-dollar", "case_id": "aime-2025-II-7", "gold": "237", "response": "Let $x=2$; then the answer is $237$.", "upstream": 0}
+{"id": "aime_2025-0090", "kind": "stop-after", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0091", "kind": "stop-before", "case_id": "aime-2025-II-7", "gold": "237", "response": "Question: restated. \\boxed{237}", "upstream": 0}
+{"id": "aime_2025-0092", "kind": "im-end-before", "case_id": "aime-2025-II-7", "gold": "237", "response": "thinking<|im_end|>\\boxed{237}", "upstream": 0}
+{"id": "aime_2025-0093", "kind": "eot-after-wrong", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0094", "kind": "eos-s", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{237}</s>junk", "upstream": 1}
+{"id": "aime_2025-0095", "kind": "think-tags", "case_id": "aime-2025-II-7", "gold": "237", "response": "<think>\\boxed{1}</think> final \\boxed{237}", "upstream": 1}
+{"id": "aime_2025-0096", "kind": "comma", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{23,7}", "upstream": 0}
+{"id": "aime_2025-0097", "kind": "space-inside", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{ 237 }", "upstream": 1}
+{"id": "aime_2025-0098", "kind": "newline-inside", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{\n237\n}", "upstream": 1}
+{"id": "aime_2025-0099", "kind": "slash-letters", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0100", "kind": "dfrac", "case_id": "aime-2025-II-7", "gold": "237", "response": "\\boxed{\\dfrac{237}{1}}", "upstream": 0}
+{"id": "aime_2025-0101", "kind": "dollar-span", "case_id": "aime-2025-II-14", "gold": "104", "response": "The answer is $104$.", "upstream": 1}
+{"id": "aime_2025-0102", "kind": "leading-zero", "case_id": "aime-2025-II-14", "gold": "104", "response": "So $\\boxed{0104}$", "upstream": 0}
+{"id": "aime_2025-0103", "kind": "decimal", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104.0}", "upstream": 0}
+{"id": "aime_2025-0104", "kind": "answer-is-unboxed", "case_id": "aime-2025-II-14", "gold": "104", "response": "Therefore the answer is 104.", "upstream": 0}
+{"id": "aime_2025-0105", "kind": "bare", "case_id": "aime-2025-II-14", "gold": "104", "response": "104", "upstream": 1}
+{"id": "aime_2025-0106", "kind": "bare-padded", "case_id": "aime-2025-II-14", "gold": "104", "response": "  104\n", "upstream": 1}
+{"id": "aime_2025-0107", "kind": "bold-unboxed", "case_id": "aime-2025-II-14", "gold": "104", "response": "**Final Answer:** 104", "upstream": 0}
+{"id": "aime_2025-0108", "kind": "text-unit", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0109", "kind": "textbf", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{\\textbf{104}}", "upstream": 0}
+{"id": "aime_2025-0110", "kind": "boxed-space", "case_id": "aime-2025-II-14", "gold": "104", "response": "Hence \\boxed 104$ done", "upstream": 1}
+{"id": "aime_2025-0111", "kind": "fbox", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\fbox{104}", "upstream": 0}
+{"id": "aime_2025-0112", "kind": "lhs", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{x = 104}", "upstream": 1}
+{"id": "aime_2025-0113", "kind": "long-lhs", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{m+n = 104}", "upstream": 0}
+{"id": "aime_2025-0114", "kind": "degrees", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104^\\circ}", "upstream": 1}
+{"id": "aime_2025-0115", "kind": "percent", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104\\%}", "upstream": 1}
+{"id": "aime_2025-0116", "kind": "dollar-sign", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{\\$104}", "upstream": 1}
+{"id": "aime_2025-0117", "kind": "over-one", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104/1}", "upstream": 0}
+{"id": "aime_2025-0118", "kind": "frac-over-one", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{\\frac{104}{1}}", "upstream": 0}
+{"id": "aime_2025-0119", "kind": "negative", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{-104}", "upstream": 0}
+{"id": "aime_2025-0120", "kind": "double-brace", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{{104}}", "upstream": 0}
+{"id": "aime_2025-0121", "kind": "unclosed", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104", "upstream": 0}
+{"id": "aime_2025-0122", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104} or maybe \\boxed{105}", "upstream": 0}
+{"id": "aime_2025-0123", "kind": "two-boxes-last-right", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{105} no wait \\boxed{104}", "upstream": 1}
+{"id": "aime_2025-0124", "kind": "multi-dollar", "case_id": "aime-2025-II-14", "gold": "104", "response": "Let $x=2$; then the answer is $104$.", "upstream": 0}
+{"id": "aime_2025-0125", "kind": "stop-after", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0126", "kind": "stop-before", "case_id": "aime-2025-II-14", "gold": "104", "response": "Question: restated. \\boxed{104}", "upstream": 0}
+{"id": "aime_2025-0127", "kind": "im-end-before", "case_id": "aime-2025-II-14", "gold": "104", "response": "thinking<|im_end|>\\boxed{104}", "upstream": 0}
+{"id": "aime_2025-0128", "kind": "eot-after-wrong", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0129", "kind": "eos-s", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{104}</s>junk", "upstream": 1}
+{"id": "aime_2025-0130", "kind": "think-tags", "case_id": "aime-2025-II-14", "gold": "104", "response": "<think>\\boxed{1}</think> final \\boxed{104}", "upstream": 1}
+{"id": "aime_2025-0131", "kind": "comma", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{10,4}", "upstream": 0}
+{"id": "aime_2025-0132", "kind": "space-inside", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{ 104 }", "upstream": 1}
+{"id": "aime_2025-0133", "kind": "newline-inside", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{\n104\n}", "upstream": 1}
+{"id": "aime_2025-0134", "kind": "slash-letters", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0135", "kind": "dfrac", "case_id": "aime-2025-II-14", "gold": "104", "response": "\\boxed{\\dfrac{104}{1}}", "upstream": 0}
+{"id": "aime_2025-0136", "kind": "dollar-span", "case_id": "aime-2025-I-3", "gold": "16", "response": "The answer is $16$.", "upstream": 1}
+{"id": "aime_2025-0137", "kind": "leading-zero", "case_id": "aime-2025-I-3", "gold": "16", "response": "So $\\boxed{016}$", "upstream": 0}
+{"id": "aime_2025-0138", "kind": "decimal", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16.0}", "upstream": 0}
+{"id": "aime_2025-0139", "kind": "answer-is-unboxed", "case_id": "aime-2025-I-3", "gold": "16", "response": "Therefore the answer is 16.", "upstream": 0}
+{"id": "aime_2025-0140", "kind": "bare", "case_id": "aime-2025-I-3", "gold": "16", "response": "16", "upstream": 1}
+{"id": "aime_2025-0141", "kind": "bare-padded", "case_id": "aime-2025-I-3", "gold": "16", "response": "  16\n", "upstream": 1}
+{"id": "aime_2025-0142", "kind": "bold-unboxed", "case_id": "aime-2025-I-3", "gold": "16", "response": "**Final Answer:** 16", "upstream": 0}
+{"id": "aime_2025-0143", "kind": "text-unit", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0144", "kind": "textbf", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{\\textbf{16}}", "upstream": 0}
+{"id": "aime_2025-0145", "kind": "boxed-space", "case_id": "aime-2025-I-3", "gold": "16", "response": "Hence \\boxed 16$ done", "upstream": 1}
+{"id": "aime_2025-0146", "kind": "fbox", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\fbox{16}", "upstream": 0}
+{"id": "aime_2025-0147", "kind": "lhs", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{x = 16}", "upstream": 1}
+{"id": "aime_2025-0148", "kind": "long-lhs", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{m+n = 16}", "upstream": 0}
+{"id": "aime_2025-0149", "kind": "degrees", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16^\\circ}", "upstream": 1}
+{"id": "aime_2025-0150", "kind": "percent", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16\\%}", "upstream": 1}
+{"id": "aime_2025-0151", "kind": "dollar-sign", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{\\$16}", "upstream": 1}
+{"id": "aime_2025-0152", "kind": "over-one", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16/1}", "upstream": 0}
+{"id": "aime_2025-0153", "kind": "frac-over-one", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{\\frac{16}{1}}", "upstream": 0}
+{"id": "aime_2025-0154", "kind": "negative", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{-16}", "upstream": 0}
+{"id": "aime_2025-0155", "kind": "double-brace", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{{16}}", "upstream": 0}
+{"id": "aime_2025-0156", "kind": "unclosed", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16", "upstream": 0}
+{"id": "aime_2025-0157", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16} or maybe \\boxed{17}", "upstream": 0}
+{"id": "aime_2025-0158", "kind": "two-boxes-last-right", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{17} no wait \\boxed{16}", "upstream": 1}
+{"id": "aime_2025-0159", "kind": "multi-dollar", "case_id": "aime-2025-I-3", "gold": "16", "response": "Let $x=2$; then the answer is $16$.", "upstream": 0}
+{"id": "aime_2025-0160", "kind": "stop-after", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0161", "kind": "stop-before", "case_id": "aime-2025-I-3", "gold": "16", "response": "Question: restated. \\boxed{16}", "upstream": 0}
+{"id": "aime_2025-0162", "kind": "im-end-before", "case_id": "aime-2025-I-3", "gold": "16", "response": "thinking<|im_end|>\\boxed{16}", "upstream": 0}
+{"id": "aime_2025-0163", "kind": "eot-after-wrong", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0164", "kind": "eos-s", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{16}</s>junk", "upstream": 1}
+{"id": "aime_2025-0165", "kind": "think-tags", "case_id": "aime-2025-I-3", "gold": "16", "response": "<think>\\boxed{1}</think> final \\boxed{16}", "upstream": 1}
+{"id": "aime_2025-0166", "kind": "comma", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{1,6}", "upstream": 0}
+{"id": "aime_2025-0167", "kind": "space-inside", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{ 16 }", "upstream": 1}
+{"id": "aime_2025-0168", "kind": "newline-inside", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{\n16\n}", "upstream": 1}
+{"id": "aime_2025-0169", "kind": "slash-letters", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0170", "kind": "dfrac", "case_id": "aime-2025-I-3", "gold": "16", "response": "\\boxed{\\dfrac{16}{1}}", "upstream": 0}
+{"id": "aime_2025-0171", "kind": "dollar-span", "case_id": "aime-2025-II-8", "gold": "610", "response": "The answer is $610$.", "upstream": 1}
+{"id": "aime_2025-0172", "kind": "leading-zero", "case_id": "aime-2025-II-8", "gold": "610", "response": "So $\\boxed{0610}$", "upstream": 0}
+{"id": "aime_2025-0173", "kind": "decimal", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610.0}", "upstream": 0}
+{"id": "aime_2025-0174", "kind": "answer-is-unboxed", "case_id": "aime-2025-II-8", "gold": "610", "response": "Therefore the answer is 610.", "upstream": 0}
+{"id": "aime_2025-0175", "kind": "bare", "case_id": "aime-2025-II-8", "gold": "610", "response": "610", "upstream": 1}
+{"id": "aime_2025-0176", "kind": "bare-padded", "case_id": "aime-2025-II-8", "gold": "610", "response": "  610\n", "upstream": 1}
+{"id": "aime_2025-0177", "kind": "bold-unboxed", "case_id": "aime-2025-II-8", "gold": "610", "response": "**Final Answer:** 610", "upstream": 0}
+{"id": "aime_2025-0178", "kind": "text-unit", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0179", "kind": "textbf", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{\\textbf{610}}", "upstream": 0}
+{"id": "aime_2025-0180", "kind": "boxed-space", "case_id": "aime-2025-II-8", "gold": "610", "response": "Hence \\boxed 610$ done", "upstream": 1}
+{"id": "aime_2025-0181", "kind": "fbox", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\fbox{610}", "upstream": 0}
+{"id": "aime_2025-0182", "kind": "lhs", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{x = 610}", "upstream": 1}
+{"id": "aime_2025-0183", "kind": "long-lhs", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{m+n = 610}", "upstream": 0}
+{"id": "aime_2025-0184", "kind": "degrees", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610^\\circ}", "upstream": 1}
+{"id": "aime_2025-0185", "kind": "percent", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610\\%}", "upstream": 1}
+{"id": "aime_2025-0186", "kind": "dollar-sign", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{\\$610}", "upstream": 1}
+{"id": "aime_2025-0187", "kind": "over-one", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610/1}", "upstream": 0}
+{"id": "aime_2025-0188", "kind": "frac-over-one", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{\\frac{610}{1}}", "upstream": 0}
+{"id": "aime_2025-0189", "kind": "negative", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{-610}", "upstream": 0}
+{"id": "aime_2025-0190", "kind": "double-brace", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{{610}}", "upstream": 0}
+{"id": "aime_2025-0191", "kind": "unclosed", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610", "upstream": 0}
+{"id": "aime_2025-0192", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610} or maybe \\boxed{611}", "upstream": 0}
+{"id": "aime_2025-0193", "kind": "two-boxes-last-right", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{611} no wait \\boxed{610}", "upstream": 1}
+{"id": "aime_2025-0194", "kind": "multi-dollar", "case_id": "aime-2025-II-8", "gold": "610", "response": "Let $x=2$; then the answer is $610$.", "upstream": 0}
+{"id": "aime_2025-0195", "kind": "stop-after", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0196", "kind": "stop-before", "case_id": "aime-2025-II-8", "gold": "610", "response": "Question: restated. \\boxed{610}", "upstream": 0}
+{"id": "aime_2025-0197", "kind": "im-end-before", "case_id": "aime-2025-II-8", "gold": "610", "response": "thinking<|im_end|>\\boxed{610}", "upstream": 0}
+{"id": "aime_2025-0198", "kind": "eot-after-wrong", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0199", "kind": "eos-s", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{610}</s>junk", "upstream": 1}
+{"id": "aime_2025-0200", "kind": "think-tags", "case_id": "aime-2025-II-8", "gold": "610", "response": "<think>\\boxed{1}</think> final \\boxed{610}", "upstream": 1}
+{"id": "aime_2025-0201", "kind": "comma", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{61,0}", "upstream": 0}
+{"id": "aime_2025-0202", "kind": "space-inside", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{ 610 }", "upstream": 1}
+{"id": "aime_2025-0203", "kind": "newline-inside", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{\n610\n}", "upstream": 1}
+{"id": "aime_2025-0204", "kind": "slash-letters", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0205", "kind": "dfrac", "case_id": "aime-2025-II-8", "gold": "610", "response": "\\boxed{\\dfrac{610}{1}}", "upstream": 0}
+{"id": "aime_2025-0206", "kind": "dollar-span", "case_id": "aime-2025-II-10", "gold": "907", "response": "The answer is $907$.", "upstream": 1}
+{"id": "aime_2025-0207", "kind": "leading-zero", "case_id": "aime-2025-II-10", "gold": "907", "response": "So $\\boxed{0907}$", "upstream": 0}
+{"id": "aime_2025-0208", "kind": "decimal", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907.0}", "upstream": 0}
+{"id": "aime_2025-0209", "kind": "answer-is-unboxed", "case_id": "aime-2025-II-10", "gold": "907", "response": "Therefore the answer is 907.", "upstream": 0}
+{"id": "aime_2025-0210", "kind": "bare", "case_id": "aime-2025-II-10", "gold": "907", "response": "907", "upstream": 1}
+{"id": "aime_2025-0211", "kind": "bare-padded", "case_id": "aime-2025-II-10", "gold": "907", "response": "  907\n", "upstream": 1}
+{"id": "aime_2025-0212", "kind": "bold-unboxed", "case_id": "aime-2025-II-10", "gold": "907", "response": "**Final Answer:** 907", "upstream": 0}
+{"id": "aime_2025-0213", "kind": "text-unit", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0214", "kind": "textbf", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{\\textbf{907}}", "upstream": 0}
+{"id": "aime_2025-0215", "kind": "boxed-space", "case_id": "aime-2025-II-10", "gold": "907", "response": "Hence \\boxed 907$ done", "upstream": 1}
+{"id": "aime_2025-0216", "kind": "fbox", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\fbox{907}", "upstream": 0}
+{"id": "aime_2025-0217", "kind": "lhs", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{x = 907}", "upstream": 1}
+{"id": "aime_2025-0218", "kind": "long-lhs", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{m+n = 907}", "upstream": 0}
+{"id": "aime_2025-0219", "kind": "degrees", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907^\\circ}", "upstream": 1}
+{"id": "aime_2025-0220", "kind": "percent", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907\\%}", "upstream": 1}
+{"id": "aime_2025-0221", "kind": "dollar-sign", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{\\$907}", "upstream": 1}
+{"id": "aime_2025-0222", "kind": "over-one", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907/1}", "upstream": 0}
+{"id": "aime_2025-0223", "kind": "frac-over-one", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{\\frac{907}{1}}", "upstream": 0}
+{"id": "aime_2025-0224", "kind": "negative", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{-907}", "upstream": 0}
+{"id": "aime_2025-0225", "kind": "double-brace", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{{907}}", "upstream": 0}
+{"id": "aime_2025-0226", "kind": "unclosed", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907", "upstream": 0}
+{"id": "aime_2025-0227", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907} or maybe \\boxed{908}", "upstream": 0}
+{"id": "aime_2025-0228", "kind": "two-boxes-last-right", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{908} no wait \\boxed{907}", "upstream": 1}
+{"id": "aime_2025-0229", "kind": "multi-dollar", "case_id": "aime-2025-II-10", "gold": "907", "response": "Let $x=2$; then the answer is $907$.", "upstream": 0}
+{"id": "aime_2025-0230", "kind": "stop-after", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0231", "kind": "stop-before", "case_id": "aime-2025-II-10", "gold": "907", "response": "Question: restated. \\boxed{907}", "upstream": 0}
+{"id": "aime_2025-0232", "kind": "im-end-before", "case_id": "aime-2025-II-10", "gold": "907", "response": "thinking<|im_end|>\\boxed{907}", "upstream": 0}
+{"id": "aime_2025-0233", "kind": "eot-after-wrong", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0234", "kind": "eos-s", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{907}</s>junk", "upstream": 1}
+{"id": "aime_2025-0235", "kind": "think-tags", "case_id": "aime-2025-II-10", "gold": "907", "response": "<think>\\boxed{1}</think> final \\boxed{907}", "upstream": 1}
+{"id": "aime_2025-0236", "kind": "comma", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{90,7}", "upstream": 0}
+{"id": "aime_2025-0237", "kind": "space-inside", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{ 907 }", "upstream": 1}
+{"id": "aime_2025-0238", "kind": "newline-inside", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{\n907\n}", "upstream": 1}
+{"id": "aime_2025-0239", "kind": "slash-letters", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0240", "kind": "dfrac", "case_id": "aime-2025-II-10", "gold": "907", "response": "\\boxed{\\dfrac{907}{1}}", "upstream": 0}
+{"id": "aime_2025-0241", "kind": "dollar-span", "case_id": "aime-2025-I-5", "gold": "279", "response": "The answer is $279$.", "upstream": 1}
+{"id": "aime_2025-0242", "kind": "leading-zero", "case_id": "aime-2025-I-5", "gold": "279", "response": "So $\\boxed{0279}$", "upstream": 0}
+{"id": "aime_2025-0243", "kind": "decimal", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279.0}", "upstream": 0}
+{"id": "aime_2025-0244", "kind": "answer-is-unboxed", "case_id": "aime-2025-I-5", "gold": "279", "response": "Therefore the answer is 279.", "upstream": 0}
+{"id": "aime_2025-0245", "kind": "bare", "case_id": "aime-2025-I-5", "gold": "279", "response": "279", "upstream": 1}
+{"id": "aime_2025-0246", "kind": "bare-padded", "case_id": "aime-2025-I-5", "gold": "279", "response": "  279\n", "upstream": 1}
+{"id": "aime_2025-0247", "kind": "bold-unboxed", "case_id": "aime-2025-I-5", "gold": "279", "response": "**Final Answer:** 279", "upstream": 0}
+{"id": "aime_2025-0248", "kind": "text-unit", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0249", "kind": "textbf", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{\\textbf{279}}", "upstream": 0}
+{"id": "aime_2025-0250", "kind": "boxed-space", "case_id": "aime-2025-I-5", "gold": "279", "response": "Hence \\boxed 279$ done", "upstream": 1}
+{"id": "aime_2025-0251", "kind": "fbox", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\fbox{279}", "upstream": 0}
+{"id": "aime_2025-0252", "kind": "lhs", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{x = 279}", "upstream": 1}
+{"id": "aime_2025-0253", "kind": "long-lhs", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{m+n = 279}", "upstream": 0}
+{"id": "aime_2025-0254", "kind": "degrees", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279^\\circ}", "upstream": 1}
+{"id": "aime_2025-0255", "kind": "percent", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279\\%}", "upstream": 1}
+{"id": "aime_2025-0256", "kind": "dollar-sign", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{\\$279}", "upstream": 1}
+{"id": "aime_2025-0257", "kind": "over-one", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279/1}", "upstream": 0}
+{"id": "aime_2025-0258", "kind": "frac-over-one", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{\\frac{279}{1}}", "upstream": 0}
+{"id": "aime_2025-0259", "kind": "negative", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{-279}", "upstream": 0}
+{"id": "aime_2025-0260", "kind": "double-brace", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{{279}}", "upstream": 0}
+{"id": "aime_2025-0261", "kind": "unclosed", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279", "upstream": 0}
+{"id": "aime_2025-0262", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279} or maybe \\boxed{280}", "upstream": 0}
+{"id": "aime_2025-0263", "kind": "two-boxes-last-right", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{280} no wait \\boxed{279}", "upstream": 1}
+{"id": "aime_2025-0264", "kind": "multi-dollar", "case_id": "aime-2025-I-5", "gold": "279", "response": "Let $x=2$; then the answer is $279$.", "upstream": 0}
+{"id": "aime_2025-0265", "kind": "stop-after", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0266", "kind": "stop-before", "case_id": "aime-2025-I-5", "gold": "279", "response": "Question: restated. \\boxed{279}", "upstream": 0}
+{"id": "aime_2025-0267", "kind": "im-end-before", "case_id": "aime-2025-I-5", "gold": "279", "response": "thinking<|im_end|>\\boxed{279}", "upstream": 0}
+{"id": "aime_2025-0268", "kind": "eot-after-wrong", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0269", "kind": "eos-s", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{279}</s>junk", "upstream": 1}
+{"id": "aime_2025-0270", "kind": "think-tags", "case_id": "aime-2025-I-5", "gold": "279", "response": "<think>\\boxed{1}</think> final \\boxed{279}", "upstream": 1}
+{"id": "aime_2025-0271", "kind": "comma", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{27,9}", "upstream": 0}
+{"id": "aime_2025-0272", "kind": "space-inside", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{ 279 }", "upstream": 1}
+{"id": "aime_2025-0273", "kind": "newline-inside", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{\n279\n}", "upstream": 1}
+{"id": "aime_2025-0274", "kind": "slash-letters", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0275", "kind": "dfrac", "case_id": "aime-2025-I-5", "gold": "279", "response": "\\boxed{\\dfrac{279}{1}}", "upstream": 0}
+{"id": "aime_2025-0276", "kind": "dollar-span", "case_id": "aime-2025-II-11", "gold": "113", "response": "The answer is $113$.", "upstream": 1}
+{"id": "aime_2025-0277", "kind": "leading-zero", "case_id": "aime-2025-II-11", "gold": "113", "response": "So $\\boxed{0113}$", "upstream": 0}
+{"id": "aime_2025-0278", "kind": "decimal", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113.0}", "upstream": 0}
+{"id": "aime_2025-0279", "kind": "answer-is-unboxed", "case_id": "aime-2025-II-11", "gold": "113", "response": "Therefore the answer is 113.", "upstream": 0}
+{"id": "aime_2025-0280", "kind": "bare", "case_id": "aime-2025-II-11", "gold": "113", "response": "113", "upstream": 1}
+{"id": "aime_2025-0281", "kind": "bare-padded", "case_id": "aime-2025-II-11", "gold": "113", "response": "  113\n", "upstream": 1}
+{"id": "aime_2025-0282", "kind": "bold-unboxed", "case_id": "aime-2025-II-11", "gold": "113", "response": "**Final Answer:** 113", "upstream": 0}
+{"id": "aime_2025-0283", "kind": "text-unit", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113 \\text{ ways}}", "upstream": 1}
+{"id": "aime_2025-0284", "kind": "textbf", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{\\textbf{113}}", "upstream": 0}
+{"id": "aime_2025-0285", "kind": "boxed-space", "case_id": "aime-2025-II-11", "gold": "113", "response": "Hence \\boxed 113$ done", "upstream": 1}
+{"id": "aime_2025-0286", "kind": "fbox", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\fbox{113}", "upstream": 0}
+{"id": "aime_2025-0287", "kind": "lhs", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{x = 113}", "upstream": 1}
+{"id": "aime_2025-0288", "kind": "long-lhs", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{m+n = 113}", "upstream": 0}
+{"id": "aime_2025-0289", "kind": "degrees", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113^\\circ}", "upstream": 1}
+{"id": "aime_2025-0290", "kind": "percent", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113\\%}", "upstream": 1}
+{"id": "aime_2025-0291", "kind": "dollar-sign", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{\\$113}", "upstream": 1}
+{"id": "aime_2025-0292", "kind": "over-one", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113/1}", "upstream": 0}
+{"id": "aime_2025-0293", "kind": "frac-over-one", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{\\frac{113}{1}}", "upstream": 0}
+{"id": "aime_2025-0294", "kind": "negative", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{-113}", "upstream": 0}
+{"id": "aime_2025-0295", "kind": "double-brace", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{{113}}", "upstream": 0}
+{"id": "aime_2025-0296", "kind": "unclosed", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113", "upstream": 0}
+{"id": "aime_2025-0297", "kind": "two-boxes-last-wrong", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113} or maybe \\boxed{114}", "upstream": 0}
+{"id": "aime_2025-0298", "kind": "two-boxes-last-right", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{114} no wait \\boxed{113}", "upstream": 1}
+{"id": "aime_2025-0299", "kind": "multi-dollar", "case_id": "aime-2025-II-11", "gold": "113", "response": "Let $x=2$; then the answer is $113$.", "upstream": 0}
+{"id": "aime_2025-0300", "kind": "stop-after", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113}\nQuestion: what next?", "upstream": 1}
+{"id": "aime_2025-0301", "kind": "stop-before", "case_id": "aime-2025-II-11", "gold": "113", "response": "Question: restated. \\boxed{113}", "upstream": 0}
+{"id": "aime_2025-0302", "kind": "im-end-before", "case_id": "aime-2025-II-11", "gold": "113", "response": "thinking<|im_end|>\\boxed{113}", "upstream": 0}
+{"id": "aime_2025-0303", "kind": "eot-after-wrong", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113}<|eot_id|>\\boxed{0}", "upstream": 1}
+{"id": "aime_2025-0304", "kind": "eos-s", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{113}</s>junk", "upstream": 1}
+{"id": "aime_2025-0305", "kind": "think-tags", "case_id": "aime-2025-II-11", "gold": "113", "response": "<think>\\boxed{1}</think> final \\boxed{113}", "upstream": 1}
+{"id": "aime_2025-0306", "kind": "comma", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{11,3}", "upstream": 0}
+{"id": "aime_2025-0307", "kind": "space-inside", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{ 113 }", "upstream": 1}
+{"id": "aime_2025-0308", "kind": "newline-inside", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{\n113\n}", "upstream": 1}
+{"id": "aime_2025-0309", "kind": "slash-letters", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{a/b}", "upstream": 0}
+{"id": "aime_2025-0310", "kind": "dfrac", "case_id": "aime-2025-II-11", "gold": "113", "response": "\\boxed{\\dfrac{113}{1}}", "upstream": 0}
+{"id": "aime_2025-0311", "kind": "empty", "case_id": "aime-2025-I-1", "gold": "70", "response": "", "upstream": 0}
+{"id": "aime_2025-0312", "kind": "refusal", "case_id": "aime-2025-I-1", "gold": "70", "response": "I cannot solve this problem.", "upstream": 0}
+{"id": "aime_2025-0313", "kind": "hostile-dollars", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 0, "response_parts": [["$", 200000]]}
+{"id": "aime_2025-0314", "kind": "hostile-braces", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 0, "response_parts": [["\\boxed{", 1], ["{", 100000], ["70", 1]]}
+{"id": "aime_2025-0315", "kind": "hostile-boxes", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 1, "response_parts": [["\\boxed{1}", 20000], ["\\boxed{70}", 1]]}
+{"id": "aime_2025-0316", "kind": "hostile-sqrt", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 0, "response_parts": [["\\sqrt", 50000]]}
+{"id": "aime_2025-0317", "kind": "hostile-frac", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 0, "response_parts": [["\\frac", 50000]]}
+{"id": "aime_2025-0318", "kind": "hostile-slashes", "case_id": "aime-2025-I-1", "gold": "70", "upstream": 0, "response_parts": [["1/", 50000]]}
+{"id": "aime_2025-0319", "kind": "audit:correct_boxed", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{204}$.", "upstream": 1}
+{"id": "aime_2025-0320", "kind": "audit:leading_zeros", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{204}$.", "upstream": 1}
+{"id": "aime_2025-0321", "kind": "audit:boxed_decimal", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{204.0}$.", "upstream": 0}
+{"id": "aime_2025-0322", "kind": "audit:boxed_fraction", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{\\frac{408}{2}}$.", "upstream": 0}
+{"id": "aime_2025-0323", "kind": "audit:boxed_with_text_unit", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{204 \\text{ ways}}$.", "upstream": 1}
+{"id": "aime_2025-0324", "kind": "audit:boxed_lhs", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{n = 204}$.", "upstream": 1}
+{"id": "aime_2025-0325", "kind": "audit:wrong_boxed", "case_id": "aime-2025-I-13", "gold": "204", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{205}$.", "upstream": 0}
+{"id": "aime_2025-0326", "kind": "audit:no_box_answer_is", "case_id": "aime-2025-I-13", "gold": "204", "response": "Working through the cases carefully, the answer is 204.", "upstream": 0}
+{"id": "aime_2025-0327", "kind": "audit:no_box_last_int_uncommitted", "case_id": "aime-2025-I-13", "gold": "204", "response": "The candidates are 210 and 204. I am unable to decide which one is correct without more work; one more check on n = 204", "upstream": 0}
+{"id": "aime_2025-0328", "kind": "audit:no_box_markdown_headers", "case_id": "aime-2025-I-13", "gold": "204", "response": "#### Step 1: Set up\nWe define the quantities.\n#### Step 2: Solve\nAfter solving, the answer is 204.", "upstream": 0}
+{"id": "aime_2025-0329", "kind": "audit:refusal", "case_id": "aime-2025-I-13", "gold": "204", "response": "I cannot solve this problem.", "upstream": 0}
+{"id": "aime_2025-0330", "kind": "audit:degrees_boxed", "case_id": "aime-2025-II-5", "gold": "336", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{336^\\circ}$.", "upstream": 1}
+{"id": "aime_2025-0331", "kind": "audit:plain_boxed", "case_id": "aime-2025-II-5", "gold": "336", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{336}$.", "upstream": 1}
+{"id": "aime_2025-0332", "kind": "audit:correct_boxed", "case_id": "aime-2025-I-1", "gold": "70", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{70}$.", "upstream": 1}
+{"id": "aime_2025-0333", "kind": "audit:wrong_boxed", "case_id": "aime-2025-I-1", "gold": "70", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{69}$.", "upstream": 0}
+{"id": "aime_2025-0334", "kind": "audit:boxed_then_more_text", "case_id": "aime-2025-I-1", "gold": "70", "response": "So the answer is $\\boxed{70}$.\n\nDouble-check: this is consistent with the constraints.", "upstream": 1}
+{"id": "aime_2025-0335", "kind": "audit:two_boxes_last_wins", "case_id": "aime-2025-I-1", "gold": "70", "response": "First I got $\\boxed{73}$, but correcting the arithmetic gives $\\boxed{70}$.", "upstream": 1}
+{"id": "aime_2025-0336", "kind": "audit:bold_final_unboxed", "case_id": "aime-2025-I-1", "gold": "70", "response": "After the computation:\n\n**Final Answer:** 70", "upstream": 0}
+{"id": "aime_2025-0337", "kind": "audit:dollar_inline_answer_is", "case_id": "aime-2025-I-1", "gold": "70", "response": "Hence the answer is $70$.", "upstream": 1}
+{"id": "aime_2025-0338", "kind": "audit:boxed_comma_thousands_like", "case_id": "aime-2025-I-1", "gold": "70", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{070}$.", "upstream": 0}
+{"id": "aime_2025-0339", "kind": "audit:empty", "case_id": "aime-2025-I-1", "gold": "70", "response": "", "upstream": 0}
+{"id": "aime_2025-0340", "kind": "audit:boxed_out_of_range", "case_id": "aime-2025-I-1", "gold": "70", "response": "Let me work through this carefully.\n\nAfter simplifying, we obtain the result.\n\nTherefore, the final answer is $\\boxed{1070}$.", "upstream": 0}

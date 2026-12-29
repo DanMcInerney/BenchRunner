@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+  <title id="title">BenchRunner</title>
+  <desc id="desc">Multiple choice, generation, interactive episodes and workspace tasks race in parallel toward a shared finish line.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.45">
+      <stop stop-color="#10162E"/><stop offset="1" stop-color="#081124"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#27517D" stop-opacity=".36"/><stop offset="1" stop-color="#27517D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.15" fill="#99B8FC" opacity=".19"/>
+    </pattern>
+    <pattern id="finish" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 0h13v13H0zM13 13h13v13H13z" fill="#C8DAF8"/>
+    </pattern>
+    <clipPath id="panel"><rect width="1200" height="312" rx="22"/></clipPath>
+    <linearGradient id="lane0">
+      <stop stop-color="#5FE9C0" stop-opacity=".23"/><stop offset="1" stop-color="#5FE9C0"/>
+    </linearGradient>
+    <linearGradient id="lane1">
+      <stop stop-color="#68C1FF" stop-opacity=".23"/><stop offset="1" stop-color="#68C1FF"/>
+    </linearGradient>
+    <linearGradient id="lane2">
+      <stop stop-color="#BAA0FF" stop-opacity=".23"/><stop offset="1" stop-color="#BAA0FF"/>
+    </linearGradient>
+    <linearGradient id="lane3">
+      <stop stop-color="#FFAE79" stop-opacity=".23"/><stop offset="1" stop-color="#FFAE79"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="312" fill="url(#night)"/>
+    <ellipse cx="840" cy="160" rx="510" ry="350" fill="url(#light)"/>
+    <rect width="1200" height="312" fill="url(#grid)"/>
+    <g fill="#5FE9C0" transform="translate(58 125) skewX(-21)">
+      <rect width="12" height="62" rx="2" opacity=".33"/>
+      <rect x="21" width="12" height="62" rx="2" opacity=".66"/>
+      <rect x="42" width="16" height="62" rx="2"/>
+    </g>
+    <text x="129" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="69" font-weight="700" letter-spacing="-3.5" fill="#F4F8FF">BenchRunner</text>
+    <g transform="translate(1098 26) skewX(-12)">
+      <path d="M-13 0v260M64 0v260" stroke="#536489" stroke-width="2"/>
+      <rect width="52" height="260" fill="url(#finish)" opacity=".9"/>
+    </g>
+    <g>
+      <path d="M653 51H678C746 51 732 84 803 84H1007H1078M1154 84H1210" stroke="#5FE9C0" stroke-opacity=".18" stroke-width="7" fill="none"/>
+      <path d="M653 51H678C746 51 732 84 803 84H1007" stroke="url(#lane0)" stroke-width="9" fill="none"/>
+      <circle cx="1007" cy="84" r="22" fill="#5FE9C0" opacity=".11"/>
+      <circle cx="1007" cy="84" r="12" fill="#5FE9C0"/>
+      <circle cx="1007" cy="84" r="6" fill="#F9FEFF"/>
+      <g transform="translate(628 51)" stroke="#5FE9C0">
+        <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#5FE9C0" fill-opacity=".10" stroke-opacity=".46" stroke-width="1.5"/>
+        <g fill="none" stroke-width="3.2" stroke-linecap="round"><circle cx="-10" cy="-9" r="3"/><circle cx="-10" cy="9" r="3"/><path d="M0 -9h13M0 9h13"/></g>
+      </g>
+    </g>
+    <g>
+      <path d="M641 121H678C746 121 732 132 803 132H891H1068M1144 132H1210" stroke="#68C1FF" stroke-opacity=".18" stroke-width="7" fill="none"/>
+      <path d="M641 121H678C746 121 732 132 803 132H891" stroke="url(#lane1)" stroke-width="9" fill="none"/>
+      <circle cx="891" cy="132" r="22" fill="#68C1FF" opacity=".11"/>
+      <circle cx="891" cy="132" r="12" fill="#68C1FF"/>
+      <circle cx="891" cy="132" r="6" fill="#F9FEFF"/>
+      <g transform="translate(616 121)" stroke="#68C1FF">
+        <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#68C1FF" fill-opacity=".10" stroke-opacity=".46" stroke-width="1.5"/>
+        <g fill="none" stroke-width="3.2" stroke-linecap="round"><path d="M-13-10l10 9-10 9M1 10h13"/></g>
+      </g>
+    </g>
+    <g>
+      <path d="M629 191H678C746 191 732 180 803 180H956H1058M1134 180H1210" stroke="#BAA0FF" stroke-opacity=".18" stroke-width="7" fill="none"/>
+      <path d="M629 191H678C746 191 732 180 803 180H956" stroke="url(#lane2)" stroke-width="9" fill="none"/>
+      <circle cx="956" cy="180" r="22" fill="#BAA0FF" opacity=".11"/>
+      <circle cx="956" cy="180" r="12" fill="#BAA0FF"/>
+      <circle cx="956" cy="180" r="6" fill="#F9FEFF"/>
+      <g transform="translate(604 191)" stroke="#BAA0FF">
+        <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#BAA0FF" fill-opacity=".10" stroke-opacity=".46" stroke-width="1.5"/>
+        <g fill="none" stroke-width="3.2" stroke-linecap="round"><path d="M-10 11H4Q12 11 12 3V-3Q12 -10 5 -10H-9M-3 -16l-7 6 7 6"/><circle cx="-12" cy="11" r="3"/></g>
+      </g>
+    </g>
+    <g>
+      <path d="M617 261H678C746 261 732 228 803 228H817H1048M1124 228H1210" stroke="#FFAE79" stroke-opacity=".18" stroke-width="7" fill="none"/>
+      <path d="M617 261H678C746 261 732 228 803 228H817" stroke="url(#lane3)" stroke-width="9" fill="none"/>
+      <circle cx="817" cy="228" r="22" fill="#FFAE79" opacity=".11"/>
+      <circle cx="817" cy="228" r="12" fill="#FFAE79"/>
+      <circle cx="817" cy="228" r="6" fill="#F9FEFF"/>
+      <g transform="translate(592 261)" stroke="#FFAE79">
+        <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#FFAE79" fill-opacity=".10" stroke-opacity=".46" stroke-width="1.5"/>
+        <g fill="none" stroke-width="3.2" stroke-linecap="round"><path d="M-15-10h11l4 5h15v16h-30z" stroke-linejoin="round"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

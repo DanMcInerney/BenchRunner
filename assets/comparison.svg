@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-labelledby="title desc">
+  <title id="title">First choice versus uniform probabilities on planted</title>
+  <desc id="desc">18 cases improved and 12 declined. The mean change was −2.22 percentage points. Its 95% confidence interval spans zero, from −11.11 to +6.67 points.</desc>
+  <defs>
+    <linearGradient id="interval">
+      <stop stop-color="#FFAE79"/><stop offset=".6250" stop-color="#DEE6FB"/><stop offset="1" stop-color="#5FE9C0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="296" rx="22" fill="#10172C"/>
+  <path d="M604 34V262" stroke="#303F5E" stroke-width="2"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F2F7FF">
+    <text x="47" y="55" font-weight="bold">30 paired cases</text>
+    <text x="653" y="55" font-weight="bold">Mean change</text>
+    <text x="1152" y="55" text-anchor="end" fill="#B2C2DD" font-size="22">95% interval</text>
+    <!-- First minus uninformed, ordered by numeric case ID. One unit is 144 px. -->
+    <path d="M48 106H555M48 178H555M48 214H555" stroke="#3B4D6B" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <path d="M48 178H555" stroke="#8192B0" stroke-width="2"/>
+    <path stroke="#5FE9C0" stroke-width="12" d="M72 178v-56 M106 178v-56 M123 178v-56 M140 178v-8 M157 178v-8 M208 178v-8 M225 178v-8 M242 178v-8 M259 178v-8 M276 178v-8 M293 178v-56 M310 178v-8 M361 178v-56 M378 178v-8 M412 178v-8 M463 178v-8 M480 178v-8 M548 178v-8"/>
+    <path stroke="#FFAE79" stroke-width="12" d="M55 178v40 M89 178v40 M174 178v40 M191 178v40 M327 178v40 M344 178v40 M395 178v40 M429 178v40 M446 178v40 M497 178v40 M514 178v40 M531 178v40"/>
+    <g font-size="23" font-weight="bold">
+      <text x="47" y="262" fill="#5FE9C0">18 wins</text>
+      <text x="555" y="262" fill="#FFAE79" text-anchor="end">12 losses</text>
+    </g>
+    <!-- Common scale of 18 px per percentage point, zero at x = 862. -->
+    <g text-anchor="middle">
+      <text x="822" y="124" fill="#FFAE79" font-weight="bold" font-size="36">−2.22 pts</text>
+      <path d="M653 178H1152" stroke="#3B4D6B" stroke-width="3"/>
+      <path d="M862 144V224" stroke="#B2C2DD" stroke-width="2" stroke-dasharray="5 5"/>
+      <rect x="662" y="174" width="320" height="8" fill="url(#interval)"/>
+      <path d="M662 162v32M982 162v32" stroke="#DCE7FC" stroke-linecap="round" stroke-width="4"/>
+      <circle cx="822" cy="178" r="13" fill="#FFAE79" stroke="#10172C" stroke-width="5"/>
+      <g font-size="23" fill="#DBE7FF">
+        <text x="662" y="262">−11.11</text>
+        <text x="862" y="262">0</text>
+        <text x="982" y="262">+6.67</text>
+      </g>
+    </g>
+  </g>
+</svg>

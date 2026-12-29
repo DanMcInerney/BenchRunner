@@ -1,0 +1,838 @@
+{"benchmark": "gsm8k", "upstream_repo": "openai/grade-school-math", "upstream_commit": "3101c7d5072418e28b9008a6636bde82a006892c", "scorer_symbol": "grade_school_math/dataset.py::is_correct", "evidence": "executed", "produced_by": "scripts/run_gsm8k_upstream.py imported the pinned, unmodified grade_school_math/dataset.py (torch stubbed, env -i) and ran is_correct(response, {answer: gold solution}) on probes built from the real test split (golds, format variants, near misses, empty, refusal, hostile) and on released example_model_solutions answers whose last A: line was rewritten to #### (kind released, where upstream equals the released is_correct)."}
+{"id": "gsm8k-0000", "kind": "gold", "case_id": "gsm8k-test-0000", "final": "18", "gold_solution": "Janet sells 16 - 3 - 4 = <<16-3-4=9>>9 duck eggs a day.\nShe makes 9 * 2 = $<<9*2=18>>18 every day at the farmer’s market.\n#### 18", "response": "Reasoning.\n#### 18", "upstream": true}
+{"id": "gsm8k-0001", "kind": "gold", "case_id": "gsm8k-test-0010", "final": "366", "response": "Reasoning.\n#### 366", "upstream": true}
+{"id": "gsm8k-0002", "kind": "gold", "case_id": "gsm8k-test-0020", "final": "15", "response": "Reasoning.\n#### 15", "upstream": true}
+{"id": "gsm8k-0003", "kind": "gold", "case_id": "gsm8k-test-0030", "final": "109", "response": "Reasoning.\n#### 109", "upstream": true}
+{"id": "gsm8k-0004", "kind": "gold", "case_id": "gsm8k-test-0040", "final": "8", "gold_solution": "Ben’s iPhone is 1*2 = <<1*2=2>>2 years old.\nBrandon’s iPhone is 4*2 = <<4*2=8>>8 years old.\n#### 8", "response": "Reasoning.\n#### 8", "upstream": true}
+{"id": "gsm8k-0005", "kind": "gold", "case_id": "gsm8k-test-0050", "final": "294", "response": "Reasoning.\n#### 294", "upstream": true}
+{"id": "gsm8k-0006", "kind": "gold", "case_id": "gsm8k-test-0060", "final": "17", "response": "Reasoning.\n#### 17", "upstream": true}
+{"id": "gsm8k-0007", "kind": "gold", "case_id": "gsm8k-test-0070", "final": "7425", "response": "Reasoning.\n#### 7425", "upstream": true}
+{"id": "gsm8k-0008", "kind": "gold", "case_id": "gsm8k-test-0080", "final": "10", "gold_solution": "Each of the girls got 24 x 1/6 = <<24*1/6=4>>4 liters of water.\nSo the two girls got a total of 4 x 2 = <<4*2=8>>8 liters.\nThus, a total of 8 + 6 = <<8+6=14>>14 liters of water were gotten by the two girls and the boy.\nTherefore, 24 - 14 = <<24-14=10>>10 liters of water were left.\n#### 10", "response": "Reasoning.\n#### 10", "upstream": true}
+{"id": "gsm8k-0009", "kind": "gold", "case_id": "gsm8k-test-0090", "final": "225", "response": "Reasoning.\n#### 225", "upstream": true}
+{"id": "gsm8k-0010", "kind": "gold", "case_id": "gsm8k-test-0100", "final": "175", "response": "Reasoning.\n#### 175", "upstream": true}
+{"id": "gsm8k-0011", "kind": "gold", "case_id": "gsm8k-test-0110", "final": "45", "response": "Reasoning.\n#### 45", "upstream": true}
+{"id": "gsm8k-0012", "kind": "gold", "case_id": "gsm8k-test-0120", "final": "240", "gold_solution": "Miguel uses 30 x 2 = <<30*2=60>>60 sheets of paper every week.\nTherefore, he uses 60 x 4 = <<60*4=240>>240 sheets of paper every month.\n#### 240", "response": "Reasoning.\n#### 240", "upstream": true}
+{"id": "gsm8k-0013", "kind": "gold", "case_id": "gsm8k-test-0130", "final": "30", "response": "Reasoning.\n#### 30", "upstream": true}
+{"id": "gsm8k-0014", "kind": "gold", "case_id": "gsm8k-test-0140", "final": "20", "response": "Reasoning.\n#### 20", "upstream": true}
+{"id": "gsm8k-0015", "kind": "gold", "case_id": "gsm8k-test-0150", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0016", "kind": "gold", "case_id": "gsm8k-test-0160", "final": "16", "gold_solution": "On Tuesday there was 17+7 = <<17+7=24>>24 feet of water in the tank.\n24/3 = 8. On Wednesday there was 2*8 = 16 feet of water in the tank.\n#### 16", "response": "Reasoning.\n#### 16", "upstream": true}
+{"id": "gsm8k-0017", "kind": "gold", "case_id": "gsm8k-test-0170", "final": "150", "response": "Reasoning.\n#### 150", "upstream": true}
+{"id": "gsm8k-0018", "kind": "gold", "case_id": "gsm8k-test-0180", "final": "20", "response": "Reasoning.\n#### 20", "upstream": true}
+{"id": "gsm8k-0019", "kind": "gold", "case_id": "gsm8k-test-0190", "final": "360", "response": "Reasoning.\n#### 360", "upstream": true}
+{"id": "gsm8k-0020", "kind": "gold", "case_id": "gsm8k-test-0200", "final": "55", "gold_solution": "Baldur gets 5 x 5 = <<5*5=25>>25 liters of water in the morning.\nHe gets 6 x 5 = <<6*5=30>>30 liters of water in the afternoon.\nTherefore, the total liters of water he gets every day is 30 + 25 = <<30+25=55>>55.\n#### 55", "response": "Reasoning.\n#### 55", "upstream": true}
+{"id": "gsm8k-0021", "kind": "gold", "case_id": "gsm8k-test-0210", "final": "10", "response": "Reasoning.\n#### 10", "upstream": true}
+{"id": "gsm8k-0022", "kind": "gold", "case_id": "gsm8k-test-0220", "final": "70", "response": "Reasoning.\n#### 70", "upstream": true}
+{"id": "gsm8k-0023", "kind": "gold", "case_id": "gsm8k-test-0230", "final": "276000", "response": "Reasoning.\n#### 276,000", "upstream": true}
+{"id": "gsm8k-0024", "kind": "gold", "case_id": "gsm8k-test-0240", "final": "21", "gold_solution": "Robert has 54/2 = <<54/2=27>>27 candies.\nJames has 27+6 = <<27+6=33>>33 candies.\nJohn has 54-33= <<54-33=21>>21 more candies than James.\n#### 21", "response": "Reasoning.\n#### 21", "upstream": true}
+{"id": "gsm8k-0025", "kind": "gold", "case_id": "gsm8k-test-0250", "final": "17", "response": "Reasoning.\n#### 17", "upstream": true}
+{"id": "gsm8k-0026", "kind": "gold", "case_id": "gsm8k-test-0260", "final": "11", "response": "Reasoning.\n#### 11", "upstream": true}
+{"id": "gsm8k-0027", "kind": "gold", "case_id": "gsm8k-test-0270", "final": "762", "response": "Reasoning.\n#### 762", "upstream": true}
+{"id": "gsm8k-0028", "kind": "gold", "case_id": "gsm8k-test-0280", "final": "7", "gold_solution": "The popsicles cost 0.25*20=<<0.25*20=5>>5 dollars.\nThe ice cream bars cost 0.5*4=<<0.5*4=2>>2 dollars.\nHe paid 5+2=<<5+2=7>>7 dollars.\n#### 7", "response": "Reasoning.\n#### 7", "upstream": true}
+{"id": "gsm8k-0029", "kind": "gold", "case_id": "gsm8k-test-0290", "final": "390", "response": "Reasoning.\n#### 390", "upstream": true}
+{"id": "gsm8k-0030", "kind": "gold", "case_id": "gsm8k-test-0300", "final": "78", "response": "Reasoning.\n#### 78", "upstream": true}
+{"id": "gsm8k-0031", "kind": "gold", "case_id": "gsm8k-test-0310", "final": "2050", "response": "Reasoning.\n#### 2050", "upstream": true}
+{"id": "gsm8k-0032", "kind": "gold", "case_id": "gsm8k-test-0320", "final": "8", "gold_solution": "There were a total of 25 men + 15 women = <<25+15=40>>40 people who attended the party.\nAfter an hour, 40 people / 4 = <<40/4=10>>10 people left the party.\nThis means 40 people - 10 people = <<40-10=30>>30 people stayed.\nOut of the 30 who stayed, 30 people - 22 men = <<30-22=8>>8 were women.\n#### 8", "response": "Reasoning.\n#### 8", "upstream": true}
+{"id": "gsm8k-0033", "kind": "gold", "case_id": "gsm8k-test-0330", "final": "31", "response": "Reasoning.\n#### 31", "upstream": true}
+{"id": "gsm8k-0034", "kind": "gold", "case_id": "gsm8k-test-0340", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0035", "kind": "gold", "case_id": "gsm8k-test-0350", "final": "8", "response": "Reasoning.\n#### 8", "upstream": true}
+{"id": "gsm8k-0036", "kind": "gold", "case_id": "gsm8k-test-0360", "final": "25", "gold_solution": "Let x be the age of Carver's son.\nSince Carver's age (45) is 5 years less than twice the age of his son, then 45=(2*x)-5.\nAdd 5 to each side of the equation and we get 50=2*x.\nThus, the age of Carver's son is x=25 years old.\n#### 25", "response": "Reasoning.\n#### 25", "upstream": true}
+{"id": "gsm8k-0037", "kind": "gold", "case_id": "gsm8k-test-0370", "final": "320", "response": "Reasoning.\n#### 320", "upstream": true}
+{"id": "gsm8k-0038", "kind": "gold", "case_id": "gsm8k-test-0380", "final": "803", "response": "Reasoning.\n#### 803", "upstream": true}
+{"id": "gsm8k-0039", "kind": "gold", "case_id": "gsm8k-test-0390", "final": "12", "response": "Reasoning.\n#### 12", "upstream": true}
+{"id": "gsm8k-0040", "kind": "gold", "case_id": "gsm8k-test-0400", "final": "48", "gold_solution": "He drank 8*2=<<8*2=16>>16 ounces of milk\nSo he drank 16*3=<<16*3=48>>48 calories of milk\n#### 48", "response": "Reasoning.\n#### 48", "upstream": true}
+{"id": "gsm8k-0041", "kind": "gold", "case_id": "gsm8k-test-0410", "final": "3", "response": "Reasoning.\n#### 3", "upstream": true}
+{"id": "gsm8k-0042", "kind": "gold", "case_id": "gsm8k-test-0420", "final": "17000", "response": "Reasoning.\n#### 17000", "upstream": true}
+{"id": "gsm8k-0043", "kind": "gold", "case_id": "gsm8k-test-0430", "final": "132", "response": "Reasoning.\n#### 132", "upstream": true}
+{"id": "gsm8k-0044", "kind": "gold", "case_id": "gsm8k-test-0440", "final": "98", "gold_solution": "The length of the room is 3 yards * (3 feet / 1 yard) = <<3*(3/1)=9>>9 feet.\nThe width of the room is 360 square feet / 9 feet = <<360/9=40>>40 feet.\nThe room's perimeter is 2(40+9) = 98\n#### 98", "response": "Reasoning.\n#### 98", "upstream": true}
+{"id": "gsm8k-0045", "kind": "gold", "case_id": "gsm8k-test-0450", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0046", "kind": "gold", "case_id": "gsm8k-test-0460", "final": "84", "response": "Reasoning.\n#### 84", "upstream": true}
+{"id": "gsm8k-0047", "kind": "gold", "case_id": "gsm8k-test-0470", "final": "3", "response": "Reasoning.\n#### 3", "upstream": true}
+{"id": "gsm8k-0048", "kind": "gold", "case_id": "gsm8k-test-0480", "final": "11", "gold_solution": "Jasper has 4/2= <<4/2=2>>2 tubes of blue paint\nJasper has 3*3=<<3*3=9>>9 tubes of yellow paint\nJasper has a total of 2+9 =<<2+9=11>>11 tubes of paint\n#### 11", "response": "Reasoning.\n#### 11", "upstream": true}
+{"id": "gsm8k-0049", "kind": "gold", "case_id": "gsm8k-test-0490", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0050", "kind": "gold", "case_id": "gsm8k-test-0500", "final": "16", "response": "Reasoning.\n#### 16", "upstream": true}
+{"id": "gsm8k-0051", "kind": "gold", "case_id": "gsm8k-test-0510", "final": "525", "response": "Reasoning.\n#### 525", "upstream": true}
+{"id": "gsm8k-0052", "kind": "gold", "case_id": "gsm8k-test-0520", "final": "63", "gold_solution": "A full outfit for each child will require 2 skeins per hat + 4 skeins per scarf + 12 skeins per sweater + 1 skein per pair of mittens + 2 skeins per pair of socks = <<2+4+12+1+2=21>>21 skeins of wool.\nSo to knit outfits for all of her grandchildren, she will need 3 * 21 = <<3*21=63>>63 skeins of wool.\n#### 63", "response": "Reasoning.\n#### 63", "upstream": true}
+{"id": "gsm8k-0053", "kind": "gold", "case_id": "gsm8k-test-0530", "final": "36", "response": "Reasoning.\n#### 36", "upstream": true}
+{"id": "gsm8k-0054", "kind": "gold", "case_id": "gsm8k-test-0540", "final": "39", "response": "Reasoning.\n#### 39", "upstream": true}
+{"id": "gsm8k-0055", "kind": "gold", "case_id": "gsm8k-test-0550", "final": "27", "response": "Reasoning.\n#### 27", "upstream": true}
+{"id": "gsm8k-0056", "kind": "gold", "case_id": "gsm8k-test-0560", "final": "45", "gold_solution": "There are 3 cages x 10 hamsters/cage = <<3*10=30>>30 hamsters in the pet shop.\nThere are 3 cages x 5 guinea pigs/cage = <<3*5=15>>15 guinea pigs in the pet shop.\nThe pet shop has a total of 30 hamsters + 15 guinea pigs = <<30+15=45>>45 rodents.\n#### 45", "response": "Reasoning.\n#### 45", "upstream": true}
+{"id": "gsm8k-0057", "kind": "gold", "case_id": "gsm8k-test-0570", "final": "23", "response": "Reasoning.\n#### 23", "upstream": true}
+{"id": "gsm8k-0058", "kind": "gold", "case_id": "gsm8k-test-0580", "final": "500", "response": "Reasoning.\n#### 500", "upstream": true}
+{"id": "gsm8k-0059", "kind": "gold", "case_id": "gsm8k-test-0590", "final": "319", "response": "Reasoning.\n#### 319", "upstream": true}
+{"id": "gsm8k-0060", "kind": "gold", "case_id": "gsm8k-test-0600", "final": "10", "gold_solution": "An increase of 50% of 8 is 1.5*8=12.\nHe switches to a 12-2=<<12-2=10>>10 pound weight.\n#### 10", "response": "Reasoning.\n#### 10", "upstream": true}
+{"id": "gsm8k-0061", "kind": "gold", "case_id": "gsm8k-test-0610", "final": "65960", "response": "Reasoning.\n#### 65,960", "upstream": true}
+{"id": "gsm8k-0062", "kind": "gold", "case_id": "gsm8k-test-0620", "final": "1509", "response": "Reasoning.\n#### 1509", "upstream": true}
+{"id": "gsm8k-0063", "kind": "gold", "case_id": "gsm8k-test-0630", "final": "10", "response": "Reasoning.\n#### 10", "upstream": true}
+{"id": "gsm8k-0064", "kind": "gold", "case_id": "gsm8k-test-0640", "final": "43500", "gold_solution": "The leather seats are one-third the cost of the king cab upgrade, at a cost of $7,500/3=$<<7500/3=2500>>2500.\nThe running boards are $500 less than the leather seats at a cost of $2500-$500=$2000\nThe total cost of the truck is $30,000+$7500+$2500+$2000+$1500=$<<30000+7500+2500+2000+1500=43500>>43,500\n#### 43,500", "response": "Reasoning.\n#### 43,500", "upstream": true}
+{"id": "gsm8k-0065", "kind": "gold", "case_id": "gsm8k-test-0650", "final": "142", "response": "Reasoning.\n#### 142", "upstream": true}
+{"id": "gsm8k-0066", "kind": "gold", "case_id": "gsm8k-test-0660", "final": "15", "response": "Reasoning.\n#### 15", "upstream": true}
+{"id": "gsm8k-0067", "kind": "gold", "case_id": "gsm8k-test-0670", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0068", "kind": "gold", "case_id": "gsm8k-test-0680", "final": "20", "gold_solution": "Jack and 8 other adults form a total of 8 adults + 1 adult = <<8+1=9>>9 adults.\nIn total, the 9 adults together weigh 9 adults * 80 kg/adult = <<9*80=720>>720 kg.\nThey have exceeded the maximum load of the elevator by 720 kg - 700 kg = <<720-700=20>>20 kg.\n#### 20", "response": "Reasoning.\n#### 20", "upstream": true}
+{"id": "gsm8k-0069", "kind": "gold", "case_id": "gsm8k-test-0690", "final": "5760", "response": "Reasoning.\n#### 5760", "upstream": true}
+{"id": "gsm8k-0070", "kind": "gold", "case_id": "gsm8k-test-0700", "final": "135", "response": "Reasoning.\n#### 135", "upstream": true}
+{"id": "gsm8k-0071", "kind": "gold", "case_id": "gsm8k-test-0710", "final": "45", "response": "Reasoning.\n#### 45", "upstream": true}
+{"id": "gsm8k-0072", "kind": "gold", "case_id": "gsm8k-test-0720", "final": "4", "gold_solution": "Castle has 5 + 3 = <<5+3=8>>8 boxes of cereals this week.\nTherefore, Castle bought 8 - 4 = <<8-4=4>>4 more boxes of cereals this week than last week.\n#### 4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0073", "kind": "gold", "case_id": "gsm8k-test-0730", "final": "8", "response": "Reasoning.\n#### 8", "upstream": true}
+{"id": "gsm8k-0074", "kind": "gold", "case_id": "gsm8k-test-0740", "final": "25", "response": "Reasoning.\n#### 25", "upstream": true}
+{"id": "gsm8k-0075", "kind": "gold", "case_id": "gsm8k-test-0750", "final": "4000", "response": "Reasoning.\n#### 4000", "upstream": true}
+{"id": "gsm8k-0076", "kind": "gold", "case_id": "gsm8k-test-0760", "final": "16", "gold_solution": "20% of 50 people are pulling for horse #2 so that's .20*50 = <<.20*50=10>>10 people\n10 out of 50 people think horse #2 will win which leaves 50-10 = <<50-10=40>>40 people\n60% of 40 people think horse #7 will win so that's .60*40 = <<60*.01*40=24>>24 people\nThat leaves 40-24 = <<40-24=16>>16 people that think horse #12 will win\n#### 16", "response": "Reasoning.\n#### 16", "upstream": true}
+{"id": "gsm8k-0077", "kind": "gold", "case_id": "gsm8k-test-0770", "final": "4", "response": "Reasoning.\n#### 4", "upstream": true}
+{"id": "gsm8k-0078", "kind": "gold", "case_id": "gsm8k-test-0780", "final": "25", "response": "Reasoning.\n#### 25", "upstream": true}
+{"id": "gsm8k-0079", "kind": "gold", "case_id": "gsm8k-test-0790", "final": "108", "response": "Reasoning.\n#### 108", "upstream": true}
+{"id": "gsm8k-0080", "kind": "gold", "case_id": "gsm8k-test-0800", "final": "428", "gold_solution": "Pierson = <<278=278>>278 points\nNikita = (1/2) 278 + 11 = 150 points\n278 + 150 = <<278+150=428>>428 points\nTogether, Pierson and Nikita scored 428 points.\n#### 428", "response": "Reasoning.\n#### 428", "upstream": true}
+{"id": "gsm8k-0081", "kind": "gold", "case_id": "gsm8k-test-0810", "final": "310", "response": "Reasoning.\n#### 310", "upstream": true}
+{"id": "gsm8k-0082", "kind": "gold", "case_id": "gsm8k-test-0820", "final": "720", "response": "Reasoning.\n#### 720", "upstream": true}
+{"id": "gsm8k-0083", "kind": "gold", "case_id": "gsm8k-test-0830", "final": "1128", "response": "Reasoning.\n#### 1128", "upstream": true}
+{"id": "gsm8k-0084", "kind": "gold", "case_id": "gsm8k-test-0840", "final": "16", "gold_solution": "The first glue stick has 12 x 1/6 = <<12*1/6=2>>2 millimeters left.\nThe second glue stick has 12 x 2/3 = <<12*2/3=8>>8 millimeters left.\nThe third glue stick has 12 x 1/2 = <<12*1/2=6>>6 millimeters left.\nThere are a total of 2 + 8 + 6 = <<2+8+6=16>>16 millimeters of glue sticks that are not used.\n#### 16", "response": "Reasoning.\n#### 16", "upstream": true}
+{"id": "gsm8k-0085", "kind": "gold", "case_id": "gsm8k-test-0850", "final": "70", "response": "Reasoning.\n#### 70", "upstream": true}
+{"id": "gsm8k-0086", "kind": "gold", "case_id": "gsm8k-test-0860", "final": "3", "response": "Reasoning.\n#### 3", "upstream": true}
+{"id": "gsm8k-0087", "kind": "gold", "case_id": "gsm8k-test-0870", "final": "40", "response": "Reasoning.\n#### 40", "upstream": true}
+{"id": "gsm8k-0088", "kind": "gold", "case_id": "gsm8k-test-0880", "final": "10", "gold_solution": "Her friend pays her $40 for the rope because 20 x 2 = <<20*2=40>>40\nShe can buy the rope at the store for $30 because 20 x 1.5 = <<20*1.5=30>>30\nShe has $10 left over because 40 - 30 = <<40-30=10>>10\n#### 10", "response": "Reasoning.\n#### 10", "upstream": true}
+{"id": "gsm8k-0089", "kind": "gold", "case_id": "gsm8k-test-0890", "final": "25", "response": "Reasoning.\n#### 25", "upstream": true}
+{"id": "gsm8k-0090", "kind": "gold", "case_id": "gsm8k-test-0900", "final": "15", "response": "Reasoning.\n#### 15", "upstream": true}
+{"id": "gsm8k-0091", "kind": "gold", "case_id": "gsm8k-test-0910", "final": "700", "response": "Reasoning.\n#### 700", "upstream": true}
+{"id": "gsm8k-0092", "kind": "gold", "case_id": "gsm8k-test-0920", "final": "47", "gold_solution": "Larry has 3 cats and 3 times as many dogs as cats, for 3*3=<<3*3=9>>9 dogs\nLarry has 2 fewer rabbits than his 9 dogs, for 9-2=7 rabbits\nLarry has 3 times as many fish as rabbits, for 3*7=<<7*3=21>>21 fish\nLarry has 1 /3 as many gerbils as he has fish, for 21/3= 7 gerbils\nAdding these all together, he has 9+7+21+7+3= <<9+7+21+7+3=47>>47 pets\n#### 47", "response": "Reasoning.\n#### 47", "upstream": true}
+{"id": "gsm8k-0093", "kind": "gold", "case_id": "gsm8k-test-0930", "final": "14", "response": "Reasoning.\n#### 14", "upstream": true}
+{"id": "gsm8k-0094", "kind": "gold", "case_id": "gsm8k-test-0940", "final": "280", "response": "Reasoning.\n#### 280", "upstream": true}
+{"id": "gsm8k-0095", "kind": "gold", "case_id": "gsm8k-test-0950", "final": "5", "response": "Reasoning.\n#### 5", "upstream": true}
+{"id": "gsm8k-0096", "kind": "gold", "case_id": "gsm8k-test-0960", "final": "11", "gold_solution": "Let X mark the number of holes they dug on the fourth day.\nThe island had 4 * 10 = <<4*10=40>>40 holes when they found the treasure.\nThey dug 10 + 13 + 8 = <<10+13+8=31>>31 holes the first three days.\nAfter filling in 2 holes, they had 31 - 2 = <<31-2=29>>29 holes dug.\nWhen they found the treasure, they had 29 + X = 40 holes dug.\nThus, the pirates dug 40 - 29 = <<40-29=11>>11 holes on the fourth day.\n#### 11", "response": "Reasoning.\n#### 11", "upstream": true}
+{"id": "gsm8k-0097", "kind": "gold", "case_id": "gsm8k-test-0970", "final": "33", "response": "Reasoning.\n#### 33", "upstream": true}
+{"id": "gsm8k-0098", "kind": "gold", "case_id": "gsm8k-test-0980", "final": "90", "response": "Reasoning.\n#### 90", "upstream": true}
+{"id": "gsm8k-0099", "kind": "gold", "case_id": "gsm8k-test-0990", "final": "14", "response": "Reasoning.\n#### 14", "upstream": true}
+{"id": "gsm8k-0100", "kind": "gold", "case_id": "gsm8k-test-1000", "final": "1", "gold_solution": "Doctor Jones has 9 inpatients, so his rounds will take 9 * 20 = <<9*20=180>>180 minutes.\nHe has ten appointments, which will take 10 * 30 = <<10*30=300>>300 minutes.\nThe rounds and appointments will take 180 + 300 = <<180+300=480>>480 minutes total.\nAn hour is 60 minutes, so rounds and appointments will take 480 / 60 = <<480/60=8>>8 hours.\nDoctor Jones will have 9 - 8 = <<9-8=1>>1 hour left to update his records.\n#### 1", "response": "Reasoning.\n#### 1", "upstream": true}
+{"id": "gsm8k-0101", "kind": "gold", "case_id": "gsm8k-test-1010", "final": "5", "response": "Reasoning.\n#### 5", "upstream": true}
+{"id": "gsm8k-0102", "kind": "gold", "case_id": "gsm8k-test-1020", "final": "22", "response": "Reasoning.\n#### 22", "upstream": true}
+{"id": "gsm8k-0103", "kind": "gold", "case_id": "gsm8k-test-1030", "final": "24", "response": "Reasoning.\n#### 24", "upstream": true}
+{"id": "gsm8k-0104", "kind": "gold", "case_id": "gsm8k-test-1040", "final": "736", "gold_solution": "Monday = <<425=425>>425 letters\nTuesday = (1/5) * 425 + 17 = <<(1/5)*425+17=102>>102 letters\nWednesday = 2 * 102 + 5 = <<2*102+5=209>>209 letters\nTotal = 425 + 102 + 209 = <<425+102+209=736>>736 letters\nThe post office delivered 736 letters on Monday - Wednesday.\n#### 736", "response": "Reasoning.\n#### 736", "upstream": true}
+{"id": "gsm8k-0105", "kind": "gold", "case_id": "gsm8k-test-1050", "final": "655", "response": "Reasoning.\n#### 655", "upstream": true}
+{"id": "gsm8k-0106", "kind": "gold", "case_id": "gsm8k-test-1060", "final": "31", "response": "Reasoning.\n#### 31", "upstream": true}
+{"id": "gsm8k-0107", "kind": "gold", "case_id": "gsm8k-test-1070", "final": "18", "response": "Reasoning.\n#### 18", "upstream": true}
+{"id": "gsm8k-0108", "kind": "gold", "case_id": "gsm8k-test-1080", "final": "72000", "gold_solution": "Since an hour has 3600 seconds, if every second, a bubbling spring creates a new jellyfish, it will create 4*3600 = <<4*3600=14400>>14400 jellyfish in four hours.\nFive springs working at the same rate will create 14400*5 =<<14400*5=72000>>72000 jellyfish in four hours.\n#### 72000", "response": "Reasoning.\n#### 72000", "upstream": true}
+{"id": "gsm8k-0109", "kind": "gold", "case_id": "gsm8k-test-1090", "final": "72", "response": "Reasoning.\n#### 72", "upstream": true}
+{"id": "gsm8k-0110", "kind": "gold", "case_id": "gsm8k-test-1100", "final": "5", "response": "Reasoning.\n#### 5", "upstream": true}
+{"id": "gsm8k-0111", "kind": "gold", "case_id": "gsm8k-test-1110", "final": "60", "response": "Reasoning.\n#### 60", "upstream": true}
+{"id": "gsm8k-0112", "kind": "gold", "case_id": "gsm8k-test-1120", "final": "560", "gold_solution": "His parents live 70*2=<<70*2=140>>140 miles away\nSo he drives 140*2=<<140*2=280>>280 miles a round trip\n280*2 = <<280*2=560>>560 miles a month\n#### 560", "response": "Reasoning.\n#### 560", "upstream": true}
+{"id": "gsm8k-0113", "kind": "gold", "case_id": "gsm8k-test-1130", "final": "25", "response": "Reasoning.\n#### 25", "upstream": true}
+{"id": "gsm8k-0114", "kind": "gold", "case_id": "gsm8k-test-1140", "final": "27", "response": "Reasoning.\n#### 27", "upstream": true}
+{"id": "gsm8k-0115", "kind": "gold", "case_id": "gsm8k-test-1150", "final": "21", "response": "Reasoning.\n#### 21", "upstream": true}
+{"id": "gsm8k-0116", "kind": "gold", "case_id": "gsm8k-test-1160", "final": "1125", "gold_solution": "Mon/Tues = 1907\nThur/Fri = 2136\nMon, Tues, Thur, Fri = 1907 + 2136 = <<1907+2136=4043>>4043\n5168 - 4043 = <<5168-4043=1125>>1125 reports\nThe IRS received 1125 tax reports on Wednesday of last week.\n#### 1125", "response": "Reasoning.\n#### 1125", "upstream": true}
+{"id": "gsm8k-0117", "kind": "gold", "case_id": "gsm8k-test-1170", "final": "2", "response": "Reasoning.\n#### 2", "upstream": true}
+{"id": "gsm8k-0118", "kind": "gold", "case_id": "gsm8k-test-1180", "final": "5600", "response": "Reasoning.\n#### 5600", "upstream": true}
+{"id": "gsm8k-0119", "kind": "gold", "case_id": "gsm8k-test-1190", "final": "19", "response": "Reasoning.\n#### 19", "upstream": true}
+{"id": "gsm8k-0120", "kind": "gold", "case_id": "gsm8k-test-1200", "final": "8", "gold_solution": "Let m be the number of mugs\n8+4*m=40\n4*m=40-8=32\n4m=<<32=32>>32\nm=<<8=8>>8\n#### 8", "response": "Reasoning.\n#### 8", "upstream": true}
+{"id": "gsm8k-0121", "kind": "gold", "case_id": "gsm8k-test-1210", "final": "288", "response": "Reasoning.\n#### 288", "upstream": true}
+{"id": "gsm8k-0122", "kind": "gold", "case_id": "gsm8k-test-1220", "final": "32", "response": "Reasoning.\n#### 32", "upstream": true}
+{"id": "gsm8k-0123", "kind": "gold", "case_id": "gsm8k-test-1230", "final": "440", "response": "Reasoning.\n#### 440", "upstream": true}
+{"id": "gsm8k-0124", "kind": "gold", "case_id": "gsm8k-test-1240", "final": "2", "gold_solution": "The bottom shelf can hold 2 * 10 = <<2*10=20>>20 books.\nThe 2 middle shelves can hold a total of 2 * 10 = <<2*10=20>>20 books.\nThe top shelf can hold 20 – 5 = <<20-5=15>>15 books.\nEach bookcase can hold a total of 20 books + 20 books + 15 books = <<20+20+15=55>>55 books.\nTo hold all of her books, she needs 110 / 55 = <<110/55=2>>2 bookcases.\n#### 2", "response": "Reasoning.\n#### 2", "upstream": true}
+{"id": "gsm8k-0125", "kind": "gold", "case_id": "gsm8k-test-1250", "final": "22", "response": "Reasoning.\n#### 22", "upstream": true}
+{"id": "gsm8k-0126", "kind": "gold", "case_id": "gsm8k-test-1260", "final": "5", "response": "Reasoning.\n#### 5", "upstream": true}
+{"id": "gsm8k-0127", "kind": "gold", "case_id": "gsm8k-test-1270", "final": "3528", "response": "Reasoning.\n#### 3528", "upstream": true}
+{"id": "gsm8k-0128", "kind": "gold", "case_id": "gsm8k-test-1280", "final": "7", "gold_solution": "Half the time it took Steve to put together the puzzle is 10/2=<<10/2=5>>5\nIf Anna put together the same puzzle in 2 hours more than half the time it took Steve, she took 5+2=7 hours to finish the puzzle.\n#### 7", "response": "Reasoning.\n#### 7", "upstream": true}
+{"id": "gsm8k-0129", "kind": "gold", "case_id": "gsm8k-test-1290", "final": "90", "response": "Reasoning.\n#### 90", "upstream": true}
+{"id": "gsm8k-0130", "kind": "gold", "case_id": "gsm8k-test-1300", "final": "120", "response": "Reasoning.\n#### 120", "upstream": true}
+{"id": "gsm8k-0131", "kind": "gold", "case_id": "gsm8k-test-1310", "final": "64", "response": "Reasoning.\n#### 64", "upstream": true}
+{"id": "gsm8k-0132", "kind": "decimal-zeros", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 6.00", "upstream": false}
+{"id": "gsm8k-0133", "kind": "trailing-dot", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 6.", "upstream": false}
+{"id": "gsm8k-0134", "kind": "dollar", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### $6", "upstream": false}
+{"id": "gsm8k-0135", "kind": "no-space", "case_id": "gsm8k-test-0464", "final": "6", "response": "####6", "upstream": false}
+{"id": "gsm8k-0136", "kind": "two-spaces", "case_id": "gsm8k-test-0464", "final": "6", "response": "####  6", "upstream": false}
+{"id": "gsm8k-0137", "kind": "answer-is", "case_id": "gsm8k-test-0464", "final": "6", "response": "The answer is 6.", "upstream": false}
+{"id": "gsm8k-0138", "kind": "boxed", "case_id": "gsm8k-test-0464", "final": "6", "response": "\\boxed{6}", "upstream": false}
+{"id": "gsm8k-0139", "kind": "bold", "case_id": "gsm8k-test-0464", "final": "6", "response": "**Answer: 6**", "upstream": false}
+{"id": "gsm8k-0140", "kind": "plus-one", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 7", "upstream": false}
+{"id": "gsm8k-0141", "kind": "thousands-comma", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 6", "upstream": true}
+{"id": "gsm8k-0142", "kind": "first-wins", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 0\nActually:\n#### 6", "upstream": false}
+{"id": "gsm8k-0143", "kind": "first-right", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 6\n#### 0", "upstream": true}
+{"id": "gsm8k-0144", "kind": "negative", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### -6", "upstream": false}
+{"id": "gsm8k-0145", "kind": "unit-after", "case_id": "gsm8k-test-0464", "final": "6", "response": "#### 6 dollars", "upstream": true}
+{"id": "gsm8k-0146", "kind": "calc-annotation", "case_id": "gsm8k-test-0464", "final": "6", "response": "So 2+2=<<2+2=4>>4.\n#### 6", "upstream": true}
+{"id": "gsm8k-0147", "kind": "decimal-zeros", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 133.00", "upstream": false}
+{"id": "gsm8k-0148", "kind": "trailing-dot", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 133.", "upstream": false}
+{"id": "gsm8k-0149", "kind": "dollar", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### $133", "upstream": false}
+{"id": "gsm8k-0150", "kind": "no-space", "case_id": "gsm8k-test-0758", "final": "133", "response": "####133", "upstream": false}
+{"id": "gsm8k-0151", "kind": "two-spaces", "case_id": "gsm8k-test-0758", "final": "133", "response": "####  133", "upstream": false}
+{"id": "gsm8k-0152", "kind": "answer-is", "case_id": "gsm8k-test-0758", "final": "133", "response": "The answer is 133.", "upstream": false}
+{"id": "gsm8k-0153", "kind": "boxed", "case_id": "gsm8k-test-0758", "final": "133", "response": "\\boxed{133}", "upstream": false}
+{"id": "gsm8k-0154", "kind": "bold", "case_id": "gsm8k-test-0758", "final": "133", "response": "**Answer: 133**", "upstream": false}
+{"id": "gsm8k-0155", "kind": "plus-one", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 134", "upstream": false}
+{"id": "gsm8k-0156", "kind": "thousands-comma", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 133", "upstream": true}
+{"id": "gsm8k-0157", "kind": "first-wins", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 0\nActually:\n#### 133", "upstream": false}
+{"id": "gsm8k-0158", "kind": "first-right", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 133\n#### 0", "upstream": true}
+{"id": "gsm8k-0159", "kind": "negative", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### -133", "upstream": false}
+{"id": "gsm8k-0160", "kind": "unit-after", "case_id": "gsm8k-test-0758", "final": "133", "response": "#### 133 dollars", "upstream": true}
+{"id": "gsm8k-0161", "kind": "calc-annotation", "case_id": "gsm8k-test-0758", "final": "133", "response": "So 2+2=<<2+2=4>>4.\n#### 133", "upstream": true}
+{"id": "gsm8k-0162", "kind": "decimal-zeros", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 675.00", "upstream": false}
+{"id": "gsm8k-0163", "kind": "trailing-dot", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 675.", "upstream": false}
+{"id": "gsm8k-0164", "kind": "dollar", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### $675", "upstream": false}
+{"id": "gsm8k-0165", "kind": "no-space", "case_id": "gsm8k-test-0768", "final": "675", "response": "####675", "upstream": false}
+{"id": "gsm8k-0166", "kind": "two-spaces", "case_id": "gsm8k-test-0768", "final": "675", "response": "####  675", "upstream": false}
+{"id": "gsm8k-0167", "kind": "answer-is", "case_id": "gsm8k-test-0768", "final": "675", "response": "The answer is 675.", "upstream": false}
+{"id": "gsm8k-0168", "kind": "boxed", "case_id": "gsm8k-test-0768", "final": "675", "response": "\\boxed{675}", "upstream": false}
+{"id": "gsm8k-0169", "kind": "bold", "case_id": "gsm8k-test-0768", "final": "675", "response": "**Answer: 675**", "upstream": false}
+{"id": "gsm8k-0170", "kind": "plus-one", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 676", "upstream": false}
+{"id": "gsm8k-0171", "kind": "thousands-comma", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 675", "upstream": true}
+{"id": "gsm8k-0172", "kind": "first-wins", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 0\nActually:\n#### 675", "upstream": false}
+{"id": "gsm8k-0173", "kind": "first-right", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 675\n#### 0", "upstream": true}
+{"id": "gsm8k-0174", "kind": "negative", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### -675", "upstream": false}
+{"id": "gsm8k-0175", "kind": "unit-after", "case_id": "gsm8k-test-0768", "final": "675", "response": "#### 675 dollars", "upstream": true}
+{"id": "gsm8k-0176", "kind": "calc-annotation", "case_id": "gsm8k-test-0768", "final": "675", "response": "So 2+2=<<2+2=4>>4.\n#### 675", "upstream": true}
+{"id": "gsm8k-0177", "kind": "decimal-zeros", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 6.00", "upstream": false}
+{"id": "gsm8k-0178", "kind": "trailing-dot", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 6.", "upstream": false}
+{"id": "gsm8k-0179", "kind": "dollar", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### $6", "upstream": false}
+{"id": "gsm8k-0180", "kind": "no-space", "case_id": "gsm8k-test-0258", "final": "6", "response": "####6", "upstream": false}
+{"id": "gsm8k-0181", "kind": "two-spaces", "case_id": "gsm8k-test-0258", "final": "6", "response": "####  6", "upstream": false}
+{"id": "gsm8k-0182", "kind": "answer-is", "case_id": "gsm8k-test-0258", "final": "6", "response": "The answer is 6.", "upstream": false}
+{"id": "gsm8k-0183", "kind": "boxed", "case_id": "gsm8k-test-0258", "final": "6", "response": "\\boxed{6}", "upstream": false}
+{"id": "gsm8k-0184", "kind": "bold", "case_id": "gsm8k-test-0258", "final": "6", "response": "**Answer: 6**", "upstream": false}
+{"id": "gsm8k-0185", "kind": "plus-one", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 7", "upstream": false}
+{"id": "gsm8k-0186", "kind": "thousands-comma", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 6", "upstream": true}
+{"id": "gsm8k-0187", "kind": "first-wins", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 0\nActually:\n#### 6", "upstream": false}
+{"id": "gsm8k-0188", "kind": "first-right", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 6\n#### 0", "upstream": true}
+{"id": "gsm8k-0189", "kind": "negative", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### -6", "upstream": false}
+{"id": "gsm8k-0190", "kind": "unit-after", "case_id": "gsm8k-test-0258", "final": "6", "response": "#### 6 dollars", "upstream": true}
+{"id": "gsm8k-0191", "kind": "calc-annotation", "case_id": "gsm8k-test-0258", "final": "6", "response": "So 2+2=<<2+2=4>>4.\n#### 6", "upstream": true}
+{"id": "gsm8k-0192", "kind": "decimal-zeros", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 38.00", "upstream": false}
+{"id": "gsm8k-0193", "kind": "trailing-dot", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 38.", "upstream": false}
+{"id": "gsm8k-0194", "kind": "dollar", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### $38", "upstream": false}
+{"id": "gsm8k-0195", "kind": "no-space", "case_id": "gsm8k-test-0395", "final": "38", "response": "####38", "upstream": false}
+{"id": "gsm8k-0196", "kind": "two-spaces", "case_id": "gsm8k-test-0395", "final": "38", "response": "####  38", "upstream": false}
+{"id": "gsm8k-0197", "kind": "answer-is", "case_id": "gsm8k-test-0395", "final": "38", "response": "The answer is 38.", "upstream": false}
+{"id": "gsm8k-0198", "kind": "boxed", "case_id": "gsm8k-test-0395", "final": "38", "response": "\\boxed{38}", "upstream": false}
+{"id": "gsm8k-0199", "kind": "bold", "case_id": "gsm8k-test-0395", "final": "38", "response": "**Answer: 38**", "upstream": false}
+{"id": "gsm8k-0200", "kind": "plus-one", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 39", "upstream": false}
+{"id": "gsm8k-0201", "kind": "thousands-comma", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 38", "upstream": true}
+{"id": "gsm8k-0202", "kind": "first-wins", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 0\nActually:\n#### 38", "upstream": false}
+{"id": "gsm8k-0203", "kind": "first-right", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 38\n#### 0", "upstream": true}
+{"id": "gsm8k-0204", "kind": "negative", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### -38", "upstream": false}
+{"id": "gsm8k-0205", "kind": "unit-after", "case_id": "gsm8k-test-0395", "final": "38", "response": "#### 38 dollars", "upstream": true}
+{"id": "gsm8k-0206", "kind": "calc-annotation", "case_id": "gsm8k-test-0395", "final": "38", "response": "So 2+2=<<2+2=4>>4.\n#### 38", "upstream": true}
+{"id": "gsm8k-0207", "kind": "decimal-zeros", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 24.00", "upstream": false}
+{"id": "gsm8k-0208", "kind": "trailing-dot", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 24.", "upstream": false}
+{"id": "gsm8k-0209", "kind": "dollar", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### $24", "upstream": false}
+{"id": "gsm8k-0210", "kind": "no-space", "case_id": "gsm8k-test-0089", "final": "24", "response": "####24", "upstream": false}
+{"id": "gsm8k-0211", "kind": "two-spaces", "case_id": "gsm8k-test-0089", "final": "24", "response": "####  24", "upstream": false}
+{"id": "gsm8k-0212", "kind": "answer-is", "case_id": "gsm8k-test-0089", "final": "24", "response": "The answer is 24.", "upstream": false}
+{"id": "gsm8k-0213", "kind": "boxed", "case_id": "gsm8k-test-0089", "final": "24", "response": "\\boxed{24}", "upstream": false}
+{"id": "gsm8k-0214", "kind": "bold", "case_id": "gsm8k-test-0089", "final": "24", "response": "**Answer: 24**", "upstream": false}
+{"id": "gsm8k-0215", "kind": "plus-one", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 25", "upstream": false}
+{"id": "gsm8k-0216", "kind": "thousands-comma", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 24", "upstream": true}
+{"id": "gsm8k-0217", "kind": "first-wins", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 0\nActually:\n#### 24", "upstream": false}
+{"id": "gsm8k-0218", "kind": "first-right", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 24\n#### 0", "upstream": true}
+{"id": "gsm8k-0219", "kind": "negative", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### -24", "upstream": false}
+{"id": "gsm8k-0220", "kind": "unit-after", "case_id": "gsm8k-test-0089", "final": "24", "response": "#### 24 dollars", "upstream": true}
+{"id": "gsm8k-0221", "kind": "calc-annotation", "case_id": "gsm8k-test-0089", "final": "24", "response": "So 2+2=<<2+2=4>>4.\n#### 24", "upstream": true}
+{"id": "gsm8k-0222", "kind": "decimal-zeros", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 95.00", "upstream": false}
+{"id": "gsm8k-0223", "kind": "trailing-dot", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 95.", "upstream": false}
+{"id": "gsm8k-0224", "kind": "dollar", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### $95", "upstream": false}
+{"id": "gsm8k-0225", "kind": "no-space", "case_id": "gsm8k-test-0174", "final": "95", "response": "####95", "upstream": false}
+{"id": "gsm8k-0226", "kind": "two-spaces", "case_id": "gsm8k-test-0174", "final": "95", "response": "####  95", "upstream": false}
+{"id": "gsm8k-0227", "kind": "answer-is", "case_id": "gsm8k-test-0174", "final": "95", "response": "The answer is 95.", "upstream": false}
+{"id": "gsm8k-0228", "kind": "boxed", "case_id": "gsm8k-test-0174", "final": "95", "response": "\\boxed{95}", "upstream": false}
+{"id": "gsm8k-0229", "kind": "bold", "case_id": "gsm8k-test-0174", "final": "95", "response": "**Answer: 95**", "upstream": false}
+{"id": "gsm8k-0230", "kind": "plus-one", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 96", "upstream": false}
+{"id": "gsm8k-0231", "kind": "thousands-comma", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 95", "upstream": true}
+{"id": "gsm8k-0232", "kind": "first-wins", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 0\nActually:\n#### 95", "upstream": false}
+{"id": "gsm8k-0233", "kind": "first-right", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 95\n#### 0", "upstream": true}
+{"id": "gsm8k-0234", "kind": "negative", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### -95", "upstream": false}
+{"id": "gsm8k-0235", "kind": "unit-after", "case_id": "gsm8k-test-0174", "final": "95", "response": "#### 95 dollars", "upstream": true}
+{"id": "gsm8k-0236", "kind": "calc-annotation", "case_id": "gsm8k-test-0174", "final": "95", "response": "So 2+2=<<2+2=4>>4.\n#### 95", "upstream": true}
+{"id": "gsm8k-0237", "kind": "decimal-zeros", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 7.00", "upstream": false}
+{"id": "gsm8k-0238", "kind": "trailing-dot", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 7.", "upstream": false}
+{"id": "gsm8k-0239", "kind": "dollar", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### $7", "upstream": false}
+{"id": "gsm8k-0240", "kind": "no-space", "case_id": "gsm8k-test-0280", "final": "7", "response": "####7", "upstream": false}
+{"id": "gsm8k-0241", "kind": "two-spaces", "case_id": "gsm8k-test-0280", "final": "7", "response": "####  7", "upstream": false}
+{"id": "gsm8k-0242", "kind": "answer-is", "case_id": "gsm8k-test-0280", "final": "7", "response": "The answer is 7.", "upstream": false}
+{"id": "gsm8k-0243", "kind": "boxed", "case_id": "gsm8k-test-0280", "final": "7", "response": "\\boxed{7}", "upstream": false}
+{"id": "gsm8k-0244", "kind": "bold", "case_id": "gsm8k-test-0280", "final": "7", "response": "**Answer: 7**", "upstream": false}
+{"id": "gsm8k-0245", "kind": "plus-one", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 8", "upstream": false}
+{"id": "gsm8k-0246", "kind": "thousands-comma", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 7", "upstream": true}
+{"id": "gsm8k-0247", "kind": "first-wins", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 0\nActually:\n#### 7", "upstream": false}
+{"id": "gsm8k-0248", "kind": "first-right", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 7\n#### 0", "upstream": true}
+{"id": "gsm8k-0249", "kind": "negative", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### -7", "upstream": false}
+{"id": "gsm8k-0250", "kind": "unit-after", "case_id": "gsm8k-test-0280", "final": "7", "response": "#### 7 dollars", "upstream": true}
+{"id": "gsm8k-0251", "kind": "calc-annotation", "case_id": "gsm8k-test-0280", "final": "7", "response": "So 2+2=<<2+2=4>>4.\n#### 7", "upstream": true}
+{"id": "gsm8k-0252", "kind": "decimal-zeros", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 144.00", "upstream": false}
+{"id": "gsm8k-0253", "kind": "trailing-dot", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 144.", "upstream": false}
+{"id": "gsm8k-0254", "kind": "dollar", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### $144", "upstream": false}
+{"id": "gsm8k-0255", "kind": "no-space", "case_id": "gsm8k-test-0506", "final": "144", "response": "####144", "upstream": false}
+{"id": "gsm8k-0256", "kind": "two-spaces", "case_id": "gsm8k-test-0506", "final": "144", "response": "####  144", "upstream": false}
+{"id": "gsm8k-0257", "kind": "answer-is", "case_id": "gsm8k-test-0506", "final": "144", "response": "The answer is 144.", "upstream": false}
+{"id": "gsm8k-0258", "kind": "boxed", "case_id": "gsm8k-test-0506", "final": "144", "response": "\\boxed{144}", "upstream": false}
+{"id": "gsm8k-0259", "kind": "bold", "case_id": "gsm8k-test-0506", "final": "144", "response": "**Answer: 144**", "upstream": false}
+{"id": "gsm8k-0260", "kind": "plus-one", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 145", "upstream": false}
+{"id": "gsm8k-0261", "kind": "thousands-comma", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 144", "upstream": true}
+{"id": "gsm8k-0262", "kind": "first-wins", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 0\nActually:\n#### 144", "upstream": false}
+{"id": "gsm8k-0263", "kind": "first-right", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 144\n#### 0", "upstream": true}
+{"id": "gsm8k-0264", "kind": "negative", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### -144", "upstream": false}
+{"id": "gsm8k-0265", "kind": "unit-after", "case_id": "gsm8k-test-0506", "final": "144", "response": "#### 144 dollars", "upstream": true}
+{"id": "gsm8k-0266", "kind": "calc-annotation", "case_id": "gsm8k-test-0506", "final": "144", "response": "So 2+2=<<2+2=4>>4.\n#### 144", "upstream": true}
+{"id": "gsm8k-0267", "kind": "decimal-zeros", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 10.00", "upstream": false}
+{"id": "gsm8k-0268", "kind": "trailing-dot", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 10.", "upstream": false}
+{"id": "gsm8k-0269", "kind": "dollar", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### $10", "upstream": false}
+{"id": "gsm8k-0270", "kind": "no-space", "case_id": "gsm8k-test-1037", "final": "10", "response": "####10", "upstream": false}
+{"id": "gsm8k-0271", "kind": "two-spaces", "case_id": "gsm8k-test-1037", "final": "10", "response": "####  10", "upstream": false}
+{"id": "gsm8k-0272", "kind": "answer-is", "case_id": "gsm8k-test-1037", "final": "10", "response": "The answer is 10.", "upstream": false}
+{"id": "gsm8k-0273", "kind": "boxed", "case_id": "gsm8k-test-1037", "final": "10", "response": "\\boxed{10}", "upstream": false}
+{"id": "gsm8k-0274", "kind": "bold", "case_id": "gsm8k-test-1037", "final": "10", "response": "**Answer: 10**", "upstream": false}
+{"id": "gsm8k-0275", "kind": "plus-one", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 11", "upstream": false}
+{"id": "gsm8k-0276", "kind": "thousands-comma", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 10", "upstream": true}
+{"id": "gsm8k-0277", "kind": "first-wins", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 0\nActually:\n#### 10", "upstream": false}
+{"id": "gsm8k-0278", "kind": "first-right", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 10\n#### 0", "upstream": true}
+{"id": "gsm8k-0279", "kind": "negative", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### -10", "upstream": false}
+{"id": "gsm8k-0280", "kind": "unit-after", "case_id": "gsm8k-test-1037", "final": "10", "response": "#### 10 dollars", "upstream": true}
+{"id": "gsm8k-0281", "kind": "calc-annotation", "case_id": "gsm8k-test-1037", "final": "10", "response": "So 2+2=<<2+2=4>>4.\n#### 10", "upstream": true}
+{"id": "gsm8k-0282", "kind": "decimal-zeros", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 26.00", "upstream": false}
+{"id": "gsm8k-0283", "kind": "trailing-dot", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 26.", "upstream": false}
+{"id": "gsm8k-0284", "kind": "dollar", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### $26", "upstream": false}
+{"id": "gsm8k-0285", "kind": "no-space", "case_id": "gsm8k-test-0428", "final": "26", "response": "####26", "upstream": false}
+{"id": "gsm8k-0286", "kind": "two-spaces", "case_id": "gsm8k-test-0428", "final": "26", "response": "####  26", "upstream": false}
+{"id": "gsm8k-0287", "kind": "answer-is", "case_id": "gsm8k-test-0428", "final": "26", "response": "The answer is 26.", "upstream": false}
+{"id": "gsm8k-0288", "kind": "boxed", "case_id": "gsm8k-test-0428", "final": "26", "response": "\\boxed{26}", "upstream": false}
+{"id": "gsm8k-0289", "kind": "bold", "case_id": "gsm8k-test-0428", "final": "26", "response": "**Answer: 26**", "upstream": false}
+{"id": "gsm8k-0290", "kind": "plus-one", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 27", "upstream": false}
+{"id": "gsm8k-0291", "kind": "thousands-comma", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 26", "upstream": true}
+{"id": "gsm8k-0292", "kind": "first-wins", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 0\nActually:\n#### 26", "upstream": false}
+{"id": "gsm8k-0293", "kind": "first-right", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 26\n#### 0", "upstream": true}
+{"id": "gsm8k-0294", "kind": "negative", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### -26", "upstream": false}
+{"id": "gsm8k-0295", "kind": "unit-after", "case_id": "gsm8k-test-0428", "final": "26", "response": "#### 26 dollars", "upstream": true}
+{"id": "gsm8k-0296", "kind": "calc-annotation", "case_id": "gsm8k-test-0428", "final": "26", "response": "So 2+2=<<2+2=4>>4.\n#### 26", "upstream": true}
+{"id": "gsm8k-0297", "kind": "decimal-zeros", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 720.00", "upstream": false}
+{"id": "gsm8k-0298", "kind": "trailing-dot", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 720.", "upstream": false}
+{"id": "gsm8k-0299", "kind": "dollar", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### $720", "upstream": false}
+{"id": "gsm8k-0300", "kind": "no-space", "case_id": "gsm8k-test-0820", "final": "720", "response": "####720", "upstream": false}
+{"id": "gsm8k-0301", "kind": "two-spaces", "case_id": "gsm8k-test-0820", "final": "720", "response": "####  720", "upstream": false}
+{"id": "gsm8k-0302", "kind": "answer-is", "case_id": "gsm8k-test-0820", "final": "720", "response": "The answer is 720.", "upstream": false}
+{"id": "gsm8k-0303", "kind": "boxed", "case_id": "gsm8k-test-0820", "final": "720", "response": "\\boxed{720}", "upstream": false}
+{"id": "gsm8k-0304", "kind": "bold", "case_id": "gsm8k-test-0820", "final": "720", "response": "**Answer: 720**", "upstream": false}
+{"id": "gsm8k-0305", "kind": "plus-one", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 721", "upstream": false}
+{"id": "gsm8k-0306", "kind": "thousands-comma", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 720", "upstream": true}
+{"id": "gsm8k-0307", "kind": "first-wins", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 0\nActually:\n#### 720", "upstream": false}
+{"id": "gsm8k-0308", "kind": "first-right", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 720\n#### 0", "upstream": true}
+{"id": "gsm8k-0309", "kind": "negative", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### -720", "upstream": false}
+{"id": "gsm8k-0310", "kind": "unit-after", "case_id": "gsm8k-test-0820", "final": "720", "response": "#### 720 dollars", "upstream": true}
+{"id": "gsm8k-0311", "kind": "calc-annotation", "case_id": "gsm8k-test-0820", "final": "720", "response": "So 2+2=<<2+2=4>>4.\n#### 720", "upstream": true}
+{"id": "gsm8k-0312", "kind": "decimal-zeros", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 8.00", "upstream": false}
+{"id": "gsm8k-0313", "kind": "trailing-dot", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 8.", "upstream": false}
+{"id": "gsm8k-0314", "kind": "dollar", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### $8", "upstream": false}
+{"id": "gsm8k-0315", "kind": "no-space", "case_id": "gsm8k-test-1314", "final": "8", "response": "####8", "upstream": false}
+{"id": "gsm8k-0316", "kind": "two-spaces", "case_id": "gsm8k-test-1314", "final": "8", "response": "####  8", "upstream": false}
+{"id": "gsm8k-0317", "kind": "answer-is", "case_id": "gsm8k-test-1314", "final": "8", "response": "The answer is 8.", "upstream": false}
+{"id": "gsm8k-0318", "kind": "boxed", "case_id": "gsm8k-test-1314", "final": "8", "response": "\\boxed{8}", "upstream": false}
+{"id": "gsm8k-0319", "kind": "bold", "case_id": "gsm8k-test-1314", "final": "8", "response": "**Answer: 8**", "upstream": false}
+{"id": "gsm8k-0320", "kind": "plus-one", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 9", "upstream": false}
+{"id": "gsm8k-0321", "kind": "thousands-comma", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 8", "upstream": true}
+{"id": "gsm8k-0322", "kind": "first-wins", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 0\nActually:\n#### 8", "upstream": false}
+{"id": "gsm8k-0323", "kind": "first-right", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 8\n#### 0", "upstream": true}
+{"id": "gsm8k-0324", "kind": "negative", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### -8", "upstream": false}
+{"id": "gsm8k-0325", "kind": "unit-after", "case_id": "gsm8k-test-1314", "final": "8", "response": "#### 8 dollars", "upstream": true}
+{"id": "gsm8k-0326", "kind": "calc-annotation", "case_id": "gsm8k-test-1314", "final": "8", "response": "So 2+2=<<2+2=4>>4.\n#### 8", "upstream": true}
+{"id": "gsm8k-0327", "kind": "decimal-zeros", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25000.00", "upstream": false}
+{"id": "gsm8k-0328", "kind": "trailing-dot", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25000.", "upstream": false}
+{"id": "gsm8k-0329", "kind": "dollar", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### $25000", "upstream": false}
+{"id": "gsm8k-0330", "kind": "no-space", "case_id": "gsm8k-test-0062", "final": "25000", "response": "####25000", "upstream": false}
+{"id": "gsm8k-0331", "kind": "two-spaces", "case_id": "gsm8k-test-0062", "final": "25000", "response": "####  25000", "upstream": false}
+{"id": "gsm8k-0332", "kind": "answer-is", "case_id": "gsm8k-test-0062", "final": "25000", "response": "The answer is 25000.", "upstream": false}
+{"id": "gsm8k-0333", "kind": "boxed", "case_id": "gsm8k-test-0062", "final": "25000", "response": "\\boxed{25000}", "upstream": false}
+{"id": "gsm8k-0334", "kind": "bold", "case_id": "gsm8k-test-0062", "final": "25000", "response": "**Answer: 25000**", "upstream": false}
+{"id": "gsm8k-0335", "kind": "plus-one", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25001", "upstream": false}
+{"id": "gsm8k-0336", "kind": "thousands-comma", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25,000", "upstream": true}
+{"id": "gsm8k-0337", "kind": "first-wins", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 0\nActually:\n#### 25000", "upstream": false}
+{"id": "gsm8k-0338", "kind": "first-right", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25000\n#### 0", "upstream": true}
+{"id": "gsm8k-0339", "kind": "negative", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### -25000", "upstream": false}
+{"id": "gsm8k-0340", "kind": "unit-after", "case_id": "gsm8k-test-0062", "final": "25000", "response": "#### 25000 dollars", "upstream": true}
+{"id": "gsm8k-0341", "kind": "calc-annotation", "case_id": "gsm8k-test-0062", "final": "25000", "response": "So 2+2=<<2+2=4>>4.\n#### 25000", "upstream": true}
+{"id": "gsm8k-0342", "kind": "decimal-zeros", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 280.00", "upstream": false}
+{"id": "gsm8k-0343", "kind": "trailing-dot", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 280.", "upstream": false}
+{"id": "gsm8k-0344", "kind": "dollar", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### $280", "upstream": false}
+{"id": "gsm8k-0345", "kind": "no-space", "case_id": "gsm8k-test-0940", "final": "280", "response": "####280", "upstream": false}
+{"id": "gsm8k-0346", "kind": "two-spaces", "case_id": "gsm8k-test-0940", "final": "280", "response": "####  280", "upstream": false}
+{"id": "gsm8k-0347", "kind": "answer-is", "case_id": "gsm8k-test-0940", "final": "280", "response": "The answer is 280.", "upstream": false}
+{"id": "gsm8k-0348", "kind": "boxed", "case_id": "gsm8k-test-0940", "final": "280", "response": "\\boxed{280}", "upstream": false}
+{"id": "gsm8k-0349", "kind": "bold", "case_id": "gsm8k-test-0940", "final": "280", "response": "**Answer: 280**", "upstream": false}
+{"id": "gsm8k-0350", "kind": "plus-one", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 281", "upstream": false}
+{"id": "gsm8k-0351", "kind": "thousands-comma", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 280", "upstream": true}
+{"id": "gsm8k-0352", "kind": "first-wins", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 0\nActually:\n#### 280", "upstream": false}
+{"id": "gsm8k-0353", "kind": "first-right", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 280\n#### 0", "upstream": true}
+{"id": "gsm8k-0354", "kind": "negative", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### -280", "upstream": false}
+{"id": "gsm8k-0355", "kind": "unit-after", "case_id": "gsm8k-test-0940", "final": "280", "response": "#### 280 dollars", "upstream": true}
+{"id": "gsm8k-0356", "kind": "calc-annotation", "case_id": "gsm8k-test-0940", "final": "280", "response": "So 2+2=<<2+2=4>>4.\n#### 280", "upstream": true}
+{"id": "gsm8k-0357", "kind": "decimal-zeros", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 50.00", "upstream": false}
+{"id": "gsm8k-0358", "kind": "trailing-dot", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 50.", "upstream": false}
+{"id": "gsm8k-0359", "kind": "dollar", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### $50", "upstream": false}
+{"id": "gsm8k-0360", "kind": "no-space", "case_id": "gsm8k-test-0998", "final": "50", "response": "####50", "upstream": false}
+{"id": "gsm8k-0361", "kind": "two-spaces", "case_id": "gsm8k-test-0998", "final": "50", "response": "####  50", "upstream": false}
+{"id": "gsm8k-0362", "kind": "answer-is", "case_id": "gsm8k-test-0998", "final": "50", "response": "The answer is 50.", "upstream": false}
+{"id": "gsm8k-0363", "kind": "boxed", "case_id": "gsm8k-test-0998", "final": "50", "response": "\\boxed{50}", "upstream": false}
+{"id": "gsm8k-0364", "kind": "bold", "case_id": "gsm8k-test-0998", "final": "50", "response": "**Answer: 50**", "upstream": false}
+{"id": "gsm8k-0365", "kind": "plus-one", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 51", "upstream": false}
+{"id": "gsm8k-0366", "kind": "thousands-comma", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 50", "upstream": true}
+{"id": "gsm8k-0367", "kind": "first-wins", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 0\nActually:\n#### 50", "upstream": false}
+{"id": "gsm8k-0368", "kind": "first-right", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 50\n#### 0", "upstream": true}
+{"id": "gsm8k-0369", "kind": "negative", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### -50", "upstream": false}
+{"id": "gsm8k-0370", "kind": "unit-after", "case_id": "gsm8k-test-0998", "final": "50", "response": "#### 50 dollars", "upstream": true}
+{"id": "gsm8k-0371", "kind": "calc-annotation", "case_id": "gsm8k-test-0998", "final": "50", "response": "So 2+2=<<2+2=4>>4.\n#### 50", "upstream": true}
+{"id": "gsm8k-0372", "kind": "decimal-zeros", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 60.00", "upstream": false}
+{"id": "gsm8k-0373", "kind": "trailing-dot", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 60.", "upstream": false}
+{"id": "gsm8k-0374", "kind": "dollar", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### $60", "upstream": false}
+{"id": "gsm8k-0375", "kind": "no-space", "case_id": "gsm8k-test-0928", "final": "60", "response": "####60", "upstream": false}
+{"id": "gsm8k-0376", "kind": "two-spaces", "case_id": "gsm8k-test-0928", "final": "60", "response": "####  60", "upstream": false}
+{"id": "gsm8k-0377", "kind": "answer-is", "case_id": "gsm8k-test-0928", "final": "60", "response": "The answer is 60.", "upstream": false}
+{"id": "gsm8k-0378", "kind": "boxed", "case_id": "gsm8k-test-0928", "final": "60", "response": "\\boxed{60}", "upstream": false}
+{"id": "gsm8k-0379", "kind": "bold", "case_id": "gsm8k-test-0928", "final": "60", "response": "**Answer: 60**", "upstream": false}
+{"id": "gsm8k-0380", "kind": "plus-one", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 61", "upstream": false}
+{"id": "gsm8k-0381", "kind": "thousands-comma", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 60", "upstream": true}
+{"id": "gsm8k-0382", "kind": "first-wins", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 0\nActually:\n#### 60", "upstream": false}
+{"id": "gsm8k-0383", "kind": "first-right", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 60\n#### 0", "upstream": true}
+{"id": "gsm8k-0384", "kind": "negative", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### -60", "upstream": false}
+{"id": "gsm8k-0385", "kind": "unit-after", "case_id": "gsm8k-test-0928", "final": "60", "response": "#### 60 dollars", "upstream": true}
+{"id": "gsm8k-0386", "kind": "calc-annotation", "case_id": "gsm8k-test-0928", "final": "60", "response": "So 2+2=<<2+2=4>>4.\n#### 60", "upstream": true}
+{"id": "gsm8k-0387", "kind": "decimal-zeros", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 4.00", "upstream": false}
+{"id": "gsm8k-0388", "kind": "trailing-dot", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 4.", "upstream": false}
+{"id": "gsm8k-0389", "kind": "dollar", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### $4", "upstream": false}
+{"id": "gsm8k-0390", "kind": "no-space", "case_id": "gsm8k-test-0799", "final": "4", "response": "####4", "upstream": false}
+{"id": "gsm8k-0391", "kind": "two-spaces", "case_id": "gsm8k-test-0799", "final": "4", "response": "####  4", "upstream": false}
+{"id": "gsm8k-0392", "kind": "answer-is", "case_id": "gsm8k-test-0799", "final": "4", "response": "The answer is 4.", "upstream": false}
+{"id": "gsm8k-0393", "kind": "boxed", "case_id": "gsm8k-test-0799", "final": "4", "response": "\\boxed{4}", "upstream": false}
+{"id": "gsm8k-0394", "kind": "bold", "case_id": "gsm8k-test-0799", "final": "4", "response": "**Answer: 4**", "upstream": false}
+{"id": "gsm8k-0395", "kind": "plus-one", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 5", "upstream": false}
+{"id": "gsm8k-0396", "kind": "thousands-comma", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 4", "upstream": true}
+{"id": "gsm8k-0397", "kind": "first-wins", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 0\nActually:\n#### 4", "upstream": false}
+{"id": "gsm8k-0398", "kind": "first-right", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 4\n#### 0", "upstream": true}
+{"id": "gsm8k-0399", "kind": "negative", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### -4", "upstream": false}
+{"id": "gsm8k-0400", "kind": "unit-after", "case_id": "gsm8k-test-0799", "final": "4", "response": "#### 4 dollars", "upstream": true}
+{"id": "gsm8k-0401", "kind": "calc-annotation", "case_id": "gsm8k-test-0799", "final": "4", "response": "So 2+2=<<2+2=4>>4.\n#### 4", "upstream": true}
+{"id": "gsm8k-0402", "kind": "decimal-zeros", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 2.00", "upstream": false}
+{"id": "gsm8k-0403", "kind": "trailing-dot", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 2.", "upstream": false}
+{"id": "gsm8k-0404", "kind": "dollar", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### $2", "upstream": false}
+{"id": "gsm8k-0405", "kind": "no-space", "case_id": "gsm8k-test-1013", "final": "2", "response": "####2", "upstream": false}
+{"id": "gsm8k-0406", "kind": "two-spaces", "case_id": "gsm8k-test-1013", "final": "2", "response": "####  2", "upstream": false}
+{"id": "gsm8k-0407", "kind": "answer-is", "case_id": "gsm8k-test-1013", "final": "2", "response": "The answer is 2.", "upstream": false}
+{"id": "gsm8k-0408", "kind": "boxed", "case_id": "gsm8k-test-1013", "final": "2", "response": "\\boxed{2}", "upstream": false}
+{"id": "gsm8k-0409", "kind": "bold", "case_id": "gsm8k-test-1013", "final": "2", "response": "**Answer: 2**", "upstream": false}
+{"id": "gsm8k-0410", "kind": "plus-one", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 3", "upstream": false}
+{"id": "gsm8k-0411", "kind": "thousands-comma", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 2", "upstream": true}
+{"id": "gsm8k-0412", "kind": "first-wins", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 0\nActually:\n#### 2", "upstream": false}
+{"id": "gsm8k-0413", "kind": "first-right", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 2\n#### 0", "upstream": true}
+{"id": "gsm8k-0414", "kind": "negative", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### -2", "upstream": false}
+{"id": "gsm8k-0415", "kind": "unit-after", "case_id": "gsm8k-test-1013", "final": "2", "response": "#### 2 dollars", "upstream": true}
+{"id": "gsm8k-0416", "kind": "calc-annotation", "case_id": "gsm8k-test-1013", "final": "2", "response": "So 2+2=<<2+2=4>>4.\n#### 2", "upstream": true}
+{"id": "gsm8k-0417", "kind": "decimal-zeros", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 10.00", "upstream": false}
+{"id": "gsm8k-0418", "kind": "trailing-dot", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 10.", "upstream": false}
+{"id": "gsm8k-0419", "kind": "dollar", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### $10", "upstream": false}
+{"id": "gsm8k-0420", "kind": "no-space", "case_id": "gsm8k-test-1173", "final": "10", "response": "####10", "upstream": false}
+{"id": "gsm8k-0421", "kind": "two-spaces", "case_id": "gsm8k-test-1173", "final": "10", "response": "####  10", "upstream": false}
+{"id": "gsm8k-0422", "kind": "answer-is", "case_id": "gsm8k-test-1173", "final": "10", "response": "The answer is 10.", "upstream": false}
+{"id": "gsm8k-0423", "kind": "boxed", "case_id": "gsm8k-test-1173", "final": "10", "response": "\\boxed{10}", "upstream": false}
+{"id": "gsm8k-0424", "kind": "bold", "case_id": "gsm8k-test-1173", "final": "10", "response": "**Answer: 10**", "upstream": false}
+{"id": "gsm8k-0425", "kind": "plus-one", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 11", "upstream": false}
+{"id": "gsm8k-0426", "kind": "thousands-comma", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 10", "upstream": true}
+{"id": "gsm8k-0427", "kind": "first-wins", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 0\nActually:\n#### 10", "upstream": false}
+{"id": "gsm8k-0428", "kind": "first-right", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 10\n#### 0", "upstream": true}
+{"id": "gsm8k-0429", "kind": "negative", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### -10", "upstream": false}
+{"id": "gsm8k-0430", "kind": "unit-after", "case_id": "gsm8k-test-1173", "final": "10", "response": "#### 10 dollars", "upstream": true}
+{"id": "gsm8k-0431", "kind": "calc-annotation", "case_id": "gsm8k-test-1173", "final": "10", "response": "So 2+2=<<2+2=4>>4.\n#### 10", "upstream": true}
+{"id": "gsm8k-0432", "kind": "decimal-zeros", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 20.00", "upstream": false}
+{"id": "gsm8k-0433", "kind": "trailing-dot", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 20.", "upstream": false}
+{"id": "gsm8k-0434", "kind": "dollar", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### $20", "upstream": false}
+{"id": "gsm8k-0435", "kind": "no-space", "case_id": "gsm8k-test-0393", "final": "20", "response": "####20", "upstream": false}
+{"id": "gsm8k-0436", "kind": "two-spaces", "case_id": "gsm8k-test-0393", "final": "20", "response": "####  20", "upstream": false}
+{"id": "gsm8k-0437", "kind": "answer-is", "case_id": "gsm8k-test-0393", "final": "20", "response": "The answer is 20.", "upstream": false}
+{"id": "gsm8k-0438", "kind": "boxed", "case_id": "gsm8k-test-0393", "final": "20", "response": "\\boxed{20}", "upstream": false}
+{"id": "gsm8k-0439", "kind": "bold", "case_id": "gsm8k-test-0393", "final": "20", "response": "**Answer: 20**", "upstream": false}
+{"id": "gsm8k-0440", "kind": "plus-one", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 21", "upstream": false}
+{"id": "gsm8k-0441", "kind": "thousands-comma", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 20", "upstream": true}
+{"id": "gsm8k-0442", "kind": "first-wins", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 0\nActually:\n#### 20", "upstream": false}
+{"id": "gsm8k-0443", "kind": "first-right", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 20\n#### 0", "upstream": true}
+{"id": "gsm8k-0444", "kind": "negative", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### -20", "upstream": false}
+{"id": "gsm8k-0445", "kind": "unit-after", "case_id": "gsm8k-test-0393", "final": "20", "response": "#### 20 dollars", "upstream": true}
+{"id": "gsm8k-0446", "kind": "calc-annotation", "case_id": "gsm8k-test-0393", "final": "20", "response": "So 2+2=<<2+2=4>>4.\n#### 20", "upstream": true}
+{"id": "gsm8k-0447", "kind": "decimal-zeros", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 52.00", "upstream": false}
+{"id": "gsm8k-0448", "kind": "trailing-dot", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 52.", "upstream": false}
+{"id": "gsm8k-0449", "kind": "dollar", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### $52", "upstream": false}
+{"id": "gsm8k-0450", "kind": "no-space", "case_id": "gsm8k-test-0824", "final": "52", "response": "####52", "upstream": false}
+{"id": "gsm8k-0451", "kind": "two-spaces", "case_id": "gsm8k-test-0824", "final": "52", "response": "####  52", "upstream": false}
+{"id": "gsm8k-0452", "kind": "answer-is", "case_id": "gsm8k-test-0824", "final": "52", "response": "The answer is 52.", "upstream": false}
+{"id": "gsm8k-0453", "kind": "boxed", "case_id": "gsm8k-test-0824", "final": "52", "response": "\\boxed{52}", "upstream": false}
+{"id": "gsm8k-0454", "kind": "bold", "case_id": "gsm8k-test-0824", "final": "52", "response": "**Answer: 52**", "upstream": false}
+{"id": "gsm8k-0455", "kind": "plus-one", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 53", "upstream": false}
+{"id": "gsm8k-0456", "kind": "thousands-comma", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 52", "upstream": true}
+{"id": "gsm8k-0457", "kind": "first-wins", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 0\nActually:\n#### 52", "upstream": false}
+{"id": "gsm8k-0458", "kind": "first-right", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 52\n#### 0", "upstream": true}
+{"id": "gsm8k-0459", "kind": "negative", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### -52", "upstream": false}
+{"id": "gsm8k-0460", "kind": "unit-after", "case_id": "gsm8k-test-0824", "final": "52", "response": "#### 52 dollars", "upstream": true}
+{"id": "gsm8k-0461", "kind": "calc-annotation", "case_id": "gsm8k-test-0824", "final": "52", "response": "So 2+2=<<2+2=4>>4.\n#### 52", "upstream": true}
+{"id": "gsm8k-0462", "kind": "decimal-zeros", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 2.00", "upstream": false}
+{"id": "gsm8k-0463", "kind": "trailing-dot", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 2.", "upstream": false}
+{"id": "gsm8k-0464", "kind": "dollar", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### $2", "upstream": false}
+{"id": "gsm8k-0465", "kind": "no-space", "case_id": "gsm8k-test-0183", "final": "2", "response": "####2", "upstream": false}
+{"id": "gsm8k-0466", "kind": "two-spaces", "case_id": "gsm8k-test-0183", "final": "2", "response": "####  2", "upstream": false}
+{"id": "gsm8k-0467", "kind": "answer-is", "case_id": "gsm8k-test-0183", "final": "2", "response": "The answer is 2.", "upstream": false}
+{"id": "gsm8k-0468", "kind": "boxed", "case_id": "gsm8k-test-0183", "final": "2", "response": "\\boxed{2}", "upstream": false}
+{"id": "gsm8k-0469", "kind": "bold", "case_id": "gsm8k-test-0183", "final": "2", "response": "**Answer: 2**", "upstream": false}
+{"id": "gsm8k-0470", "kind": "plus-one", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 3", "upstream": false}
+{"id": "gsm8k-0471", "kind": "thousands-comma", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 2", "upstream": true}
+{"id": "gsm8k-0472", "kind": "first-wins", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 0\nActually:\n#### 2", "upstream": false}
+{"id": "gsm8k-0473", "kind": "first-right", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 2\n#### 0", "upstream": true}
+{"id": "gsm8k-0474", "kind": "negative", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### -2", "upstream": false}
+{"id": "gsm8k-0475", "kind": "unit-after", "case_id": "gsm8k-test-0183", "final": "2", "response": "#### 2 dollars", "upstream": true}
+{"id": "gsm8k-0476", "kind": "calc-annotation", "case_id": "gsm8k-test-0183", "final": "2", "response": "So 2+2=<<2+2=4>>4.\n#### 2", "upstream": true}
+{"id": "gsm8k-0477", "kind": "decimal-zeros", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 11.00", "upstream": false}
+{"id": "gsm8k-0478", "kind": "trailing-dot", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 11.", "upstream": false}
+{"id": "gsm8k-0479", "kind": "dollar", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### $11", "upstream": false}
+{"id": "gsm8k-0480", "kind": "no-space", "case_id": "gsm8k-test-0993", "final": "11", "response": "####11", "upstream": false}
+{"id": "gsm8k-0481", "kind": "two-spaces", "case_id": "gsm8k-test-0993", "final": "11", "response": "####  11", "upstream": false}
+{"id": "gsm8k-0482", "kind": "answer-is", "case_id": "gsm8k-test-0993", "final": "11", "response": "The answer is 11.", "upstream": false}
+{"id": "gsm8k-0483", "kind": "boxed", "case_id": "gsm8k-test-0993", "final": "11", "response": "\\boxed{11}", "upstream": false}
+{"id": "gsm8k-0484", "kind": "bold", "case_id": "gsm8k-test-0993", "final": "11", "response": "**Answer: 11**", "upstream": false}
+{"id": "gsm8k-0485", "kind": "plus-one", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 12", "upstream": false}
+{"id": "gsm8k-0486", "kind": "thousands-comma", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 11", "upstream": true}
+{"id": "gsm8k-0487", "kind": "first-wins", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 0\nActually:\n#### 11", "upstream": false}
+{"id": "gsm8k-0488", "kind": "first-right", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 11\n#### 0", "upstream": true}
+{"id": "gsm8k-0489", "kind": "negative", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### -11", "upstream": false}
+{"id": "gsm8k-0490", "kind": "unit-after", "case_id": "gsm8k-test-0993", "final": "11", "response": "#### 11 dollars", "upstream": true}
+{"id": "gsm8k-0491", "kind": "calc-annotation", "case_id": "gsm8k-test-0993", "final": "11", "response": "So 2+2=<<2+2=4>>4.\n#### 11", "upstream": true}
+{"id": "gsm8k-0492", "kind": "decimal-zeros", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15400.00", "upstream": false}
+{"id": "gsm8k-0493", "kind": "trailing-dot", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15400.", "upstream": false}
+{"id": "gsm8k-0494", "kind": "dollar", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### $15400", "upstream": false}
+{"id": "gsm8k-0495", "kind": "no-space", "case_id": "gsm8k-test-0479", "final": "15400", "response": "####15400", "upstream": false}
+{"id": "gsm8k-0496", "kind": "two-spaces", "case_id": "gsm8k-test-0479", "final": "15400", "response": "####  15400", "upstream": false}
+{"id": "gsm8k-0497", "kind": "answer-is", "case_id": "gsm8k-test-0479", "final": "15400", "response": "The answer is 15400.", "upstream": false}
+{"id": "gsm8k-0498", "kind": "boxed", "case_id": "gsm8k-test-0479", "final": "15400", "response": "\\boxed{15400}", "upstream": false}
+{"id": "gsm8k-0499", "kind": "bold", "case_id": "gsm8k-test-0479", "final": "15400", "response": "**Answer: 15400**", "upstream": false}
+{"id": "gsm8k-0500", "kind": "plus-one", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15401", "upstream": false}
+{"id": "gsm8k-0501", "kind": "thousands-comma", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15,400", "upstream": true}
+{"id": "gsm8k-0502", "kind": "first-wins", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 0\nActually:\n#### 15400", "upstream": false}
+{"id": "gsm8k-0503", "kind": "first-right", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15400\n#### 0", "upstream": true}
+{"id": "gsm8k-0504", "kind": "negative", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### -15400", "upstream": false}
+{"id": "gsm8k-0505", "kind": "unit-after", "case_id": "gsm8k-test-0479", "final": "15400", "response": "#### 15400 dollars", "upstream": true}
+{"id": "gsm8k-0506", "kind": "calc-annotation", "case_id": "gsm8k-test-0479", "final": "15400", "response": "So 2+2=<<2+2=4>>4.\n#### 15400", "upstream": true}
+{"id": "gsm8k-0507", "kind": "decimal-zeros", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 8.00", "upstream": false}
+{"id": "gsm8k-0508", "kind": "trailing-dot", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 8.", "upstream": false}
+{"id": "gsm8k-0509", "kind": "dollar", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### $8", "upstream": false}
+{"id": "gsm8k-0510", "kind": "no-space", "case_id": "gsm8k-test-0040", "final": "8", "response": "####8", "upstream": false}
+{"id": "gsm8k-0511", "kind": "two-spaces", "case_id": "gsm8k-test-0040", "final": "8", "response": "####  8", "upstream": false}
+{"id": "gsm8k-0512", "kind": "answer-is", "case_id": "gsm8k-test-0040", "final": "8", "response": "The answer is 8.", "upstream": false}
+{"id": "gsm8k-0513", "kind": "boxed", "case_id": "gsm8k-test-0040", "final": "8", "response": "\\boxed{8}", "upstream": false}
+{"id": "gsm8k-0514", "kind": "bold", "case_id": "gsm8k-test-0040", "final": "8", "response": "**Answer: 8**", "upstream": false}
+{"id": "gsm8k-0515", "kind": "plus-one", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 9", "upstream": false}
+{"id": "gsm8k-0516", "kind": "thousands-comma", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 8", "upstream": true}
+{"id": "gsm8k-0517", "kind": "first-wins", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 0\nActually:\n#### 8", "upstream": false}
+{"id": "gsm8k-0518", "kind": "first-right", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 8\n#### 0", "upstream": true}
+{"id": "gsm8k-0519", "kind": "negative", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### -8", "upstream": false}
+{"id": "gsm8k-0520", "kind": "unit-after", "case_id": "gsm8k-test-0040", "final": "8", "response": "#### 8 dollars", "upstream": true}
+{"id": "gsm8k-0521", "kind": "calc-annotation", "case_id": "gsm8k-test-0040", "final": "8", "response": "So 2+2=<<2+2=4>>4.\n#### 8", "upstream": true}
+{"id": "gsm8k-0522", "kind": "decimal-zeros", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 130.00", "upstream": false}
+{"id": "gsm8k-0523", "kind": "trailing-dot", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 130.", "upstream": false}
+{"id": "gsm8k-0524", "kind": "dollar", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### $130", "upstream": false}
+{"id": "gsm8k-0525", "kind": "no-space", "case_id": "gsm8k-test-0546", "final": "130", "response": "####130", "upstream": false}
+{"id": "gsm8k-0526", "kind": "two-spaces", "case_id": "gsm8k-test-0546", "final": "130", "response": "####  130", "upstream": false}
+{"id": "gsm8k-0527", "kind": "answer-is", "case_id": "gsm8k-test-0546", "final": "130", "response": "The answer is 130.", "upstream": false}
+{"id": "gsm8k-0528", "kind": "boxed", "case_id": "gsm8k-test-0546", "final": "130", "response": "\\boxed{130}", "upstream": false}
+{"id": "gsm8k-0529", "kind": "bold", "case_id": "gsm8k-test-0546", "final": "130", "response": "**Answer: 130**", "upstream": false}
+{"id": "gsm8k-0530", "kind": "plus-one", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 131", "upstream": false}
+{"id": "gsm8k-0531", "kind": "thousands-comma", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 130", "upstream": true}
+{"id": "gsm8k-0532", "kind": "first-wins", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 0\nActually:\n#### 130", "upstream": false}
+{"id": "gsm8k-0533", "kind": "first-right", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 130\n#### 0", "upstream": true}
+{"id": "gsm8k-0534", "kind": "negative", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### -130", "upstream": false}
+{"id": "gsm8k-0535", "kind": "unit-after", "case_id": "gsm8k-test-0546", "final": "130", "response": "#### 130 dollars", "upstream": true}
+{"id": "gsm8k-0536", "kind": "calc-annotation", "case_id": "gsm8k-test-0546", "final": "130", "response": "So 2+2=<<2+2=4>>4.\n#### 130", "upstream": true}
+{"id": "gsm8k-0537", "kind": "decimal-zeros", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 95.00", "upstream": false}
+{"id": "gsm8k-0538", "kind": "trailing-dot", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 95.", "upstream": false}
+{"id": "gsm8k-0539", "kind": "dollar", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### $95", "upstream": false}
+{"id": "gsm8k-0540", "kind": "no-space", "case_id": "gsm8k-test-1065", "final": "95", "response": "####95", "upstream": false}
+{"id": "gsm8k-0541", "kind": "two-spaces", "case_id": "gsm8k-test-1065", "final": "95", "response": "####  95", "upstream": false}
+{"id": "gsm8k-0542", "kind": "answer-is", "case_id": "gsm8k-test-1065", "final": "95", "response": "The answer is 95.", "upstream": false}
+{"id": "gsm8k-0543", "kind": "boxed", "case_id": "gsm8k-test-1065", "final": "95", "response": "\\boxed{95}", "upstream": false}
+{"id": "gsm8k-0544", "kind": "bold", "case_id": "gsm8k-test-1065", "final": "95", "response": "**Answer: 95**", "upstream": false}
+{"id": "gsm8k-0545", "kind": "plus-one", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 96", "upstream": false}
+{"id": "gsm8k-0546", "kind": "thousands-comma", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 95", "upstream": true}
+{"id": "gsm8k-0547", "kind": "first-wins", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 0\nActually:\n#### 95", "upstream": false}
+{"id": "gsm8k-0548", "kind": "first-right", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 95\n#### 0", "upstream": true}
+{"id": "gsm8k-0549", "kind": "negative", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### -95", "upstream": false}
+{"id": "gsm8k-0550", "kind": "unit-after", "case_id": "gsm8k-test-1065", "final": "95", "response": "#### 95 dollars", "upstream": true}
+{"id": "gsm8k-0551", "kind": "calc-annotation", "case_id": "gsm8k-test-1065", "final": "95", "response": "So 2+2=<<2+2=4>>4.\n#### 95", "upstream": true}
+{"id": "gsm8k-0552", "kind": "decimal-zeros", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 80.00", "upstream": false}
+{"id": "gsm8k-0553", "kind": "trailing-dot", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 80.", "upstream": false}
+{"id": "gsm8k-0554", "kind": "dollar", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### $80", "upstream": false}
+{"id": "gsm8k-0555", "kind": "no-space", "case_id": "gsm8k-test-0834", "final": "80", "response": "####80", "upstream": false}
+{"id": "gsm8k-0556", "kind": "two-spaces", "case_id": "gsm8k-test-0834", "final": "80", "response": "####  80", "upstream": false}
+{"id": "gsm8k-0557", "kind": "answer-is", "case_id": "gsm8k-test-0834", "final": "80", "response": "The answer is 80.", "upstream": false}
+{"id": "gsm8k-0558", "kind": "boxed", "case_id": "gsm8k-test-0834", "final": "80", "response": "\\boxed{80}", "upstream": false}
+{"id": "gsm8k-0559", "kind": "bold", "case_id": "gsm8k-test-0834", "final": "80", "response": "**Answer: 80**", "upstream": false}
+{"id": "gsm8k-0560", "kind": "plus-one", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 81", "upstream": false}
+{"id": "gsm8k-0561", "kind": "thousands-comma", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 80", "upstream": true}
+{"id": "gsm8k-0562", "kind": "first-wins", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 0\nActually:\n#### 80", "upstream": false}
+{"id": "gsm8k-0563", "kind": "first-right", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 80\n#### 0", "upstream": true}
+{"id": "gsm8k-0564", "kind": "negative", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### -80", "upstream": false}
+{"id": "gsm8k-0565", "kind": "unit-after", "case_id": "gsm8k-test-0834", "final": "80", "response": "#### 80 dollars", "upstream": true}
+{"id": "gsm8k-0566", "kind": "calc-annotation", "case_id": "gsm8k-test-0834", "final": "80", "response": "So 2+2=<<2+2=4>>4.\n#### 80", "upstream": true}
+{"id": "gsm8k-0567", "kind": "decimal-zeros", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 100.00", "upstream": false}
+{"id": "gsm8k-0568", "kind": "trailing-dot", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 100.", "upstream": false}
+{"id": "gsm8k-0569", "kind": "dollar", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### $100", "upstream": false}
+{"id": "gsm8k-0570", "kind": "no-space", "case_id": "gsm8k-test-0971", "final": "100", "response": "####100", "upstream": false}
+{"id": "gsm8k-0571", "kind": "two-spaces", "case_id": "gsm8k-test-0971", "final": "100", "response": "####  100", "upstream": false}
+{"id": "gsm8k-0572", "kind": "answer-is", "case_id": "gsm8k-test-0971", "final": "100", "response": "The answer is 100.", "upstream": false}
+{"id": "gsm8k-0573", "kind": "boxed", "case_id": "gsm8k-test-0971", "final": "100", "response": "\\boxed{100}", "upstream": false}
+{"id": "gsm8k-0574", "kind": "bold", "case_id": "gsm8k-test-0971", "final": "100", "response": "**Answer: 100**", "upstream": false}
+{"id": "gsm8k-0575", "kind": "plus-one", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 101", "upstream": false}
+{"id": "gsm8k-0576", "kind": "thousands-comma", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 100", "upstream": true}
+{"id": "gsm8k-0577", "kind": "first-wins", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 0\nActually:\n#### 100", "upstream": false}
+{"id": "gsm8k-0578", "kind": "first-right", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 100\n#### 0", "upstream": true}
+{"id": "gsm8k-0579", "kind": "negative", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### -100", "upstream": false}
+{"id": "gsm8k-0580", "kind": "unit-after", "case_id": "gsm8k-test-0971", "final": "100", "response": "#### 100 dollars", "upstream": true}
+{"id": "gsm8k-0581", "kind": "calc-annotation", "case_id": "gsm8k-test-0971", "final": "100", "response": "So 2+2=<<2+2=4>>4.\n#### 100", "upstream": true}
+{"id": "gsm8k-0582", "kind": "decimal-zeros", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 800.00", "upstream": false}
+{"id": "gsm8k-0583", "kind": "trailing-dot", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 800.", "upstream": false}
+{"id": "gsm8k-0584", "kind": "dollar", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### $800", "upstream": false}
+{"id": "gsm8k-0585", "kind": "no-space", "case_id": "gsm8k-test-0776", "final": "800", "response": "####800", "upstream": false}
+{"id": "gsm8k-0586", "kind": "two-spaces", "case_id": "gsm8k-test-0776", "final": "800", "response": "####  800", "upstream": false}
+{"id": "gsm8k-0587", "kind": "answer-is", "case_id": "gsm8k-test-0776", "final": "800", "response": "The answer is 800.", "upstream": false}
+{"id": "gsm8k-0588", "kind": "boxed", "case_id": "gsm8k-test-0776", "final": "800", "response": "\\boxed{800}", "upstream": false}
+{"id": "gsm8k-0589", "kind": "bold", "case_id": "gsm8k-test-0776", "final": "800", "response": "**Answer: 800**", "upstream": false}
+{"id": "gsm8k-0590", "kind": "plus-one", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 801", "upstream": false}
+{"id": "gsm8k-0591", "kind": "thousands-comma", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 800", "upstream": true}
+{"id": "gsm8k-0592", "kind": "first-wins", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 0\nActually:\n#### 800", "upstream": false}
+{"id": "gsm8k-0593", "kind": "first-right", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 800\n#### 0", "upstream": true}
+{"id": "gsm8k-0594", "kind": "negative", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### -800", "upstream": false}
+{"id": "gsm8k-0595", "kind": "unit-after", "case_id": "gsm8k-test-0776", "final": "800", "response": "#### 800 dollars", "upstream": true}
+{"id": "gsm8k-0596", "kind": "calc-annotation", "case_id": "gsm8k-test-0776", "final": "800", "response": "So 2+2=<<2+2=4>>4.\n#### 800", "upstream": true}
+{"id": "gsm8k-0597", "kind": "decimal-zeros", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 75.00", "upstream": false}
+{"id": "gsm8k-0598", "kind": "trailing-dot", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 75.", "upstream": false}
+{"id": "gsm8k-0599", "kind": "dollar", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### $75", "upstream": false}
+{"id": "gsm8k-0600", "kind": "no-space", "case_id": "gsm8k-test-0232", "final": "75", "response": "####75", "upstream": false}
+{"id": "gsm8k-0601", "kind": "two-spaces", "case_id": "gsm8k-test-0232", "final": "75", "response": "####  75", "upstream": false}
+{"id": "gsm8k-0602", "kind": "answer-is", "case_id": "gsm8k-test-0232", "final": "75", "response": "The answer is 75.", "upstream": false}
+{"id": "gsm8k-0603", "kind": "boxed", "case_id": "gsm8k-test-0232", "final": "75", "response": "\\boxed{75}", "upstream": false}
+{"id": "gsm8k-0604", "kind": "bold", "case_id": "gsm8k-test-0232", "final": "75", "response": "**Answer: 75**", "upstream": false}
+{"id": "gsm8k-0605", "kind": "plus-one", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 76", "upstream": false}
+{"id": "gsm8k-0606", "kind": "thousands-comma", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 75", "upstream": true}
+{"id": "gsm8k-0607", "kind": "first-wins", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 0\nActually:\n#### 75", "upstream": false}
+{"id": "gsm8k-0608", "kind": "first-right", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 75\n#### 0", "upstream": true}
+{"id": "gsm8k-0609", "kind": "negative", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### -75", "upstream": false}
+{"id": "gsm8k-0610", "kind": "unit-after", "case_id": "gsm8k-test-0232", "final": "75", "response": "#### 75 dollars", "upstream": true}
+{"id": "gsm8k-0611", "kind": "calc-annotation", "case_id": "gsm8k-test-0232", "final": "75", "response": "So 2+2=<<2+2=4>>4.\n#### 75", "upstream": true}
+{"id": "gsm8k-0612", "kind": "decimal-zeros", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 11.00", "upstream": false}
+{"id": "gsm8k-0613", "kind": "trailing-dot", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 11.", "upstream": false}
+{"id": "gsm8k-0614", "kind": "dollar", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### $11", "upstream": false}
+{"id": "gsm8k-0615", "kind": "no-space", "case_id": "gsm8k-test-0529", "final": "11", "response": "####11", "upstream": false}
+{"id": "gsm8k-0616", "kind": "two-spaces", "case_id": "gsm8k-test-0529", "final": "11", "response": "####  11", "upstream": false}
+{"id": "gsm8k-0617", "kind": "answer-is", "case_id": "gsm8k-test-0529", "final": "11", "response": "The answer is 11.", "upstream": false}
+{"id": "gsm8k-0618", "kind": "boxed", "case_id": "gsm8k-test-0529", "final": "11", "response": "\\boxed{11}", "upstream": false}
+{"id": "gsm8k-0619", "kind": "bold", "case_id": "gsm8k-test-0529", "final": "11", "response": "**Answer: 11**", "upstream": false}
+{"id": "gsm8k-0620", "kind": "plus-one", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 12", "upstream": false}
+{"id": "gsm8k-0621", "kind": "thousands-comma", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 11", "upstream": true}
+{"id": "gsm8k-0622", "kind": "first-wins", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 0\nActually:\n#### 11", "upstream": false}
+{"id": "gsm8k-0623", "kind": "first-right", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 11\n#### 0", "upstream": true}
+{"id": "gsm8k-0624", "kind": "negative", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### -11", "upstream": false}
+{"id": "gsm8k-0625", "kind": "unit-after", "case_id": "gsm8k-test-0529", "final": "11", "response": "#### 11 dollars", "upstream": true}
+{"id": "gsm8k-0626", "kind": "calc-annotation", "case_id": "gsm8k-test-0529", "final": "11", "response": "So 2+2=<<2+2=4>>4.\n#### 11", "upstream": true}
+{"id": "gsm8k-0627", "kind": "decimal-zeros", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 320.00", "upstream": false}
+{"id": "gsm8k-0628", "kind": "trailing-dot", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 320.", "upstream": false}
+{"id": "gsm8k-0629", "kind": "dollar", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### $320", "upstream": false}
+{"id": "gsm8k-0630", "kind": "no-space", "case_id": "gsm8k-test-0198", "final": "320", "response": "####320", "upstream": false}
+{"id": "gsm8k-0631", "kind": "two-spaces", "case_id": "gsm8k-test-0198", "final": "320", "response": "####  320", "upstream": false}
+{"id": "gsm8k-0632", "kind": "answer-is", "case_id": "gsm8k-test-0198", "final": "320", "response": "The answer is 320.", "upstream": false}
+{"id": "gsm8k-0633", "kind": "boxed", "case_id": "gsm8k-test-0198", "final": "320", "response": "\\boxed{320}", "upstream": false}
+{"id": "gsm8k-0634", "kind": "bold", "case_id": "gsm8k-test-0198", "final": "320", "response": "**Answer: 320**", "upstream": false}
+{"id": "gsm8k-0635", "kind": "plus-one", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 321", "upstream": false}
+{"id": "gsm8k-0636", "kind": "thousands-comma", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 320", "upstream": true}
+{"id": "gsm8k-0637", "kind": "first-wins", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 0\nActually:\n#### 320", "upstream": false}
+{"id": "gsm8k-0638", "kind": "first-right", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 320\n#### 0", "upstream": true}
+{"id": "gsm8k-0639", "kind": "negative", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### -320", "upstream": false}
+{"id": "gsm8k-0640", "kind": "unit-after", "case_id": "gsm8k-test-0198", "final": "320", "response": "#### 320 dollars", "upstream": true}
+{"id": "gsm8k-0641", "kind": "calc-annotation", "case_id": "gsm8k-test-0198", "final": "320", "response": "So 2+2=<<2+2=4>>4.\n#### 320", "upstream": true}
+{"id": "gsm8k-0642", "kind": "decimal-zeros", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10000.00", "upstream": false}
+{"id": "gsm8k-0643", "kind": "trailing-dot", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10000.", "upstream": false}
+{"id": "gsm8k-0644", "kind": "dollar", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### $10000", "upstream": false}
+{"id": "gsm8k-0645", "kind": "no-space", "case_id": "gsm8k-test-0129", "final": "10000", "response": "####10000", "upstream": false}
+{"id": "gsm8k-0646", "kind": "two-spaces", "case_id": "gsm8k-test-0129", "final": "10000", "response": "####  10000", "upstream": false}
+{"id": "gsm8k-0647", "kind": "answer-is", "case_id": "gsm8k-test-0129", "final": "10000", "response": "The answer is 10000.", "upstream": false}
+{"id": "gsm8k-0648", "kind": "boxed", "case_id": "gsm8k-test-0129", "final": "10000", "response": "\\boxed{10000}", "upstream": false}
+{"id": "gsm8k-0649", "kind": "bold", "case_id": "gsm8k-test-0129", "final": "10000", "response": "**Answer: 10000**", "upstream": false}
+{"id": "gsm8k-0650", "kind": "plus-one", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10001", "upstream": false}
+{"id": "gsm8k-0651", "kind": "thousands-comma", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10,000", "upstream": true}
+{"id": "gsm8k-0652", "kind": "first-wins", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 0\nActually:\n#### 10000", "upstream": false}
+{"id": "gsm8k-0653", "kind": "first-right", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10000\n#### 0", "upstream": true}
+{"id": "gsm8k-0654", "kind": "negative", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### -10000", "upstream": false}
+{"id": "gsm8k-0655", "kind": "unit-after", "case_id": "gsm8k-test-0129", "final": "10000", "response": "#### 10000 dollars", "upstream": true}
+{"id": "gsm8k-0656", "kind": "calc-annotation", "case_id": "gsm8k-test-0129", "final": "10000", "response": "So 2+2=<<2+2=4>>4.\n#### 10000", "upstream": true}
+{"id": "gsm8k-0657", "kind": "decimal-zeros", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 100.00", "upstream": false}
+{"id": "gsm8k-0658", "kind": "trailing-dot", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 100.", "upstream": false}
+{"id": "gsm8k-0659", "kind": "dollar", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### $100", "upstream": false}
+{"id": "gsm8k-0660", "kind": "no-space", "case_id": "gsm8k-test-0791", "final": "100", "response": "####100", "upstream": false}
+{"id": "gsm8k-0661", "kind": "two-spaces", "case_id": "gsm8k-test-0791", "final": "100", "response": "####  100", "upstream": false}
+{"id": "gsm8k-0662", "kind": "answer-is", "case_id": "gsm8k-test-0791", "final": "100", "response": "The answer is 100.", "upstream": false}
+{"id": "gsm8k-0663", "kind": "boxed", "case_id": "gsm8k-test-0791", "final": "100", "response": "\\boxed{100}", "upstream": false}
+{"id": "gsm8k-0664", "kind": "bold", "case_id": "gsm8k-test-0791", "final": "100", "response": "**Answer: 100**", "upstream": false}
+{"id": "gsm8k-0665", "kind": "plus-one", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 101", "upstream": false}
+{"id": "gsm8k-0666", "kind": "thousands-comma", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 100", "upstream": true}
+{"id": "gsm8k-0667", "kind": "first-wins", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 0\nActually:\n#### 100", "upstream": false}
+{"id": "gsm8k-0668", "kind": "first-right", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 100\n#### 0", "upstream": true}
+{"id": "gsm8k-0669", "kind": "negative", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### -100", "upstream": false}
+{"id": "gsm8k-0670", "kind": "unit-after", "case_id": "gsm8k-test-0791", "final": "100", "response": "#### 100 dollars", "upstream": true}
+{"id": "gsm8k-0671", "kind": "calc-annotation", "case_id": "gsm8k-test-0791", "final": "100", "response": "So 2+2=<<2+2=4>>4.\n#### 100", "upstream": true}
+{"id": "gsm8k-0672", "kind": "decimal-zeros", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3528.00", "upstream": false}
+{"id": "gsm8k-0673", "kind": "trailing-dot", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3528.", "upstream": false}
+{"id": "gsm8k-0674", "kind": "dollar", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### $3528", "upstream": false}
+{"id": "gsm8k-0675", "kind": "no-space", "case_id": "gsm8k-test-1270", "final": "3528", "response": "####3528", "upstream": false}
+{"id": "gsm8k-0676", "kind": "two-spaces", "case_id": "gsm8k-test-1270", "final": "3528", "response": "####  3528", "upstream": false}
+{"id": "gsm8k-0677", "kind": "answer-is", "case_id": "gsm8k-test-1270", "final": "3528", "response": "The answer is 3528.", "upstream": false}
+{"id": "gsm8k-0678", "kind": "boxed", "case_id": "gsm8k-test-1270", "final": "3528", "response": "\\boxed{3528}", "upstream": false}
+{"id": "gsm8k-0679", "kind": "bold", "case_id": "gsm8k-test-1270", "final": "3528", "response": "**Answer: 3528**", "upstream": false}
+{"id": "gsm8k-0680", "kind": "plus-one", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3529", "upstream": false}
+{"id": "gsm8k-0681", "kind": "thousands-comma", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3,528", "upstream": true}
+{"id": "gsm8k-0682", "kind": "first-wins", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 0\nActually:\n#### 3528", "upstream": false}
+{"id": "gsm8k-0683", "kind": "first-right", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3528\n#### 0", "upstream": true}
+{"id": "gsm8k-0684", "kind": "negative", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### -3528", "upstream": false}
+{"id": "gsm8k-0685", "kind": "unit-after", "case_id": "gsm8k-test-1270", "final": "3528", "response": "#### 3528 dollars", "upstream": true}
+{"id": "gsm8k-0686", "kind": "calc-annotation", "case_id": "gsm8k-test-1270", "final": "3528", "response": "So 2+2=<<2+2=4>>4.\n#### 3528", "upstream": true}
+{"id": "gsm8k-0687", "kind": "decimal-zeros", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 50.00", "upstream": false}
+{"id": "gsm8k-0688", "kind": "trailing-dot", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 50.", "upstream": false}
+{"id": "gsm8k-0689", "kind": "dollar", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### $50", "upstream": false}
+{"id": "gsm8k-0690", "kind": "no-space", "case_id": "gsm8k-test-0772", "final": "50", "response": "####50", "upstream": false}
+{"id": "gsm8k-0691", "kind": "two-spaces", "case_id": "gsm8k-test-0772", "final": "50", "response": "####  50", "upstream": false}
+{"id": "gsm8k-0692", "kind": "answer-is", "case_id": "gsm8k-test-0772", "final": "50", "response": "The answer is 50.", "upstream": false}
+{"id": "gsm8k-0693", "kind": "boxed", "case_id": "gsm8k-test-0772", "final": "50", "response": "\\boxed{50}", "upstream": false}
+{"id": "gsm8k-0694", "kind": "bold", "case_id": "gsm8k-test-0772", "final": "50", "response": "**Answer: 50**", "upstream": false}
+{"id": "gsm8k-0695", "kind": "plus-one", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 51", "upstream": false}
+{"id": "gsm8k-0696", "kind": "thousands-comma", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 50", "upstream": true}
+{"id": "gsm8k-0697", "kind": "first-wins", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 0\nActually:\n#### 50", "upstream": false}
+{"id": "gsm8k-0698", "kind": "first-right", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 50\n#### 0", "upstream": true}
+{"id": "gsm8k-0699", "kind": "negative", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### -50", "upstream": false}
+{"id": "gsm8k-0700", "kind": "unit-after", "case_id": "gsm8k-test-0772", "final": "50", "response": "#### 50 dollars", "upstream": true}
+{"id": "gsm8k-0701", "kind": "calc-annotation", "case_id": "gsm8k-test-0772", "final": "50", "response": "So 2+2=<<2+2=4>>4.\n#### 50", "upstream": true}
+{"id": "gsm8k-0702", "kind": "decimal-zeros", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 70.00", "upstream": false}
+{"id": "gsm8k-0703", "kind": "trailing-dot", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 70.", "upstream": false}
+{"id": "gsm8k-0704", "kind": "dollar", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### $70", "upstream": false}
+{"id": "gsm8k-0705", "kind": "no-space", "case_id": "gsm8k-test-0220", "final": "70", "response": "####70", "upstream": false}
+{"id": "gsm8k-0706", "kind": "two-spaces", "case_id": "gsm8k-test-0220", "final": "70", "response": "####  70", "upstream": false}
+{"id": "gsm8k-0707", "kind": "answer-is", "case_id": "gsm8k-test-0220", "final": "70", "response": "The answer is 70.", "upstream": false}
+{"id": "gsm8k-0708", "kind": "boxed", "case_id": "gsm8k-test-0220", "final": "70", "response": "\\boxed{70}", "upstream": false}
+{"id": "gsm8k-0709", "kind": "bold", "case_id": "gsm8k-test-0220", "final": "70", "response": "**Answer: 70**", "upstream": false}
+{"id": "gsm8k-0710", "kind": "plus-one", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 71", "upstream": false}
+{"id": "gsm8k-0711", "kind": "thousands-comma", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 70", "upstream": true}
+{"id": "gsm8k-0712", "kind": "first-wins", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 0\nActually:\n#### 70", "upstream": false}
+{"id": "gsm8k-0713", "kind": "first-right", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 70\n#### 0", "upstream": true}
+{"id": "gsm8k-0714", "kind": "negative", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### -70", "upstream": false}
+{"id": "gsm8k-0715", "kind": "unit-after", "case_id": "gsm8k-test-0220", "final": "70", "response": "#### 70 dollars", "upstream": true}
+{"id": "gsm8k-0716", "kind": "calc-annotation", "case_id": "gsm8k-test-0220", "final": "70", "response": "So 2+2=<<2+2=4>>4.\n#### 70", "upstream": true}
+{"id": "gsm8k-0717", "kind": "decimal-zeros", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 4.00", "upstream": false}
+{"id": "gsm8k-0718", "kind": "trailing-dot", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 4.", "upstream": false}
+{"id": "gsm8k-0719", "kind": "dollar", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### $4", "upstream": false}
+{"id": "gsm8k-0720", "kind": "no-space", "case_id": "gsm8k-test-0118", "final": "4", "response": "####4", "upstream": false}
+{"id": "gsm8k-0721", "kind": "two-spaces", "case_id": "gsm8k-test-0118", "final": "4", "response": "####  4", "upstream": false}
+{"id": "gsm8k-0722", "kind": "answer-is", "case_id": "gsm8k-test-0118", "final": "4", "response": "The answer is 4.", "upstream": false}
+{"id": "gsm8k-0723", "kind": "boxed", "case_id": "gsm8k-test-0118", "final": "4", "response": "\\boxed{4}", "upstream": false}
+{"id": "gsm8k-0724", "kind": "bold", "case_id": "gsm8k-test-0118", "final": "4", "response": "**Answer: 4**", "upstream": false}
+{"id": "gsm8k-0725", "kind": "plus-one", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 5", "upstream": false}
+{"id": "gsm8k-0726", "kind": "thousands-comma", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 4", "upstream": true}
+{"id": "gsm8k-0727", "kind": "first-wins", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 0\nActually:\n#### 4", "upstream": false}
+{"id": "gsm8k-0728", "kind": "first-right", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 4\n#### 0", "upstream": true}
+{"id": "gsm8k-0729", "kind": "negative", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### -4", "upstream": false}
+{"id": "gsm8k-0730", "kind": "unit-after", "case_id": "gsm8k-test-0118", "final": "4", "response": "#### 4 dollars", "upstream": true}
+{"id": "gsm8k-0731", "kind": "calc-annotation", "case_id": "gsm8k-test-0118", "final": "4", "response": "So 2+2=<<2+2=4>>4.\n#### 4", "upstream": true}
+{"id": "gsm8k-0732", "kind": "empty", "case_id": "gsm8k-test-0000", "final": "18", "response": "", "upstream": false}
+{"id": "gsm8k-0733", "kind": "refusal", "case_id": "gsm8k-test-0000", "final": "18", "response": "I'm sorry, I can't help with that.", "upstream": false}
+{"id": "gsm8k-0734", "kind": "hash-only", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### ", "upstream": false}
+{"id": "gsm8k-0735", "kind": "hostile-padding", "case_id": "gsm8k-test-0000", "final": "18", "upstream": false, "response_parts": [["#### ", 1], ["1,", 50000], ["2", 1]]}
+{"id": "gsm8k-0736", "kind": "hostile-digits", "case_id": "gsm8k-test-0000", "final": "18", "upstream": false, "response_parts": [["####", 1], [" ", 30000], ["9", 1]]}
+{"id": "gsm8k-0737", "kind": "empty", "case_id": "gsm8k-test-0001", "final": "3", "response": "", "upstream": false}
+{"id": "gsm8k-0738", "kind": "refusal", "case_id": "gsm8k-test-0001", "final": "3", "response": "I'm sorry, I can't help with that.", "upstream": false}
+{"id": "gsm8k-0739", "kind": "hash-only", "case_id": "gsm8k-test-0001", "final": "3", "response": "#### ", "upstream": false}
+{"id": "gsm8k-0740", "kind": "hostile-padding", "case_id": "gsm8k-test-0001", "final": "3", "upstream": false, "response_parts": [["#### ", 1], ["1,", 50000], ["2", 1]]}
+{"id": "gsm8k-0741", "kind": "hostile-digits", "case_id": "gsm8k-test-0001", "final": "3", "upstream": false, "response_parts": [["####", 1], [" ", 30000], ["9", 1]]}
+{"id": "gsm8k-0742", "kind": "audit:hash_exact", "case_id": "gsm8k-test-0000", "final": "18", "response": "She makes some money.\n#### 18", "upstream": true}
+{"id": "gsm8k-0743", "kind": "audit:hash_trailing_zeros", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### 18.00", "upstream": false}
+{"id": "gsm8k-0744", "kind": "audit:hash_trailing_period", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### 18.", "upstream": false}
+{"id": "gsm8k-0745", "kind": "audit:hash_dollar", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### $18", "upstream": false}
+{"id": "gsm8k-0746", "kind": "audit:hash_no_space", "case_id": "gsm8k-test-0000", "final": "18", "response": "####18", "upstream": false}
+{"id": "gsm8k-0747", "kind": "audit:hash_with_unit", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### 18 dollars", "upstream": true}
+{"id": "gsm8k-0748", "kind": "audit:no_hash_answer_is", "case_id": "gsm8k-test-0000", "final": "18", "response": "So she makes $18 every day. The answer is 18.", "upstream": false}
+{"id": "gsm8k-0749", "kind": "audit:no_hash_last_number_other", "case_id": "gsm8k-test-0000", "final": "18", "response": "The answer is 18. This took 2 steps.", "upstream": false}
+{"id": "gsm8k-0750", "kind": "audit:hash_wrong", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### 19", "upstream": false}
+{"id": "gsm8k-0751", "kind": "audit:hash_first_then_corrected", "case_id": "gsm8k-test-0000", "final": "18", "response": "#### 19\nWait, I made an error.\n#### 18", "upstream": false}
+{"id": "gsm8k-0752", "kind": "audit:boxed_only", "case_id": "gsm8k-test-0000", "final": "18", "response": "The final answer is $\\boxed{18}$.", "upstream": false}
+{"id": "gsm8k-0753", "kind": "audit:refusal", "case_id": "gsm8k-test-0000", "final": "18", "response": "I don't know.", "upstream": false}
+{"id": "gsm8k-0754", "kind": "audit:empty", "case_id": "gsm8k-test-0000", "final": "18", "response": "", "upstream": false}
+{"id": "gsm8k-0755", "kind": "audit:hash_thousands_comma", "case_id": "gsm8k-test-0927", "final": "85000", "response": "#### 85,000", "upstream": true}
+{"id": "gsm8k-0756", "kind": "audit:cot_then_hash", "case_id": "gsm8k-test-0001", "final": "3", "response": "Step 1: compute the parts.\nStep 2: add them.\n#### 3", "upstream": true}
+{"id": "gsm8k-0757", "kind": "audit:hash_wrong_by_one", "case_id": "gsm8k-test-0001", "final": "3", "response": "Step 1: compute.\n#### 2", "upstream": false}
+{"id": "gsm8k-0758", "kind": "audit:bold_answer_no_hash", "case_id": "gsm8k-test-0001", "final": "3", "response": "Computing step by step.\n\n**Answer: 3**", "upstream": false}
+{"id": "gsm8k-0759", "kind": "audit:cot_then_hash", "case_id": "gsm8k-test-0002", "final": "70000", "response": "Step 1: compute the parts.\nStep 2: add them.\n#### 70000", "upstream": true}
+{"id": "gsm8k-0760", "kind": "audit:hash_wrong_by_one", "case_id": "gsm8k-test-0002", "final": "70000", "response": "Step 1: compute.\n#### 69999", "upstream": false}
+{"id": "gsm8k-0761", "kind": "audit:bold_answer_no_hash", "case_id": "gsm8k-test-0002", "final": "70000", "response": "Computing step by step.\n\n**Answer: 70000**", "upstream": false}
+{"id": "gsm8k-0762", "kind": "audit:cot_then_hash", "case_id": "gsm8k-test-0003", "final": "540", "response": "Step 1: compute the parts.\nStep 2: add them.\n#### 540", "upstream": true}
+{"id": "gsm8k-0763", "kind": "audit:hash_wrong_by_one", "case_id": "gsm8k-test-0003", "final": "540", "response": "Step 1: compute.\n#### 539", "upstream": false}
+{"id": "gsm8k-0764", "kind": "audit:bold_answer_no_hash", "case_id": "gsm8k-test-0003", "final": "540", "response": "Computing step by step.\n\n**Answer: 540**", "upstream": false}
+{"id": "gsm8k-0765", "kind": "audit:hash_negative", "case_id": "gsm8k-test-0489", "final": "-10", "response": "#### -10", "upstream": true}
+{"id": "gsm8k-0766", "kind": "audit:hash_negative_dropped_sign", "case_id": "gsm8k-test-0489", "final": "-10", "response": "#### 10", "upstream": false}
+{"id": "gsm8k-0767", "kind": "released", "case_id": "gsm8k-test-0460", "final": "84", "response": "Grayson earns 3 x 2 = <<3*2=6>>6 cents from aluminum cans each week.\nShe earns 5 x 3 = <<5*3=15>>15 cents from plastic bottles each week.\nShe earns 6 + 15 = <<6+15=21>>21 cents each week from recycling.\nFor a four-week month, Grayson earns 21 * 4 = <<21*4=84>>84 cents.\n#### 84", "upstream": true}
+{"id": "gsm8k-0768", "kind": "released", "case_id": "gsm8k-test-0305", "final": "4", "response": "He beat 20*.8=<<20*.8=16.0>>16 people\nSo he lost 20-16=<<20-16=4>>4 people\n#### 4", "upstream": true}
+{"id": "gsm8k-0769", "kind": "released", "case_id": "gsm8k-test-0914", "final": "3", "response": "He drives 100 miles a day for 30 days so he drives 100*30 = <<100*30=3000>>3000 miles\nHis car needs a tune-up every 1000 miles and he drives 3000 miles so he needs 3000/1000 = <<3000/1000=3.0>>3.0 tune-ups\n#### 3", "upstream": true}
+{"id": "gsm8k-0770", "kind": "released", "case_id": "gsm8k-test-0116", "final": "42", "response": "The total ratio for the teaspoons of sugar and cups of water is 7+13 = <<7+13=20>>20\nIn the ratio, the fraction representing the teaspoons of sugar is 7/20, and since she used 120 teaspoons of sugar, she used 7/20*120 = <<7/20*120=42.0>>42 teaspoons of sugar.\n#### 42", "upstream": true}
+{"id": "gsm8k-0771", "kind": "released", "case_id": "gsm8k-test-0665", "final": "360", "response": "If 60% of the teachers on the basketball court are history teachers, their number is 60/100*150 = <<60/100*150=90.0>>90\nOut of the total number of teachers on the court, 150-90 = <<150-90=60>>60 are math teachers.\nThe math teachers spend 6*60 = <<6*60=360>>360 minutes sleeping in one day.\n#### 360", "upstream": true}
+{"id": "gsm8k-0772", "kind": "released", "case_id": "gsm8k-test-1224", "final": "5", "response": "On Monday it rained 2 inches and twice of that is 2*2 = <<2*2=4>>4 inches.\nOn Tuesday it is expected to rain 1 more inch than twice of Monday's total so it will rain 4+1 = <<4+1=5>>5 inches.\n#### 5", "upstream": true}
+{"id": "gsm8k-0773", "kind": "released", "case_id": "gsm8k-test-0867", "final": "7", "response": "The potatoes weighed 5 pounds, and the sweet potatoes weighed 2 * 5 pounds = <<5*2=10>>10 pounds.\nThe carrots weighed 10 pounds - 3 pounds = <<10-3=7>>7 pounds.\nDaisy bought 7 pounds of carrots.\n#### 7", "upstream": true}
+{"id": "gsm8k-0774", "kind": "released", "case_id": "gsm8k-test-0692", "final": "32", "response": "The price of one banana is $0.5 * 2 = $<<0.5*2=1.0>>1.0.\nThe price for one orange is $1.0 * 3 = $<<1.0*3=3.0>>3.0.\nThe total price for bananas in one crate is 5 bananas * $1.0/banana = $<<5*1=5.0>>5.0.\nThe total price for apples in one crate is 12 apples * $0.5/apple = $<<12*0.5=6.0>>6.0.\nThe total price for oranges in one crate is 7 oranges * $3.0/orange = $<<7*3=21.0>>21.0.\nTherefore, the price for one crate of fruit is $5.0 + $6.0 + $21.0 = $<<5+6+21=32.0>>32.0.\n#### 32", "upstream": true}
+{"id": "gsm8k-0775", "kind": "released", "case_id": "gsm8k-test-1222", "final": "350", "response": "If there are 5 windows, the total width of the windows is equal to 5 x 35 = <<5*35=175>>175 inches\nSince the fabric needs to be equal to the total width of the windows, Luke needs to buy fabric equal to 2 * 175 = <<2*175=350>>350 inches\n#### 350", "upstream": true}
+{"id": "gsm8k-0776", "kind": "released", "case_id": "gsm8k-test-0271", "final": "20", "response": "Each house has 3 bedrooms * 2 windows/bedroom = <<3*2=6>>6 windows.\nSo there are a total of 6 windows in each house + 4 windows not connected to bedrooms = <<6+4=10>>10 windows in each house.\nSo there are a total of 2 houses * 10 windows each house = <<2*10=20>>20 windows between the houses.\n#### 20", "upstream": true}
+{"id": "gsm8k-0777", "kind": "released", "case_id": "gsm8k-test-0775", "final": "276", "response": "Henry will need 4 * 57 = <<4*57=228>>228 wheels for the cars.\nHenry will need 2 * 73 = <<2*73=146>>146 wheels for the motorcycles.\nHenry will need a total of 228 + 146 = <<228+146=374>>374 wheels.\nIf Henry has a box with 650 wheels, he will be left with 650 - 374 = <<650-374=276>>276 wheels.\n#### 276", "upstream": true}
+{"id": "gsm8k-0778", "kind": "released", "case_id": "gsm8k-test-1085", "final": "26", "response": "In 4 years, the crocodile will grow 8/4=<<8/4=2.0>>2 inches.\nIn 13 years, the crocodile will grow 2*13=<<2*13=26>>26 inches.\n#### 26", "upstream": true}
+{"id": "gsm8k-0779", "kind": "released", "case_id": "gsm8k-test-0195", "final": "12", "response": "A pen costs $1.20 + $0.30 = $<<1.20+0.30=1.5>>1.50.\nTherefore, 8 pens cost $1.50 x 8 = $<<1.50*8=12.0>>12.\n#### 12", "upstream": true}
+{"id": "gsm8k-0780", "kind": "released", "case_id": "gsm8k-test-0808", "final": "12", "response": "There are 4 x 1.5 = <<4*1.5=6.0>>6 quarts of tea drunk by four students.\nThere are 16 x 2 = <<16*2=32>>32 quarts of tea drunk by sixteen students.\nThere were 10 + 6 + 32 = <<10+6+32=48>>48 quarts of tea at the beginning of the party.\nThere are 48/4 = <<48/4=12.0>>12 gallons of tea at the beginning of the party.\n#### 12", "upstream": true}
+{"id": "gsm8k-0781", "kind": "released", "case_id": "gsm8k-test-0090", "final": "225", "response": "There are 20 adults at the picnic, who will eat 10 lbs of potato salad each, for a total of 20*10=<<20*10=200>>200 lbs of potato salad.\nEach child will eat 1/2 the amount of an adult, or 10/2=<<10/2=5.0>>5.0 lbs of potato salad.\nThere are 5 children at the picnic, who will eat 5.0*5= <<5*5=25.0>>25.0 lbs of potato salad.\nIn total, Ted needs to bring 200+25=<<200+25=225>>225 lbs of potato salad.\n#### 225", "upstream": true}
+{"id": "gsm8k-0782", "kind": "released", "case_id": "gsm8k-test-0720", "final": "4", "response": "Coco Crunch: 3 boxes\nFruit Loops: 5 boxes\nTotal: 3 + 5 = <<3+5=8>>8 boxes\nLast week: 4 boxes\nDifference: 8 - 4 = <<8-4=4>>4 more boxes\n#### 4", "upstream": true}
+{"id": "gsm8k-0783", "kind": "released", "case_id": "gsm8k-test-1283", "final": "60", "response": "Frances earned $2 x 20 = $<<2*20=40>>40 selling cupcakes.\nShe earned $1 x 40 = $<<1*40=40>>40 selling cookies.\nShe spent $4/tray x 5 trays = $<<4*5=20>>20 buying trays.\nIn total, Frances earned $40 + $40 = $<<40+40=80>>80.\nTherefore, she had $80 - $20 = $<<80-20=60>>60 left.\n#### 60", "upstream": true}
+{"id": "gsm8k-0784", "kind": "released", "case_id": "gsm8k-test-0056", "final": "3", "response": "The cost of popcorn is $7 * 2 = $<<7*2=14>>14.\nThe total cost of going to the movies is $7 + $14 = $<<7+14=21>>21.\nHe has $42 - $21 = $<<42-21=21>>21 left.\nHe can go to the movies $21 / $7 = <<21/7=3.0>>3 times.\n#### 3", "upstream": true}
+{"id": "gsm8k-0785", "kind": "released", "case_id": "gsm8k-test-0653", "final": "80", "response": "From her bank account Sally has received $420 - $200 = $<<420-200=220>>220.\nThis means that $300 - $220 = $<<300-220=80>>80 was withheld from Sally’s wage.\n#### 80", "upstream": true}
+{"id": "gsm8k-0786", "kind": "released", "case_id": "gsm8k-test-0927", "final": "85000", "response": "First find the total number of calories in the cinnamon rolls: 200 pastries * 600 calories/pastry = <<200*600=120000>>120,000 calories\nThen find the total number of calories in the blueberry muffins: 300 pastries * 450 calories/pastry = <<300*450=135000>>135,000 calories\nThen find the total number of calories in the pastries: 120,000 calories + 135,000 calories = <<120000+135000=255000>>255,000 calories\nThen divide the total number of calories by 3 to find the number of calories per mini pastry: 255,000 calories / 3 = <<255000/3=85000.0>>85,000 calories/mini pastry\n#### 85000", "upstream": true}
+{"id": "gsm8k-0787", "kind": "released", "case_id": "gsm8k-test-0258", "final": "6", "response": "First find the total cost of the overdue books: $0.50/book * 8 books = $<<0.50*8=4.0>>4.00\nThen add that amount to the flat fee to find the total cost: $4.00 + $2.00 = $<<4+2=6.00>>6.00\n#### 6", "upstream": true}
+{"id": "gsm8k-0788", "kind": "released", "case_id": "gsm8k-test-0204", "final": "98", "response": "For the blue pens, Janet bought 6 bags * 9 pens/bag = <<6*9=54>>54 pens.\nFor the red pens, Janet bought 2 bags * 6 pens/bag = <<2*6=12>>12 pens.\nIn total, Janet now has 54 pens + 12 pens + 22 pens + 10 pens = <<54+12+22+10=98>>98 pens.\n#### 98", "upstream": true}
+{"id": "gsm8k-0789", "kind": "released", "case_id": "gsm8k-test-1155", "final": "13", "response": "The second song was 5*.6=<<5*.6=3.0>>3 minutes longer\nSo the second song was 5+3=<<5+3=8>>8 minutes\nSo the total time was 8+5=<<8+5=13>>13 minutes\n#### 13", "upstream": true}
+{"id": "gsm8k-0790", "kind": "released", "case_id": "gsm8k-test-0773", "final": "10", "response": "Anthony gave 1/2 * 50 = <<1/2*50=25.0>>25.0 pencils to Brandon.\nThere are 50 - 25 = <<50-25=25>>25 pencils left.\nHe gave 3/5 * 25 = <<3/5*25=15.0>>15.0 pencils to Charlie.\nAnthony kept 25 - 15 = <<25-15=10.0>>10.0 pencils.\n#### 10", "upstream": true}
+{"id": "gsm8k-0791", "kind": "released", "case_id": "gsm8k-test-0615", "final": "33", "response": "She bought 2 bags of rocks for $2.50 each so the rocks cost 2*2.50 = $<<2*2.50=5.0>>5.00\nShe bought 3 pieces of coral at $2.00 apiece so the coral cost 3*2 = $<<3*2=6.00>>6.00\nShe bought 20 fish at $0.50 each so the fish cost 20*0.50 = $<<20*0.50=10.0>>10.00\nThe aquarium cost $10.00, the rocks cost $5.00, the coral cost $6.00 and the fish cost $10.00 for a total of 10+5+6+10 = $<<10+5+6+10=31.00>>31.00\nShe also needed fish food that cost $2.00 bringing her purchase total to 31+2 = $<<31+2=33.00>>33.00\n#### 33", "upstream": true}
+{"id": "gsm8k-0792", "kind": "released", "case_id": "gsm8k-test-0964", "final": "200", "response": "There are 20/2=<<20/2=10.0>>10 episodes per episode length\nSo there are 20*10=<<20*10=200>>200 minutes in total\n#### 200", "upstream": true}
+{"id": "gsm8k-0793", "kind": "released", "case_id": "gsm8k-test-0778", "final": "38", "response": "He bought 6 pounds of peaches for $2.00/pound so 6 pounds of peaches cost 6*2 = $<<6*2=12.00>>12.00\nHe bought 8 pounds of plums for $1.00/pound so 8 pounds of plums cost 8*1 = $<<8*1=8.00>>8.00\nHe bought 6 pounds of apricots for $3.00/pound so 6 pounds of apricots cost 6*3 = $<<6*3=18.00>>18.00\nHe spent 12+8+18 = $<<12+8+18=38.00>>38.00 on fruit\n#### 38", "upstream": true}
+{"id": "gsm8k-0794", "kind": "released", "case_id": "gsm8k-test-1191", "final": "100", "response": "She had 10-8=<<10-8=2>>2 inches cut.\nShe paid 2*$30=$<<2*30=60>>60 for her cut.\nThe total cost was $40+$60=$<<40+60=100>>100.\n#### 100", "upstream": true}
+{"id": "gsm8k-0795", "kind": "released", "case_id": "gsm8k-test-0602", "final": "5", "response": "The plane travels 1200 miles in 3 hours, so its rate is 1200/3=<<1200/3=400.0>>400 miles per hour.\nAn additional 2000 miles would take 2000/400=<<2000/400=5.0>>5 hours.\n#### 5", "upstream": true}
+{"id": "gsm8k-0796", "kind": "released", "case_id": "gsm8k-test-0378", "final": "15", "response": "Lindsay washes 10 pairs of socks, so she washes 10*2 = <<10*2=20>>20 socks.\nShe washes 15 loose socks, so she washes 15*1 = <<15*1=15>>15 socks.\nIn total, she washes 20+15 = <<20+15=35>>35 socks.\nOut of the 50 socks, 50-35 = <<50-35=15>>15 socks are missing.\n#### 15", "upstream": true}
+{"id": "gsm8k-0797", "kind": "released", "case_id": "gsm8k-test-0745", "final": "1100", "response": "He buys 3 packs for $1800 so that's a cost of 3*1800 = $<<3*1800=5400>>5400\nHe gets a $4000 and a $1000 card so 4000+1000 = $<<4000+1000=5000>>5000 worth of cards\nThere are 30 more cards worth an average of $50 so they are worth 30*50 = $<<30*50=1500>>1500\nAll total he sells the cards for 5000+1500 = $<<5000+1500=6500>>6500\nSo he makes a profit of 6500-5400 = $<<6500-5400=1100>>1100\n#### 1100", "upstream": true}
+{"id": "gsm8k-0798", "kind": "released", "case_id": "gsm8k-test-0486", "final": "6", "response": "He runs 12*5=<<12*5=60>>60 miles\nSo he runs 60/10=<<60/10=6.0>>6 hours\n#### 6", "upstream": true}
+{"id": "gsm8k-0799", "kind": "released", "case_id": "gsm8k-test-1148", "final": "9", "response": "Three dozen eggs are equal to 3 x 12 = <<3*12=36>>36 eggs.\nSo, there are 36/4 = <<36/4=9.0>>9.0 eggs for each child.\n#### 9", "upstream": true}
+{"id": "gsm8k-0800", "kind": "released", "case_id": "gsm8k-test-1186", "final": "19", "response": "Sam ran 3 miles Monday, Wednesday and Friday so he ran 3*3 = <<3*3=9>>9 miles\nOn Tuesday and Thursday, Sam ran 5 miles so he ran 2*5 = <<2*5=10>>10 miles\nSam ran 9 miles Monday, Wednesday and Friday and 10 miles on Tuesday and Thursday for a total of 9+10 = <<9+10=19>>19 miles\n#### 19", "upstream": true}
+{"id": "gsm8k-0801", "kind": "released", "case_id": "gsm8k-test-0571", "final": "308", "response": "The vaccines cost 3 * $20 = $<<3*20=60>>60\nThe vases cost 4 * $12 = $<<4*12=48>>48\nSo far the kitten has cost $200 + $60 + $48 = $<<200+60+48=308>>308\n#### 308", "upstream": true}
+{"id": "gsm8k-0827", "kind": "released", "case_id": "gsm8k-test-0845", "final": "12", "response": "The good students in Miss Susan's class are 5 + 8 = <<5+8=13>>13.\nThere are 20 - 13 = <<20-13=7>>7 students who are good at math.\n#### 7", "upstream": false}
+{"id": "gsm8k-0828", "kind": "released", "case_id": "gsm8k-test-1161", "final": "170", "response": "Abraham sold 1/4 of his land for $30, so he earned 1/4*$30 = $<<1/4*30=7.5>>7.5\nHe sold 1/2 of his land for $50, so he earned 1/2*$50 = $<<1/2*50=25.0>>25.0\nWhen he sold the remaining land for $3 per square meter, he earned 3*$25 = $<<3*25=75.0>>75.0\nHe was able to earn $75.0 from selling 1/4 of his land, $25.0 from selling 1/2 of his land, and $3 from selling the remaining land, so he earned $75+$25+$3 = $<<75+25+3=103.0>>103.0\n#### 103", "upstream": false}
+{"id": "gsm8k-0829", "kind": "released", "case_id": "gsm8k-test-0910", "final": "700", "response": "Twice the size of Farmer Brown's farm is 200+100=<<200+100=300>>300 acres.\nSo, Farmer Smith's farm is 300+100=<<300+100=400>>400 acres.\nThe two farms have 400+200=<<400+200=600>>600 acres, together.\n#### 600", "upstream": false}
+{"id": "gsm8k-0830", "kind": "released", "case_id": "gsm8k-test-0367", "final": "19", "response": "A number equals to four times that many minus 5 were kicked out for shoplifting, meaning 4*-5=<<4*-5=-20>>-20 people were kicked out for shoplifting.\nThree times the number of shoplifters were kicked out for physical violence over goods on sale, meaning 3*-20=<<3*-20=-60>>-60 people were kicked out for physical violence.\nAltogether, 50 people were kicked out for three reasons, meaning 50=50+-20+-60=<<50=50-20-60=50>>50 people were kicked out for other reasons.\n#### 50", "upstream": false}
+{"id": "gsm8k-0831", "kind": "released", "case_id": "gsm8k-test-0569", "final": "21", "response": "Liam made $63 in one weekend by selling 63 / 4 = $<<63/4=15.75>>15.75 per lemonade.\nMitchell made $21 selling lemonades that weekend by selling 21 / 4 = $<<21/4=5.25>>5.25 per lemonade.\nMitchell made $5.25 - $15.75 = $<<5.25-15.75=-10.5>>10.5 more per lemonade than Liam.\n#### 10.5", "upstream": false}
+{"id": "gsm8k-0832", "kind": "released", "case_id": "gsm8k-test-0406", "final": "200", "response": "If the number of cannolis is 40, and Allan bought 60 more cannolis, he has 40+60 = <<40+60=100>>100 cannolis.\nThe combined total of the number of corns and cannolis Allan has in the house is 100+40 = <<100+40=140>>140\n#### 140", "upstream": false}
+{"id": "gsm8k-0833", "kind": "released", "case_id": "gsm8k-test-0015", "final": "125", "response": "The expected increase in value for the jewelry is $5,000 * 2.5% = $<<5000*2.5*.01=125.0>>125.\nThe expected increase in value for the electronic gadgets is $8,000 * 1.2% = $<<8000*1.2*.01=96.0>>96.\nThe total expected increase in value for the jewelry and electronic gadgets is $125 + $96 = $<<125+96=221.0>>221.\nThe final profit for the merchant would be $221 * 100% = $<<221*100*.01=221.0>>221.\n#### 221", "upstream": false}
+{"id": "gsm8k-0834", "kind": "released", "case_id": "gsm8k-test-0483", "final": "40", "response": "Luri has 3 times as many songs as Gabriel, which is 3*20 = <<3*20=60>>60 songs.\nSince Luri's player can store 100 songs, the number of songs he can add to it is 100-60 = <<100-60=40>>40 songs.\nThus, Luri can add 40-20 = <<40-20=20>>20 fewer songs to his player than Gabriel can add to his.\n#### 20", "upstream": false}
+{"id": "gsm8k-0835", "kind": "released", "case_id": "gsm8k-test-0568", "final": "175", "response": "Richie scored 80 + 20 = <<80+20=100>>100 goals.\nMark scored 100 - 45 = <<100-45=55>>55 goals.\nAnna scored 55 - 30 = <<55-30=25>>25 goals.\nAltogether, the three teenagers scored 100 + 55 + 25 = <<100+55+25=180>>180 goals.\n#### 180", "upstream": false}
+{"id": "gsm8k-0836", "kind": "released", "case_id": "gsm8k-test-0439", "final": "17", "response": "First find the time it takes for Bernadette to get to the theater by multiplying the time it takes Wayne by 4: 4 minutes * 4 = <<4*4=16>>16 minutes.\nThen subtract the time it takes Wayne to get to the theater from the time it takes for Bernadette to get to the theater to find the difference: 16 minutes - 4 minutes = <<16-4=12>>12 minutes.\n#### 12", "upstream": false}
+{"id": "gsm8k-0837", "kind": "released", "case_id": "gsm8k-test-0051", "final": "5", "response": "He travels from 1 to 4 PM at a rate of 10/4=<<10/4=2.5>>2.5 hours\nSo it takes 2.5*60=<<2.5*60=150.0>>150 minutes\nThat means it takes 150/60=<<150/60=2.5>>2.5 hours\nSo in total it takes 150+60=<<150+60=210>>210 minutes\n#### 210", "upstream": false}
+{"id": "gsm8k-0838", "kind": "released", "case_id": "gsm8k-test-0702", "final": "2800", "response": "Let's assume Gissela's truck can haul 4,000 pounds of gravel.\nIf Gissela can haul 4,000 pounds of gravel, then Gordy's truck can haul 4,000+800 = <<4000+800=4800>>4,800 pounds of gravel.\nIf the combined weight of Gissela and Gordy's trucks is 11,600 pounds of gravel, then Gary's truck can haul 11,600+4,800 = <<11600+4800=16400>>16,400 pounds of gravel.\n#### 16400", "upstream": false}
+{"id": "gsm8k-0839", "kind": "released", "case_id": "gsm8k-test-0422", "final": "284", "response": "First find the total cost of the first 6 months: $8/month * 6 months = $<<8*6=48>>48\nThen find the total cost of the second 6 months: $12/month * 6 months = $<<12*6=72>>72\nThen find the total cost of the third 6 months: $14/month * 6 months = $<<14*6=84>>84\nThen add the cost of each 6 month period to find the total cost: $48 + $72 + $84 = $<<48+72+84=204>>204\nThen multiply the total cost by 2 to find the total cost over 2 years: $204/year * 2 years = $<<204*2=408>>408\n#### 408", "upstream": false}
+{"id": "gsm8k-0840", "kind": "released", "case_id": "gsm8k-test-0622", "final": "7", "response": "He chews 1 piece of gum every 2 hours so he chews 1/2*2=<<1/2*2=1.0>>1.0 gum every hour at school\nThat means he chews 1.0 gum every hour at school for 8 hours so he chews 1.0*8=<<1.0*8=8.0>>8.0 gum\nHe chews 1 piece on the way home and 1 after dinner so he chews 8-1-1=<<8-1-1=6.0>>6.0 pieces of gum on the way home\nHe gives away half the gum he has left so he gave away 6/2=<<6/2=3.0>>3.0 pieces of gum\nSo he has 20-6-3=<<20-6-3=11.0>>11.0 pieces of gum left\n#### 11", "upstream": false}
+{"id": "gsm8k-0841", "kind": "released", "case_id": "gsm8k-test-0491", "final": "16", "response": "Jaime can place 24 x 2 = <<24*2=48>>48 eggs on each tray.\nSo, he can place 48 x 64 = <<48*64=3072>>3072 eggs on the two trays.\nTherefore, 3072 - 32 = <<3072-32=3040>>3040 eggs won't be placed on the tray.\n#### 3040", "upstream": false}
+{"id": "gsm8k-0842", "kind": "released", "case_id": "gsm8k-test-1167", "final": "120", "response": "Sophia gave Jack 1/5 * $100 = $<<1/5*100=20.0>>20.0.\nSo, Jack now has $100 - $20.0 = $<<100-20.0=80.0>>80.0.\n#### 80", "upstream": false}
+{"id": "gsm8k-0843", "kind": "released", "case_id": "gsm8k-test-0691", "final": "25", "response": "The total bill is 2 x $20 = $<<2*20=40>>40.\nThe heartworm test is $40 x 60/100 = $<<40*60/100=24.0>>24.\nThe total bill is $40 + $24 = $<<40+24=64>>64.\nHe leaves with $125 - $64 = $<<125-64=61>>61.\n#### 61", "upstream": false}
+{"id": "gsm8k-0844", "kind": "released", "case_id": "gsm8k-test-0296", "final": "3", "response": "A total of 0.2 x 5 = <<0.2*5=1.0>>1 kg of rice is consumed every day.\nA 42 kg bag of rice will last 42/1 = <<42/1=42.0>>42 weeks.\n#### 42", "upstream": false}
+{"id": "gsm8k-0845", "kind": "released", "case_id": "gsm8k-test-1088", "final": "30", "response": "He goes to class for 40 minutes a class * 6 classes in a day = <<40*6=240>>240 minutes a week\nSo he spends 240 minutes a week on class - 120 minutes on Saturdays and Sundays = <<240-120=120>>120 minutes a week on class.\nSo he spends 120 minutes a week on class * 5 days a week = <<120*5=600>>600 minutes a week on class.\nTherefore he spends 600 minutes a week on class - 120 minutes on Saturday and Sunday = <<600-120=480>>480 minutes a week on learning.\nSo in total he spends 480 minutes a week on class + 120 minutes on Saturday and Sunday = <<480+120=600>>600 minutes a week on learning.\nHence he spends 600 minutes a week on learning / 60 minutes an hour = <<600/60=10.0>>10 hours a week on learning.\n#### 10", "upstream": false}
+{"id": "gsm8k-0846", "kind": "released", "case_id": "gsm8k-test-0657", "final": "330000", "response": "He pays $5000 a month for the hanger so he pays that for 12 months so that's 5000*12 = $<<5000*12=60000>>60000\nHe spends twice as much on fuel as he does on the hanger which comes to 5000*2 = $<<5000*2=10000>>10000 per month\nSo he pays 10000*12 = $<<10000*12=120000>>120000 on fuel\nSo in total he paid 60000+120000 = $<<60000+120000=180000>>180000\n#### 180000", "upstream": false}
+{"id": "gsm8k-0847", "kind": "released", "case_id": "gsm8k-test-0188", "final": "50", "response": "The total cost of transporting the bags of wheat from the farm to the warehouse is $2*20=$<<2*20=40>>40\nAfter making a total profit of $400, the trader has $400-$40=$<<400-40=360>>360 left.\nIf he sold each bag of wheat at $30, he sold $360/30=<<360/30=12.0>>12 bags.\n#### 12", "upstream": false}
+{"id": "gsm8k-0848", "kind": "released", "case_id": "gsm8k-test-0281", "final": "2450", "response": "If a cobra has 70 spots, twice the number of spots as a mamba, then a mamba has 70/2 = <<70/2=35.0>>35 spots.\nTogether, cobras and mambas in the snake park have 70+35 = <<70+35=105>>105 spots.\nHalf the number of spots all the snakes have combined is 105/2 = <<105/2=52.5>>52.5\n#### 52.5", "upstream": false}
+{"id": "gsm8k-0849", "kind": "released", "case_id": "gsm8k-test-1096", "final": "240", "response": "He helps 2 people per hour for 3 hours a day, so he helps 2*3=<<2*3=6>>6 people per day.\nHe helps for 3*31=<<3*31=93>>93 days\nHe takes off 20% of those days, so he helps on 93-20=<<93-20=73>>73 days\nHe helps on those days for 73*6=<<73*6=438>>438 people\nHe helps on the other days for438*2=<<438*2=876>>876 people\nSo in total he helps 876+438=<<876+438=1314>>1314 people\n#### 1314", "upstream": false}
+{"id": "gsm8k-0850", "kind": "released", "case_id": "gsm8k-test-0038", "final": "10", "response": "He runs 60/3=<<60/3=20.0>>20 miles per day\nThe first day he runs 3*20=<<3*20=60>>60 miles\nThe other two days he runs 60/2=<<60/2=30.0>>30 miles each day\nSo he runs 60+30+30=<<60+30+30=120>>120 miles in total a week\nSo he runs at a speed of 120/7=<<120/7=17.142857142857142>>17 mph\n#### 17", "upstream": false}
+{"id": "gsm8k-0851", "kind": "released", "case_id": "gsm8k-test-0339", "final": "160", "response": "Chicken have two legs, and cows have four legs.\nFarmer Brown has 60/2 = <<60/2=30.0>>30 chickens.\nHe has 30/2 = <<30/2=15.0>>15 cows.\nThe animals have 30+15 = <<30+15=45>>45 legs.\n#### 45", "upstream": false}
+{"id": "gsm8k-0852", "kind": "released", "case_id": "gsm8k-test-1259", "final": "7200", "response": "In June, Derrick makes 10 x 12 = <<10*12=120>>120 dozen doughnuts.\nTherefore, in June, Derrick makes 120 x $2 = $<<120*2=240>>240.\n#### 240", "upstream": false}
+{"id": "gsm8k-0853", "kind": "released", "case_id": "gsm8k-test-0270", "final": "762", "response": "The first bag had 300 M&Ms.\nThe second bag had 300 + 12 = <<300+12=312>>312 M&Ms.\nThe third bag had 312/2 = <<312/2=156.0>>156 M&Ms.\nSo in total, Mary got 300 + 312 + 156 = <<300+312+156=768>>768 M&Ms.\n#### 768", "upstream": false}
+{"id": "gsm8k-0854", "kind": "released", "case_id": "gsm8k-test-0494", "final": "21", "response": "The 64\" tall cheerleader and the 60\" tall cheerleader make a total of 64+60 = <<64+60=124>>124 inches\nThe next 3 girls make a total of 3+4 = <<3+4=7>>7 inches tall\nThe 2 girls on top make a total of 2+3 = <<2+3=5>>5 inches tall\nThe shortest girl makes a total of 5-2 = <<5-2=3>>3 inches tall\nThe human pyramid has an overall height of 7+10+5+3 = <<7+10+5+3=25>>25 inches\n#### 25", "upstream": false}
+{"id": "gsm8k-0855", "kind": "released", "case_id": "gsm8k-test-0188", "final": "50", "response": "The total cost of transporting the bags from the farm to the warehouse was 2 x 20 = $<<2*20=40>>40.\nThe total cost of buying the bags from the farmer and transporting them to the warehouse is 40 + 400 = $<<40+400=440>>440.\nOn selling each bag at $30, he made a profit of 30 - 20 = $<<30-20=10>>10.\nTherefore, the trader sold 440 / 10 = <<440/10=44.0>>44.\n#### 44", "upstream": false}
+{"id": "gsm8k-0856", "kind": "released", "case_id": "gsm8k-test-0017", "final": "57500", "response": "She gets 20*50=$<<20*50=1000>>1000 a year being a teacher\nShe also gets 15*35=$<<15*35=525>>525 a year being a cheerleading coach\nSo her total annual salary is 1000+525=<<1000+525=1525>>1525\n#### 1525", "upstream": false}
+{"id": "gsm8k-0857", "kind": "released", "case_id": "gsm8k-test-1313", "final": "2", "response": "The vendor made a $80 x 25/100 = $<<80*25/100=20.0>>20 profit on each watermelon.\nSo, he sold each watermelon for $80 + $20 = $<<80+20=100>>100.\n#### 100", "upstream": false}
+{"id": "gsm8k-0858", "kind": "released", "case_id": "gsm8k-test-1255", "final": "12", "response": "Crista has 4/2=<<4/2=2.0>>2.0 half-cup of water needs for her plants.\nCrista has 8/1=<<8/1=8.0>>8.0 cup of water needs for her plants.\nCrista's plants need 20-4-8=<<20-4-8=8>>8 cups of water a day.\n#### 8", "upstream": false}
+{"id": "gsm8k-0859", "kind": "released", "case_id": "gsm8k-test-0628", "final": "4", "response": "First find how many inches Adam needs to grow to reach the height requirement: 4 feet * 12 inches/foot = <<4*12=48>>48 inches\nThen find how many years this growth will take by dividing the height difference by Adam’s growth rate: 48 inches / 2 inches/year = <<48/2=24.0>>24.0 years\n#### 24", "upstream": false}
+{"id": "gsm8k-0860", "kind": "released", "case_id": "gsm8k-test-0564", "final": "240", "response": "In the first week, she read 15 minutes x 2 = <<15*2=30>>30 pages.\nIn the second week, she read 100 pages / 2 pages/1.5 minutes = <<100/2=50.0>>50 pages.\nShe read a total of 30 + 50 = <<30+50=80>>80 pages.\n#### 80", "upstream": false}
+{"id": "gsm8k-0861", "kind": "released", "case_id": "gsm8k-test-0287", "final": "8", "response": "There are 3 + 2 = <<3+2=5>>5 rows of 8 stars.\nHence, there are 5 - 8 = <<5-8=-3>>3 rows of 5 stars.\n#### 3", "upstream": false}

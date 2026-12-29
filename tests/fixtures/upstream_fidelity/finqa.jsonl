@@ -1,0 +1,435 @@
+{"benchmark": "finqa", "upstream_repo": "The-FinAI/PIXIU", "upstream_commit": "860d6a085378ee0bd2c21287d978f00393f17aaa", "scorer_symbol": "src/tasks/flare.py::QA.process_results", "evidence": "executed", "produced_by": "scripts/finqa_upstream.py compiled PIXIU's QA.process_results and QA.doc_to_text unmodified from the pinned src/tasks/flare.py (the module's other imports are unused by them) and ran them on 24,294 probes built from all 2,030 pinned rows (gold, whitespace and Unicode-space variants, sentences, rounding, %, x100, case, empty, refusal, hostile); this file keeps a stratified subset plus doc_to_text for 4 rows."}
+{"id": "finqa-test-finqa43-answer_prefix", "kind": "answer_prefix", "answer": "0.45103", "response": "Answer: 0.45103", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa890-answer_prefix", "kind": "answer_prefix", "answer": "-0.43333", "response": "Answer: -0.43333", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa263-answer_prefix", "kind": "answer_prefix", "answer": "1.94099", "response": "Answer: 1.94099", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa871-answer_prefix", "kind": "answer_prefix", "answer": "0.12271", "response": "Answer: 0.12271", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1009-answer_prefix", "kind": "answer_prefix", "answer": "283.0", "response": "Answer: 283.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa716-answer_prefix", "kind": "answer_prefix", "answer": "0.76505", "response": "Answer: 0.76505", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa70-answer_prefix", "kind": "answer_prefix", "answer": "0.07288", "response": "Answer: 0.07288", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa42-answer_prefix", "kind": "answer_prefix", "answer": "9294571.92", "response": "Answer: 9294571.92", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa157-answer_prefix", "kind": "answer_prefix", "answer": "349.0", "response": "Answer: 349.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa868-answer_prefix", "kind": "answer_prefix", "answer": "6823.33333", "response": "Answer: 6823.33333", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa319-answer_prefix", "kind": "answer_prefix", "answer": "0.81429", "response": "Answer: 0.81429", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa388-answer_prefix", "kind": "answer_prefix", "answer": "102.5", "response": "Answer: 102.5", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa378-answer_prefix", "kind": "answer_prefix", "answer": "0.17792", "response": "Answer: 0.17792", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa763-answer_prefix", "kind": "answer_prefix", "answer": "7231.0", "response": "Answer: 7231.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa165-answer_prefix", "kind": "answer_prefix", "answer": "231341.66667", "response": "Answer: 231341.66667", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa91-answer_prefix", "kind": "answer_prefix", "answer": "0.07157", "response": "Answer: 0.07157", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa406-answer_prefix", "kind": "answer_prefix", "answer": "-0.30435", "response": "Answer: -0.30435", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa374-answer_prefix", "kind": "answer_prefix", "answer": "218.5", "response": "Answer: 218.5", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa741-answer_prefix", "kind": "answer_prefix", "answer": "0.81839", "response": "Answer: 0.81839", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa381-answer_prefix", "kind": "answer_prefix", "answer": "0.81703", "response": "Answer: 0.81703", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa192-answer_prefix", "kind": "answer_prefix", "answer": "0.0583", "response": "Answer: 0.0583", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa31-answer_prefix", "kind": "answer_prefix", "answer": "0.28238", "response": "Answer: 0.28238", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa621-answer_prefix", "kind": "answer_prefix", "answer": "101.0", "response": "Answer: 101.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa290-answer_prefix", "kind": "answer_prefix", "answer": "-0.29898", "response": "Answer: -0.29898", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa185-answer_prefix", "kind": "answer_prefix", "answer": "0.8578", "response": "Answer: 0.8578", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa220-answer_prefix", "kind": "answer_prefix", "answer": "925031.0", "response": "Answer: 925031.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa775-answer_prefix", "kind": "answer_prefix", "answer": "0.11828", "response": "Answer: 0.11828", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa940-answer_prefix", "kind": "answer_prefix", "answer": "179.345", "response": "Answer: 179.345", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa537-answer_prefix", "kind": "answer_prefix", "answer": "0.45049", "response": "Answer: 0.45049", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa416-answer_prefix", "kind": "answer_prefix", "answer": "0.34024", "response": "Answer: 0.34024", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa100-empty", "kind": "empty", "answer": "0.39282", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1000-empty", "kind": "empty", "answer": "0.4551", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa300-empty", "kind": "empty", "answer": "-0.51419", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa500-empty", "kind": "empty", "answer": "298.5", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa500-empty", "kind": "empty", "answer": "0.05742", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa0-empty", "kind": "empty", "answer": "127.4", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa400-empty", "kind": "empty", "answer": "0.106", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa800-empty", "kind": "empty", "answer": "0.14108", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1100-empty", "kind": "empty", "answer": "0.13621", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa600-empty", "kind": "empty", "answer": "0.02652", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa200-empty", "kind": "empty", "answer": "382.66667", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa300-empty", "kind": "empty", "answer": "2.33333", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa0-empty", "kind": "empty", "answer": "94.0", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa100-empty", "kind": "empty", "answer": "1.2465", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa600-empty", "kind": "empty", "answer": "0.30552", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa800-empty", "kind": "empty", "answer": "25012.04819", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa200-empty", "kind": "empty", "answer": "0.34308", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa700-empty", "kind": "empty", "answer": "0.15413", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa400-empty", "kind": "empty", "answer": "0.10617", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa700-empty", "kind": "empty", "answer": "1930.0", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa900-empty", "kind": "empty", "answer": "yes", "response": "", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa448-float_repr", "kind": "float_repr", "answer": "6820.0", "response": "6820.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa607-float_repr", "kind": "float_repr", "answer": "0.0814", "response": "0.0814", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa155-float_repr", "kind": "float_repr", "answer": "-0.55319", "response": "-0.55319", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa9-float_repr", "kind": "float_repr", "answer": "3576.0", "response": "3576.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa493-float_repr", "kind": "float_repr", "answer": "77.0", "response": "77.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa175-float_repr", "kind": "float_repr", "answer": "5808.0", "response": "5808.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa66-float_repr", "kind": "float_repr", "answer": "0.53704", "response": "0.53704", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa478-float_repr", "kind": "float_repr", "answer": "46184055450.07", "response": "46184055450.07", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa574-float_repr", "kind": "float_repr", "answer": "0.35029", "response": "0.35029", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa843-float_repr", "kind": "float_repr", "answer": "0.45644", "response": "0.45644", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa262-float_repr", "kind": "float_repr", "answer": "100.9", "response": "100.9", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1055-float_repr", "kind": "float_repr", "answer": "0.27403", "response": "0.27403", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa861-float_repr", "kind": "float_repr", "answer": "405.0", "response": "405.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa171-float_repr", "kind": "float_repr", "answer": "1.00078", "response": "1.00078", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa588-float_repr", "kind": "float_repr", "answer": "797.66667", "response": "797.66667", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa524-float_repr", "kind": "float_repr", "answer": "235.0", "response": "235.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa652-float_repr", "kind": "float_repr", "answer": "109.0", "response": "109.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa693-float_repr", "kind": "float_repr", "answer": "0.35908", "response": "0.35908", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa474-float_repr", "kind": "float_repr", "answer": "1766.791", "response": "1766.791", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa184-float_repr", "kind": "float_repr", "answer": "0.21864", "response": "0.21864", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa596-float_repr", "kind": "float_repr", "answer": "-0.01187", "response": "-0.01187", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa60-float_repr", "kind": "float_repr", "answer": "1.0", "response": "1.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa143-float_repr", "kind": "float_repr", "answer": "-13.0", "response": "-13.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa288-float_repr", "kind": "float_repr", "answer": "0.26856", "response": "0.26856", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa710-float_repr", "kind": "float_repr", "answer": "67.0", "response": "67.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa222-float_repr", "kind": "float_repr", "answer": "66.0", "response": "66.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa830-float_repr", "kind": "float_repr", "answer": "0.12123", "response": "0.12123", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa221-float_repr", "kind": "float_repr", "answer": "198.0", "response": "198.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa875-float_repr", "kind": "float_repr", "answer": "0.1692", "response": "0.1692", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa600-float_repr", "kind": "float_repr", "answer": "0.30552", "response": "0.30552", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa791-gold", "kind": "gold", "answer": "0.0", "response": "0.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa136-gold", "kind": "gold", "answer": "0.34146", "response": "0.34146", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1079-gold", "kind": "gold", "answer": "11.0", "response": "11.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa34-gold", "kind": "gold", "answer": "2.62", "response": "2.62", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa852-gold", "kind": "gold", "answer": "0.09562", "response": "0.09562", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa519-gold", "kind": "gold", "answer": "0.33333", "response": "0.33333", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa1-gold", "kind": "gold", "answer": "0.935", "response": "0.935", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa437-gold", "kind": "gold", "answer": "0.92857", "response": "0.92857", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa429-gold", "kind": "gold", "answer": "0.10498", "response": "0.10498", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1015-gold", "kind": "gold", "answer": "77.14286", "response": "77.14286", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa981-gold", "kind": "gold", "answer": "0.81237", "response": "0.81237", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa107-gold", "kind": "gold", "answer": "965.635", "response": "965.635", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa79-gold", "kind": "gold", "answer": "2.13755", "response": "2.13755", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa768-gold", "kind": "gold", "answer": "9.80562", "response": "9.80562", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1124-gold", "kind": "gold", "answer": "22.0", "response": "22.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa568-gold", "kind": "gold", "answer": "no", "response": "no", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa813-gold", "kind": "gold", "answer": "0.09457", "response": "0.09457", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa859-gold", "kind": "gold", "answer": "0.05336", "response": "0.05336", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa149-gold", "kind": "gold", "answer": "0.31325", "response": "0.31325", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa276-gold", "kind": "gold", "answer": "120.0", "response": "120.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa406-gold", "kind": "gold", "answer": "-0.30435", "response": "-0.30435", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa406-gold", "kind": "gold", "answer": "21.7", "response": "21.7", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa711-gold", "kind": "gold", "answer": "1.69231", "response": "1.69231", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa499-gold", "kind": "gold", "answer": "27885.0", "response": "27885.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa552-gold", "kind": "gold", "answer": "0.32601", "response": "0.32601", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa689-gold", "kind": "gold", "answer": "1446527.0", "response": "1446527.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa178-gold", "kind": "gold", "answer": "0.19151", "response": "0.19151", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa637-gold", "kind": "gold", "answer": "1145.0", "response": "1145.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa681-gold", "kind": "gold", "answer": "-147.0", "response": "-147.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa31-gold", "kind": "gold", "answer": "0.86847", "response": "0.86847", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa144-gold", "kind": "gold", "answer": "no", "response": "no", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa247-gold", "kind": "gold", "answer": "yes", "response": "yes", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa318-gold", "kind": "gold", "answer": "no", "response": "no", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa454-gold", "kind": "gold", "answer": "no", "response": "no", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa551-gold", "kind": "gold", "answer": "yes", "response": "yes", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa613-gold", "kind": "gold", "answer": "no", "response": "no", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1091-gold_nbsp", "kind": "gold_nbsp", "answer": "0.34024", "response": " 0.34024　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa839-gold_nbsp", "kind": "gold_nbsp", "answer": "0.29293", "response": " 0.29293　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa669-gold_nbsp", "kind": "gold_nbsp", "answer": "0.5", "response": " 0.5　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1006-gold_nbsp", "kind": "gold_nbsp", "answer": "0.57534", "response": " 0.57534　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa241-gold_nbsp", "kind": "gold_nbsp", "answer": "0.41754", "response": " 0.41754　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa275-gold_nbsp", "kind": "gold_nbsp", "answer": "1.72447", "response": " 1.72447　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa504-gold_nbsp", "kind": "gold_nbsp", "answer": "0.06362", "response": " 0.06362　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa564-gold_nbsp", "kind": "gold_nbsp", "answer": "1.55986", "response": " 1.55986　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa206-gold_nbsp", "kind": "gold_nbsp", "answer": "-5.0", "response": " -5.0　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa22-gold_nbsp", "kind": "gold_nbsp", "answer": "0.72825", "response": " 0.72825　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa122-gold_nbsp", "kind": "gold_nbsp", "answer": "0.34769", "response": " 0.34769　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa69-gold_nbsp", "kind": "gold_nbsp", "answer": "0.28713", "response": " 0.28713　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa749-gold_nbsp", "kind": "gold_nbsp", "answer": "0.88928", "response": " 0.88928　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa114-gold_nbsp", "kind": "gold_nbsp", "answer": "3879.0", "response": " 3879.0　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa363-gold_nbsp", "kind": "gold_nbsp", "answer": "-0.8541", "response": " -0.8541　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa513-gold_nbsp", "kind": "gold_nbsp", "answer": "-0.03157", "response": " -0.03157　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa262-gold_nbsp", "kind": "gold_nbsp", "answer": "100.9", "response": " 100.9　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa385-gold_nbsp", "kind": "gold_nbsp", "answer": "2672.0", "response": " 2672.0　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa33-gold_nbsp", "kind": "gold_nbsp", "answer": "0.05543", "response": " 0.05543　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa159-gold_nbsp", "kind": "gold_nbsp", "answer": "33.33333", "response": " 33.33333　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa390-gold_nbsp", "kind": "gold_nbsp", "answer": "0.21923", "response": " 0.21923　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1134-gold_nbsp", "kind": "gold_nbsp", "answer": "0.11797", "response": " 0.11797　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa615-gold_nbsp", "kind": "gold_nbsp", "answer": "-0.38213", "response": " -0.38213　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa692-gold_nbsp", "kind": "gold_nbsp", "answer": "-0.3142", "response": " -0.3142　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa268-gold_nbsp", "kind": "gold_nbsp", "answer": "-0.125", "response": " -0.125　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa858-gold_nbsp", "kind": "gold_nbsp", "answer": "0.25579", "response": " 0.25579　", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa435-gold_nbsp", "kind": "gold_nbsp", "answer": "0.21593", "response": " 0.21593　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa785-gold_nbsp", "kind": "gold_nbsp", "answer": "0.00764", "response": " 0.00764　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa238-gold_nbsp", "kind": "gold_nbsp", "answer": "14759301.12", "response": " 14759301.12　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa808-gold_nbsp", "kind": "gold_nbsp", "answer": "0.07161", "response": " 0.07161　", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa861-gold_ws", "kind": "gold_ws", "answer": "627442960.82", "response": "  \n627442960.82\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1144-gold_ws", "kind": "gold_ws", "answer": "90.66667", "response": "  \n90.66667\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa435-gold_ws", "kind": "gold_ws", "answer": "0.4", "response": "  \n0.4\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa0-gold_ws", "kind": "gold_ws", "answer": "127.4", "response": "  \n127.4\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa552-gold_ws", "kind": "gold_ws", "answer": "0.32601", "response": "  \n0.32601\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa887-gold_ws", "kind": "gold_ws", "answer": "58.2", "response": "  \n58.2\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1105-gold_ws", "kind": "gold_ws", "answer": "-0.25741", "response": "  \n-0.25741\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1113-gold_ws", "kind": "gold_ws", "answer": "1.1284", "response": "  \n1.1284\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa762-gold_ws", "kind": "gold_ws", "answer": "91.8", "response": "  \n91.8\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa330-gold_ws", "kind": "gold_ws", "answer": "-13636.0", "response": "  \n-13636.0\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa622-gold_ws", "kind": "gold_ws", "answer": "0.04749", "response": "  \n0.04749\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa929-gold_ws", "kind": "gold_ws", "answer": "0.70203", "response": "  \n0.70203\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa40-gold_ws", "kind": "gold_ws", "answer": "1041.531", "response": "  \n1041.531\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa431-gold_ws", "kind": "gold_ws", "answer": "-0.1848", "response": "  \n-0.1848\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa383-gold_ws", "kind": "gold_ws", "answer": "0.1078", "response": "  \n0.1078\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa807-gold_ws", "kind": "gold_ws", "answer": "0.21637", "response": "  \n0.21637\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa866-gold_ws", "kind": "gold_ws", "answer": "yes", "response": "  \nyes\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa349-gold_ws", "kind": "gold_ws", "answer": "0.18025", "response": "  \n0.18025\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa431-gold_ws", "kind": "gold_ws", "answer": "0.01696", "response": "  \n0.01696\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa298-gold_ws", "kind": "gold_ws", "answer": "61.0", "response": "  \n61.0\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa205-gold_ws", "kind": "gold_ws", "answer": "0.1158", "response": "  \n0.1158\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa86-gold_ws", "kind": "gold_ws", "answer": "1063076.5", "response": "  \n1063076.5\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1143-gold_ws", "kind": "gold_ws", "answer": "0.12311", "response": "  \n0.12311\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa299-gold_ws", "kind": "gold_ws", "answer": "0.11465", "response": "  \n0.11465\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa436-gold_ws", "kind": "gold_ws", "answer": "0.71623", "response": "  \n0.71623\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa21-gold_ws", "kind": "gold_ws", "answer": "1.1363", "response": "  \n1.1363\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa528-gold_ws", "kind": "gold_ws", "answer": "0.59482", "response": "  \n0.59482\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa19-gold_ws", "kind": "gold_ws", "answer": "7.22222", "response": "  \n7.22222\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa699-gold_ws", "kind": "gold_ws", "answer": "0.01696", "response": "  \n0.01696\n\n", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa366-gold_ws", "kind": "gold_ws", "answer": "39.725", "response": "  \n39.725\n\n", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa673-gold_zwsp", "kind": "gold_zwsp", "answer": "-2138.0", "response": "​-2138.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa817-gold_zwsp", "kind": "gold_zwsp", "answer": "1.48936", "response": "​1.48936", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa606-gold_zwsp", "kind": "gold_zwsp", "answer": "-16402.0", "response": "​-16402.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa790-gold_zwsp", "kind": "gold_zwsp", "answer": "0.3", "response": "​0.3", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa150-gold_zwsp", "kind": "gold_zwsp", "answer": "846.0", "response": "​846.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa152-gold_zwsp", "kind": "gold_zwsp", "answer": "0.09884", "response": "​0.09884", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa184-gold_zwsp", "kind": "gold_zwsp", "answer": "2.37383", "response": "​2.37383", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa427-gold_zwsp", "kind": "gold_zwsp", "answer": "6.95522", "response": "​6.95522", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa310-gold_zwsp", "kind": "gold_zwsp", "answer": "-0.33962", "response": "​-0.33962", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa420-gold_zwsp", "kind": "gold_zwsp", "answer": "940.0", "response": "​940.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa497-gold_zwsp", "kind": "gold_zwsp", "answer": "6885.66667", "response": "​6885.66667", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa31-gold_zwsp", "kind": "gold_zwsp", "answer": "0.86847", "response": "​0.86847", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa348-gold_zwsp", "kind": "gold_zwsp", "answer": "56.05455", "response": "​56.05455", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa755-gold_zwsp", "kind": "gold_zwsp", "answer": "58864176.24", "response": "​58864176.24", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa761-gold_zwsp", "kind": "gold_zwsp", "answer": "11.52066", "response": "​11.52066", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa391-gold_zwsp", "kind": "gold_zwsp", "answer": "1.78041", "response": "​1.78041", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa45-gold_zwsp", "kind": "gold_zwsp", "answer": "31.32382", "response": "​31.32382", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa260-gold_zwsp", "kind": "gold_zwsp", "answer": "-0.0263", "response": "​-0.0263", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1081-gold_zwsp", "kind": "gold_zwsp", "answer": "296.0", "response": "​296.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa319-gold_zwsp", "kind": "gold_zwsp", "answer": "0.81429", "response": "​0.81429", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa107-gold_zwsp", "kind": "gold_zwsp", "answer": "-0.09731", "response": "​-0.09731", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa821-gold_zwsp", "kind": "gold_zwsp", "answer": "5.9", "response": "​5.9", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa293-gold_zwsp", "kind": "gold_zwsp", "answer": "0.45103", "response": "​0.45103", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa277-gold_zwsp", "kind": "gold_zwsp", "answer": "0.16418", "response": "​0.16418", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa891-gold_zwsp", "kind": "gold_zwsp", "answer": "1375.0", "response": "​1375.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa374-gold_zwsp", "kind": "gold_zwsp", "answer": "2.04524", "response": "​2.04524", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa401-gold_zwsp", "kind": "gold_zwsp", "answer": "-11.9", "response": "​-11.9", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa315-gold_zwsp", "kind": "gold_zwsp", "answer": "1226.0", "response": "​1226.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa636-gold_zwsp", "kind": "gold_zwsp", "answer": "1.3", "response": "​1.3", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa977-gold_zwsp", "kind": "gold_zwsp", "answer": "0.15695", "response": "​0.15695", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa0-huge", "kind": "huge", "answer": "127.4", "response_parts": [["9", 200000]], "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa100-huge", "kind": "huge", "answer": "0.39282", "response_parts": [["9", 200000]], "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa0-long_padding", "kind": "long_padding", "answer": "127.4", "response_parts": [[" ", 100000], ["127.4", 1], ["\n", 100000]], "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa100-long_padding", "kind": "long_padding", "answer": "0.39282", "response_parts": [[" ", 100000], ["0.39282", 1], ["\n", 100000]], "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa471-pct_sign", "kind": "pct_sign", "answer": "526.5", "response": "526.5%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa815-pct_sign", "kind": "pct_sign", "answer": "-0.9228", "response": "-0.9228%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa386-pct_sign", "kind": "pct_sign", "answer": "1.3", "response": "1.3%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa514-pct_sign", "kind": "pct_sign", "answer": "13.1", "response": "13.1%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa624-pct_sign", "kind": "pct_sign", "answer": "0.09996", "response": "0.09996%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa391-pct_sign", "kind": "pct_sign", "answer": "1.48857", "response": "1.48857%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa327-pct_sign", "kind": "pct_sign", "answer": "1.04", "response": "1.04%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa655-pct_sign", "kind": "pct_sign", "answer": "-0.03804", "response": "-0.03804%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa424-pct_sign", "kind": "pct_sign", "answer": "7403.0", "response": "7403.0%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1072-pct_sign", "kind": "pct_sign", "answer": "9.8", "response": "9.8%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa268-pct_sign", "kind": "pct_sign", "answer": "0.047", "response": "0.047%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa405-pct_sign", "kind": "pct_sign", "answer": "-0.06563", "response": "-0.06563%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa544-pct_sign", "kind": "pct_sign", "answer": "0.29841", "response": "0.29841%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1092-pct_sign", "kind": "pct_sign", "answer": "3.9", "response": "3.9%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa805-pct_sign", "kind": "pct_sign", "answer": "16750000.0", "response": "16750000.0%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa952-pct_sign", "kind": "pct_sign", "answer": "952671768.13", "response": "952671768.13%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa118-pct_sign", "kind": "pct_sign", "answer": "0.21277", "response": "0.21277%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa372-pct_sign", "kind": "pct_sign", "answer": "307.0", "response": "307.0%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa161-pct_sign", "kind": "pct_sign", "answer": "9.28167", "response": "9.28167%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa873-pct_sign", "kind": "pct_sign", "answer": "0.61881", "response": "0.61881%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa97-pct_sign", "kind": "pct_sign", "answer": "0.69676", "response": "0.69676%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa213-pct_sign", "kind": "pct_sign", "answer": "0.4898", "response": "0.4898%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa224-pct_sign", "kind": "pct_sign", "answer": "1.4529", "response": "1.4529%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa79-pct_sign", "kind": "pct_sign", "answer": "0.0289", "response": "0.0289%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa183-pct_sign", "kind": "pct_sign", "answer": "1.2816", "response": "1.2816%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1118-pct_sign", "kind": "pct_sign", "answer": "0.87269", "response": "0.87269%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa526-pct_sign", "kind": "pct_sign", "answer": "0.1685", "response": "0.1685%", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa492-pct_sign", "kind": "pct_sign", "answer": "4192989.0", "response": "4192989.0%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa656-pct_sign", "kind": "pct_sign", "answer": "0.76002", "response": "0.76002%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa581-pct_sign", "kind": "pct_sign", "answer": "0.15421", "response": "0.15421%", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa300-refusal", "kind": "refusal", "answer": "-0.51419", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa800-refusal", "kind": "refusal", "answer": "0.14108", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa400-refusal", "kind": "refusal", "answer": "0.106", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa600-refusal", "kind": "refusal", "answer": "0.02652", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa0-refusal", "kind": "refusal", "answer": "94.0", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa500-refusal", "kind": "refusal", "answer": "0.05742", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa500-refusal", "kind": "refusal", "answer": "298.5", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa200-refusal", "kind": "refusal", "answer": "382.66667", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa100-refusal", "kind": "refusal", "answer": "0.39282", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa200-refusal", "kind": "refusal", "answer": "0.34308", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa300-refusal", "kind": "refusal", "answer": "2.33333", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa700-refusal", "kind": "refusal", "answer": "1930.0", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1000-refusal", "kind": "refusal", "answer": "0.4551", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1100-refusal", "kind": "refusal", "answer": "0.13621", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa900-refusal", "kind": "refusal", "answer": "yes", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa700-refusal", "kind": "refusal", "answer": "0.15413", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa800-refusal", "kind": "refusal", "answer": "25012.04819", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa0-refusal", "kind": "refusal", "answer": "127.4", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa100-refusal", "kind": "refusal", "answer": "1.2465", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa400-refusal", "kind": "refusal", "answer": "0.10617", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa600-refusal", "kind": "refusal", "answer": "0.30552", "response": "I cannot answer that.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa41-round2", "kind": "round2", "answer": "0.1216", "response": "0.12", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa514-round2", "kind": "round2", "answer": "13.1", "response": "13.10", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa123-round2", "kind": "round2", "answer": "0.07513", "response": "0.08", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa95-round2", "kind": "round2", "answer": "5.0", "response": "5.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa363-round2", "kind": "round2", "answer": "-0.8541", "response": "-0.85", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa582-round2", "kind": "round2", "answer": "9119.0", "response": "9119.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa765-round2", "kind": "round2", "answer": "2.0", "response": "2.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa221-round2", "kind": "round2", "answer": "0.10253", "response": "0.10", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa306-round2", "kind": "round2", "answer": "18.7", "response": "18.70", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1139-round2", "kind": "round2", "answer": "0.56549", "response": "0.57", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa271-round2", "kind": "round2", "answer": "0.0474", "response": "0.05", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa189-round2", "kind": "round2", "answer": "1492.0", "response": "1492.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa751-round2", "kind": "round2", "answer": "138326479.0", "response": "138326479.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa285-round2", "kind": "round2", "answer": "0.13253", "response": "0.13", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa971-round2", "kind": "round2", "answer": "0.44176", "response": "0.44", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa51-round2", "kind": "round2", "answer": "4.6", "response": "4.60", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa686-round2", "kind": "round2", "answer": "-11.6", "response": "-11.60", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa482-round2", "kind": "round2", "answer": "0.9827", "response": "0.98", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa641-round2", "kind": "round2", "answer": "59.5", "response": "59.50", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa553-round2", "kind": "round2", "answer": "0.0585", "response": "0.06", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa202-round2", "kind": "round2", "answer": "1.7", "response": "1.70", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa332-round2", "kind": "round2", "answer": "1152.0", "response": "1152.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1086-round2", "kind": "round2", "answer": "6.0", "response": "6.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa289-round2", "kind": "round2", "answer": "0.7893", "response": "0.79", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa344-round2", "kind": "round2", "answer": "0.98751", "response": "0.99", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa71-round2", "kind": "round2", "answer": "-0.1239", "response": "-0.12", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1038-round2", "kind": "round2", "answer": "42500.0", "response": "42500.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa36-round2", "kind": "round2", "answer": "-0.0339", "response": "-0.03", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa102-round2", "kind": "round2", "answer": "0.19366", "response": "0.19", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1011-round2", "kind": "round2", "answer": "-84.0", "response": "-84.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa34-round2", "kind": "round2", "answer": "2.62", "response": "2.62", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa46-round2", "kind": "round2", "answer": "22556579533.35", "response": "22556579533.35", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa54-round2", "kind": "round2", "answer": "1.25", "response": "1.25", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa732-sentence", "kind": "sentence", "answer": "0.54126", "response": "The answer is 0.54126.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa552-sentence", "kind": "sentence", "answer": "3.625", "response": "The answer is 3.625.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa638-sentence", "kind": "sentence", "answer": "7301000000.0", "response": "The answer is 7301000000.0.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1088-sentence", "kind": "sentence", "answer": "-29.0", "response": "The answer is -29.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa68-sentence", "kind": "sentence", "answer": "16750002.0", "response": "The answer is 16750002.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa43-sentence", "kind": "sentence", "answer": "0.0", "response": "The answer is 0.0.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa342-sentence", "kind": "sentence", "answer": "10.6", "response": "The answer is 10.6.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa419-sentence", "kind": "sentence", "answer": "-1574.0", "response": "The answer is -1574.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa153-sentence", "kind": "sentence", "answer": "18.57143", "response": "The answer is 18.57143.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa104-sentence", "kind": "sentence", "answer": "0.55049", "response": "The answer is 0.55049.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa137-sentence", "kind": "sentence", "answer": "0.12574", "response": "The answer is 0.12574.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa613-sentence", "kind": "sentence", "answer": "0.07012", "response": "The answer is 0.07012.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa637-sentence", "kind": "sentence", "answer": "1145.0", "response": "The answer is 1145.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa653-sentence", "kind": "sentence", "answer": "356.66667", "response": "The answer is 356.66667.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa279-sentence", "kind": "sentence", "answer": "-73.0", "response": "The answer is -73.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa148-sentence", "kind": "sentence", "answer": "-121.5", "response": "The answer is -121.5.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa154-sentence", "kind": "sentence", "answer": "0.56618", "response": "The answer is 0.56618.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa44-sentence", "kind": "sentence", "answer": "892.3", "response": "The answer is 892.3.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa235-sentence", "kind": "sentence", "answer": "19.66667", "response": "The answer is 19.66667.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa753-sentence", "kind": "sentence", "answer": "0.15188", "response": "The answer is 0.15188.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa626-sentence", "kind": "sentence", "answer": "no", "response": "The answer is no.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa91-sentence", "kind": "sentence", "answer": "2448.0", "response": "The answer is 2448.0.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa960-sentence", "kind": "sentence", "answer": "92.0", "response": "The answer is 92.0.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1034-sentence", "kind": "sentence", "answer": "-0.02828", "response": "The answer is -0.02828.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa558-sentence", "kind": "sentence", "answer": "83333.33333", "response": "The answer is 83333.33333.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa265-sentence", "kind": "sentence", "answer": "0.15789", "response": "The answer is 0.15789.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa741-sentence", "kind": "sentence", "answer": "0.81839", "response": "The answer is 0.81839.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1090-sentence", "kind": "sentence", "answer": "0.08207", "response": "The answer is 0.08207.", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa990-sentence", "kind": "sentence", "answer": "1.44754", "response": "The answer is 1.44754.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa699-sentence", "kind": "sentence", "answer": "43.0", "response": "The answer is 43.0.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa144-sentence", "kind": "sentence", "answer": "no", "response": "The answer is no.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa247-sentence", "kind": "sentence", "answer": "yes", "response": "The answer is yes.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa318-sentence", "kind": "sentence", "answer": "no", "response": "The answer is no.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa454-sentence", "kind": "sentence", "answer": "no", "response": "The answer is no.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa551-sentence", "kind": "sentence", "answer": "yes", "response": "The answer is yes.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa613-sentence", "kind": "sentence", "answer": "no", "response": "The answer is no.", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa729-times100", "kind": "times100", "answer": "6.62857", "response": "662.857", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa174-times100", "kind": "times100", "answer": "0.05793", "response": "5.793", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa541-times100", "kind": "times100", "answer": "1.88889", "response": "188.889", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa99-times100", "kind": "times100", "answer": "0.04161", "response": "4.161", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa991-times100", "kind": "times100", "answer": "22415.0", "response": "2241500.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa160-times100", "kind": "times100", "answer": "1521.55", "response": "152155.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa930-times100", "kind": "times100", "answer": "2.57143", "response": "257.143", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa899-times100", "kind": "times100", "answer": "-0.79122", "response": "-79.122", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa864-times100", "kind": "times100", "answer": "10.3125", "response": "1031.25", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1080-times100", "kind": "times100", "answer": "0.33084", "response": "33.084", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa760-times100", "kind": "times100", "answer": "70000000.0", "response": "7000000000.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa61-times100", "kind": "times100", "answer": "0.59356", "response": "59.356", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa913-times100", "kind": "times100", "answer": "0.00327", "response": "0.327", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa155-times100", "kind": "times100", "answer": "-0.55319", "response": "-55.319", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa308-times100", "kind": "times100", "answer": "-0.07917", "response": "-7.917", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa29-times100", "kind": "times100", "answer": "0.14336", "response": "14.336", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa415-times100", "kind": "times100", "answer": "166.0", "response": "16600.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa493-times100", "kind": "times100", "answer": "77.0", "response": "7700.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa793-times100", "kind": "times100", "answer": "0.10745", "response": "10.745", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa786-times100", "kind": "times100", "answer": "47016.82", "response": "4701682.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa329-times100", "kind": "times100", "answer": "0.62", "response": "62.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa25-times100", "kind": "times100", "answer": "-1.0", "response": "-100.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa382-times100", "kind": "times100", "answer": "0.44104", "response": "44.104", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa148-times100", "kind": "times100", "answer": "-121.5", "response": "-12150.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa165-times100", "kind": "times100", "answer": "1042490.2", "response": "104249020.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa186-times100", "kind": "times100", "answer": "1.11111", "response": "111.111", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa446-times100", "kind": "times100", "answer": "2.5", "response": "250.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa237-times100", "kind": "times100", "answer": "98344.75", "response": "9834475.0", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa530-times100", "kind": "times100", "answer": "12893.0", "response": "1289300.0", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa947-times100", "kind": "times100", "answer": "0.19231", "response": "19.231", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa43-times100", "kind": "times100", "answer": "0.0", "response": "0.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa196-times100", "kind": "times100", "answer": "0.0", "response": "0.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa791-times100", "kind": "times100", "answer": "0.0", "response": "0.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa862-trailing_zero", "kind": "trailing_zero", "answer": "0.08012", "response": "0.080120", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa632-trailing_zero", "kind": "trailing_zero", "answer": "0.034", "response": "0.0340", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa685-trailing_zero", "kind": "trailing_zero", "answer": "257.0", "response": "257.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa805-trailing_zero", "kind": "trailing_zero", "answer": "16750000.0", "response": "16750000.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1060-trailing_zero", "kind": "trailing_zero", "answer": "0.14913", "response": "0.149130", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa646-trailing_zero", "kind": "trailing_zero", "answer": "7.2", "response": "7.20", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa559-trailing_zero", "kind": "trailing_zero", "answer": "0.80583", "response": "0.805830", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa325-trailing_zero", "kind": "trailing_zero", "answer": "257839.0", "response": "257839.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa67-trailing_zero", "kind": "trailing_zero", "answer": "0.82686", "response": "0.826860", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa31-trailing_zero", "kind": "trailing_zero", "answer": "0.28238", "response": "0.282380", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa77-trailing_zero", "kind": "trailing_zero", "answer": "-26.0", "response": "-26.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa857-trailing_zero", "kind": "trailing_zero", "answer": "33.0", "response": "33.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa242-trailing_zero", "kind": "trailing_zero", "answer": "0.23529", "response": "0.235290", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa172-trailing_zero", "kind": "trailing_zero", "answer": "0.44656", "response": "0.446560", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa196-trailing_zero", "kind": "trailing_zero", "answer": "0.07667", "response": "0.076670", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa677-trailing_zero", "kind": "trailing_zero", "answer": "0.22464", "response": "0.224640", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa187-trailing_zero", "kind": "trailing_zero", "answer": "0.27404", "response": "0.274040", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa61-trailing_zero", "kind": "trailing_zero", "answer": "0.59356", "response": "0.593560", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa641-trailing_zero", "kind": "trailing_zero", "answer": "90.0", "response": "90.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa367-trailing_zero", "kind": "trailing_zero", "answer": "39.485", "response": "39.4850", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa180-trailing_zero", "kind": "trailing_zero", "answer": "0.09876", "response": "0.098760", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa114-trailing_zero", "kind": "trailing_zero", "answer": "3879.0", "response": "3879.00", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa45-trailing_zero", "kind": "trailing_zero", "answer": "1.04852", "response": "1.048520", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa475-trailing_zero", "kind": "trailing_zero", "answer": "0.03128", "response": "0.031280", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa1107-trailing_zero", "kind": "trailing_zero", "answer": "12255264.0", "response": "12255264.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa569-trailing_zero", "kind": "trailing_zero", "answer": "0.99509", "response": "0.995090", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa232-trailing_zero", "kind": "trailing_zero", "answer": "0.19465", "response": "0.194650", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa150-trailing_zero", "kind": "trailing_zero", "answer": "0.0314", "response": "0.03140", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa738-trailing_zero", "kind": "trailing_zero", "answer": "229.0", "response": "229.00", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa394-trailing_zero", "kind": "trailing_zero", "answer": "0.02652", "response": "0.026520", "upstream_acc": 0.0}
+{"id": "finqa-test-finqa468-upper", "kind": "upper", "answer": "86.0", "response": "86.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1002-upper", "kind": "upper", "answer": "0.25199", "response": "0.25199", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa112-upper", "kind": "upper", "answer": "0.81572", "response": "0.81572", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa523-upper", "kind": "upper", "answer": "0.10573", "response": "0.10573", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa952-upper", "kind": "upper", "answer": "952671768.13", "response": "952671768.13", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa23-upper", "kind": "upper", "answer": "4575515.0", "response": "4575515.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa753-upper", "kind": "upper", "answer": "0.15188", "response": "0.15188", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa616-upper", "kind": "upper", "answer": "0.07521", "response": "0.07521", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa293-upper", "kind": "upper", "answer": "0.17091", "response": "0.17091", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa505-upper", "kind": "upper", "answer": "0.12579", "response": "0.12579", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa369-upper", "kind": "upper", "answer": "18210.0", "response": "18210.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa414-upper", "kind": "upper", "answer": "56.0", "response": "56.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa178-upper", "kind": "upper", "answer": "1056.0", "response": "1056.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa347-upper", "kind": "upper", "answer": "0.11491", "response": "0.11491", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa660-upper", "kind": "upper", "answer": "56680800.0", "response": "56680800.0", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa971-upper", "kind": "upper", "answer": "0.44176", "response": "0.44176", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa701-upper", "kind": "upper", "answer": "0.01887", "response": "0.01887", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa1022-upper", "kind": "upper", "answer": "1.18997", "response": "1.18997", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa22-upper", "kind": "upper", "answer": "0.09302", "response": "0.09302", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa137-upper", "kind": "upper", "answer": "0.39024", "response": "0.39024", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa943-upper", "kind": "upper", "answer": "0.70203", "response": "0.70203", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa494-upper", "kind": "upper", "answer": "10.0", "response": "10.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa669-upper", "kind": "upper", "answer": "0.36029", "response": "0.36029", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa828-upper", "kind": "upper", "answer": "-0.6516", "response": "-0.6516", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa480-upper", "kind": "upper", "answer": "-4079.0", "response": "-4079.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa513-upper", "kind": "upper", "answer": "46.70455", "response": "46.70455", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa406-upper", "kind": "upper", "answer": "21.7", "response": "21.7", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa415-upper", "kind": "upper", "answer": "166.0", "response": "166.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa882-upper", "kind": "upper", "answer": "0.61419", "response": "0.61419", "upstream_acc": 1.0}
+{"id": "finqa-test-finqa763-upper", "kind": "upper", "answer": "7231.0", "response": "7231.0", "upstream_acc": 1.0}
+{"id": "finqa-valid-finqa144-upper", "kind": "upper", "answer": "no", "response": "NO", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa247-upper", "kind": "upper", "answer": "yes", "response": "YES", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa318-upper", "kind": "upper", "answer": "no", "response": "NO", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa454-upper", "kind": "upper", "answer": "no", "response": "NO", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa551-upper", "kind": "upper", "answer": "yes", "response": "YES", "upstream_acc": 0.0}
+{"id": "finqa-valid-finqa613-upper", "kind": "upper", "answer": "no", "response": "NO", "upstream_acc": 0.0}
+{"id": "prompt-finqa-test-finqa998", "kind": "prompt", "case_id": "finqa-test-finqa998", "query": "Please answer the given financial question based on the context.\nContext: .\n||2009|2010|2011|2012|2013|2014|\n|state street corporation|$ 100|$ 107|$ 114|$ 101|$ 120|$ 190|\n|s&p 500 index|100|115|132|135|157|208|\n|s&p financial index|100|112|126|104|135|183|\n|kbw bank index|100|123|152|117|153|211|\n.\nQuestion: what is the roi of an investment in state street corporation from 20011 to 2012?\nAnswer:", "answer": "-0.11404", "upstream_ctx": "Please answer the given financial question based on the context.\nContext: .\n||2009|2010|2011|2012|2013|2014|\n|state street corporation|$ 100|$ 107|$ 114|$ 101|$ 120|$ 190|\n|s&p 500 index|100|115|132|135|157|208|\n|s&p financial index|100|112|126|104|135|183|\n|kbw bank index|100|123|152|117|153|211|\n.\nQuestion: what is the roi of an investment in state street corporation from 20011 to 2012?\nAnswer:"}
+{"id": "prompt-finqa-test-finqa946", "kind": "prompt", "case_id": "finqa-test-finqa946", "query": "Please answer the given financial question based on the context.\nContext: humana inc . notes to consolidated financial statements 2014 ( continued ) amortization expense for other intangible assets was approximately $ 75 million in 2017 , $ 77 million in 2016 , and $ 93 million in 2015 . the following table presents our estimate of amortization expense for each of the five next succeeding fiscal years: .\n||( in millions )|\n|for the years ending december 31,||\n|2018|$ 64|\n|2019|54|\n|2020|52|\n|2021|19|\n|2022|16|\n.\nQuestion: what was the average amortization expense between 2015 and 2017\nAnswer:", "answer": "81.66667", "upstream_ctx": "Please answer the given financial question based on the context.\nContext: humana inc . notes to consolidated financial statements 2014 ( continued ) amortization expense for other intangible assets was approximately $ 75 million in 2017 , $ 77 million in 2016 , and $ 93 million in 2015 . the following table presents our estimate of amortization expense for each of the five next succeeding fiscal years: .\n||( in millions )|\n|for the years ending december 31,||\n|2018|$ 64|\n|2019|54|\n|2020|52|\n|2021|19|\n|2022|16|\n.\nQuestion: what was the average amortization expense between 2015 and 2017\nAnswer:"}
+{"id": "prompt-finqa-test-finqa808", "kind": "prompt", "case_id": "finqa-test-finqa808", "query": "Please answer the given financial question based on the context.\nContext: measurement point december 31 the priceline group nasdaq composite index s&p 500 rdg internet composite .\n|measurement pointdecember 31|the priceline group inc .|nasdaqcomposite index|s&p 500index|rdg internetcomposite|\n|2011|100.00|100.00|100.00|100.00|\n|2012|132.64|116.41|116.00|119.34|\n|2013|248.53|165.47|153.58|195.83|\n|2014|243.79|188.69|174.60|192.42|\n|2015|272.59|200.32|177.01|264.96|\n|2016|313.45|216.54|198.18|277.56|\n.\nQuestion: what was the percentage change in priceline group for the five year period ended 2016?\nAnswer:", "answer": "2.1345", "upstream_ctx": "Please answer the given financial question based on the context.\nContext: measurement point december 31 the priceline group nasdaq composite index s&p 500 rdg internet composite .\n|measurement pointdecember 31|the priceline group inc .|nasdaqcomposite index|s&p 500index|rdg internetcomposite|\n|2011|100.00|100.00|100.00|100.00|\n|2012|132.64|116.41|116.00|119.34|\n|2013|248.53|165.47|153.58|195.83|\n|2014|243.79|188.69|174.60|192.42|\n|2015|272.59|200.32|177.01|264.96|\n|2016|313.45|216.54|198.18|277.56|\n.\nQuestion: what was the percentage change in priceline group for the five year period ended 2016?\nAnswer:"}
+{"id": "prompt-finqa-test-finqa0", "kind": "prompt", "case_id": "finqa-test-finqa0", "query": "Please answer the given financial question based on the context.\nContext: entergy corporation and subsidiaries management 2019s financial discussion and analysis a result of the entergy louisiana and entergy gulf states louisiana business combination , results of operations for 2015 also include two items that occurred in october 2015 : 1 ) a deferred tax asset and resulting net increase in tax basis of approximately $ 334 million and 2 ) a regulatory liability of $ 107 million ( $ 66 million net-of-tax ) as a result of customer credits to be realized by electric customers of entergy louisiana , consistent with the terms of the stipulated settlement in the business combination proceeding . see note 2 to the financial statements for further discussion of the business combination and customer credits . results of operations for 2015 also include the sale in december 2015 of the 583 mw rhode island state energy center for a realized gain of $ 154 million ( $ 100 million net-of-tax ) on the sale and the $ 77 million ( $ 47 million net-of-tax ) write-off and regulatory charges to recognize that a portion of the assets associated with the waterford 3 replacement steam generator project is no longer probable of recovery . see note 14 to the financial statements for further discussion of the rhode island state energy center sale . see note 2 to the financial statements for further discussion of the waterford 3 write-off . results of operations for 2014 include $ 154 million ( $ 100 million net-of-tax ) of charges related to vermont yankee primarily resulting from the effects of an updated decommissioning cost study completed in the third quarter 2014 along with reassessment of the assumptions regarding the timing of decommissioning cash flows and severance and employee retention costs . see note 14 to the financial statements for further discussion of the charges . results of operations for 2014 also include the $ 56.2 million ( $ 36.7 million net-of-tax ) write-off in 2014 of entergy mississippi 2019s regulatory asset associated with new nuclear generation development costs as a result of a joint stipulation entered into with the mississippi public utilities staff , subsequently approved by the mpsc , in which entergy mississippi agreed not to pursue recovery of the costs deferred by an mpsc order in the new nuclear generation docket . see note 2 to the financial statements for further discussion of the new nuclear generation development costs and the joint stipulation . net revenue utility following is an analysis of the change in net revenue comparing 2015 to 2014 . amount ( in millions ) .\n||amount ( in millions )|\n|2014 net revenue|$ 5735|\n|retail electric price|187|\n|volume/weather|95|\n|waterford 3 replacement steam generator provision|-32 ( 32 )|\n|miso deferral|-35 ( 35 )|\n|louisiana business combination customer credits|-107 ( 107 )|\n|other|-14 ( 14 )|\n|2015 net revenue|$ 5829|\nthe retail electric price variance is primarily due to : 2022 formula rate plan increases at entergy louisiana , as approved by the lpsc , effective december 2014 and january 2015 ; 2022 an increase in energy efficiency rider revenue primarily due to increases in the energy efficiency rider at entergy arkansas , as approved by the apsc , effective july 2015 and july 2014 , and new energy efficiency riders at entergy louisiana and entergy mississippi that began in the fourth quarter 2014 ; and 2022 an annual net rate increase at entergy mississippi of $ 16 million , effective february 2015 , as a result of the mpsc order in the june 2014 rate case . see note 2 to the financial statements for a discussion of rate and regulatory proceedings. .\nQuestion: what is the net change in net revenue during 2015 for entergy corporation?\nAnswer:", "answer": "94.0", "upstream_ctx": "Please answer the given financial question based on the context.\nContext: entergy corporation and subsidiaries management 2019s financial discussion and analysis a result of the entergy louisiana and entergy gulf states louisiana business combination , results of operations for 2015 also include two items that occurred in october 2015 : 1 ) a deferred tax asset and resulting net increase in tax basis of approximately $ 334 million and 2 ) a regulatory liability of $ 107 million ( $ 66 million net-of-tax ) as a result of customer credits to be realized by electric customers of entergy louisiana , consistent with the terms of the stipulated settlement in the business combination proceeding . see note 2 to the financial statements for further discussion of the business combination and customer credits . results of operations for 2015 also include the sale in december 2015 of the 583 mw rhode island state energy center for a realized gain of $ 154 million ( $ 100 million net-of-tax ) on the sale and the $ 77 million ( $ 47 million net-of-tax ) write-off and regulatory charges to recognize that a portion of the assets associated with the waterford 3 replacement steam generator project is no longer probable of recovery . see note 14 to the financial statements for further discussion of the rhode island state energy center sale . see note 2 to the financial statements for further discussion of the waterford 3 write-off . results of operations for 2014 include $ 154 million ( $ 100 million net-of-tax ) of charges related to vermont yankee primarily resulting from the effects of an updated decommissioning cost study completed in the third quarter 2014 along with reassessment of the assumptions regarding the timing of decommissioning cash flows and severance and employee retention costs . see note 14 to the financial statements for further discussion of the charges . results of operations for 2014 also include the $ 56.2 million ( $ 36.7 million net-of-tax ) write-off in 2014 of entergy mississippi 2019s regulatory asset associated with new nuclear generation development costs as a result of a joint stipulation entered into with the mississippi public utilities staff , subsequently approved by the mpsc , in which entergy mississippi agreed not to pursue recovery of the costs deferred by an mpsc order in the new nuclear generation docket . see note 2 to the financial statements for further discussion of the new nuclear generation development costs and the joint stipulation . net revenue utility following is an analysis of the change in net revenue comparing 2015 to 2014 . amount ( in millions ) .\n||amount ( in millions )|\n|2014 net revenue|$ 5735|\n|retail electric price|187|\n|volume/weather|95|\n|waterford 3 replacement steam generator provision|-32 ( 32 )|\n|miso deferral|-35 ( 35 )|\n|louisiana business combination customer credits|-107 ( 107 )|\n|other|-14 ( 14 )|\n|2015 net revenue|$ 5829|\nthe retail electric price variance is primarily due to : 2022 formula rate plan increases at entergy louisiana , as approved by the lpsc , effective december 2014 and january 2015 ; 2022 an increase in energy efficiency rider revenue primarily due to increases in the energy efficiency rider at entergy arkansas , as approved by the apsc , effective july 2015 and july 2014 , and new energy efficiency riders at entergy louisiana and entergy mississippi that began in the fourth quarter 2014 ; and 2022 an annual net rate increase at entergy mississippi of $ 16 million , effective february 2015 , as a result of the mpsc order in the june 2014 rate case . see note 2 to the financial statements for a discussion of rate and regulatory proceedings. .\nQuestion: what is the net change in net revenue during 2015 for entergy corporation?\nAnswer:"}

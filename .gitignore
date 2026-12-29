@@ -1,0 +1,57 @@
+# Python environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Test, lint, typecheck & coverage caches
+.pytest_tmp/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Local environment secrets & overrides
+.env
+.env.*
+!.env.example
+
+# Benchmark runs, local suites & scratch/research artifacts
+runs/
+research/
+scratch/
+local/
+notes/
+*.local.yaml
+*.local.yml
+*.local.json
+*.sqlite*
+
+# Editor & OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Development and research notes stay local. Publish operational guides explicitly.
+/dev/
+/development/
+/DEVELOPMENT.md
+/development.md
+/RESEARCH.md
+/research.md
+/docs/*
+!/docs/operations.md
+!/docs/integration.md

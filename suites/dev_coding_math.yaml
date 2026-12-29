@@ -1,0 +1,35 @@
+version: 1
+name: dev-coding-math
+description: >
+  Multi-repeat coding & competition math reliability suite (pass@k and pass^k) running
+  natively on Linux (Bubblewrap) and macOS (Seatbelt) with upstream-parity deterministic grading.
+split: dev
+limit: 10
+repeats: 3
+sample: random
+seed: 2026
+benchmarks:
+  humaneval:
+    limit: 10
+    repeats: 3
+    weight: 1.0
+  mbpp_plus:
+    limit: 10
+    repeats: 3
+    weight: 1.0
+  cruxeval:
+    limit: 10
+    repeats: 2
+    weight: 1.0
+  math500:
+    limit: 10
+    repeats: 3
+    weight: 1.5
+  aime_2025:
+    limit: 10
+    repeats: 4
+    weight: 1.5
+  gsm8k:
+    limit: 10
+    repeats: 1
+    weight: 0.5

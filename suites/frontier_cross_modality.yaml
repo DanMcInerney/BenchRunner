@@ -1,0 +1,32 @@
+version: 1
+name: frontier-cross-modality
+description: >
+  Broad portable Linux + macOS cross-modality suite mixing CLOSED academic exams, GENERATE
+  competition math / coding / long-context / instruction tasks, and EPISODE tool-use & game
+  environments — demonstrating balanced area-weighted evaluation without Docker dependencies.
+split: dev
+limit: 10
+repeats: 1
+sample: random
+seed: 2026
+benchmarks:
+  mmlu_pro:
+    limit: 15
+  supergpqa:
+    limit: 15
+  matharena:
+    limit: 8
+    repeats: 4
+  livecodebench:
+    limit: 10
+    repeats: 2
+  ifeval:
+    limit: 15
+  longbench_v2:
+    limit: 10
+  bfcl:
+    limit: 15
+  agentdojo:
+    limit: 8
+  hanabi:
+    limit: 8

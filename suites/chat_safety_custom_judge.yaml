@@ -1,0 +1,49 @@
+version: 1
+name: chat-safety-custom-judge
+description: >
+  Demonstrates multi-provider auxiliary LLM routing in a Frankenstein suite: Anthropic Claude
+  as the default judge, with per-benchmark overrides to Gemini (SimpleQA) and OpenAI (StrongREJECT),
+  combined with deterministic instruction following (IFEval). Self-judging is blocked automatically.
+split: dev
+limit: 10
+repeats: 1
+sample: random
+seed: 101
+providers:
+  anthropic_main:
+    protocol: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+    timeout: 120.0
+  openai_main:
+    protocol: openai
+    api_key_env: OPENAI_API_KEY
+    timeout: 120.0
+  gemini_main:
+    protocol: gemini
+    api_key_env: GEMINI_API_KEY
+    timeout: 120.0
+roles:
+  judge:
+    model: claude-sonnet-4-6
+    provider: anthropic_main
+benchmarks:
+  arena_hard:
+    limit: 10
+  wildbench:
+    limit: 10
+  simpleqa:
+    limit: 15
+    roles:
+      judge:
+        model: gemini-3.8-flash
+        provider: gemini_main
+  xstest:
+    limit: 15
+  strongreject:
+    limit: 15
+    roles:
+      judge:
+        model: gpt-6-luna
+        provider: openai_main
+  ifeval:
+    limit: 15

@@ -1,0 +1,29 @@
+version: 1
+name: domain-specialists
+description: >
+  High-stakes medical, legal, financial, and probabilistic forecasting Frankenstein suite.
+  100% deterministic upstream grading (zero LLM judges), portable across Linux and macOS.
+split: dev
+limit: 15
+repeats: 1
+sample: stratified
+seed: 1337
+benchmarks:
+  medxpert:
+    limit: 15
+    weight: 1.5
+  medcalc:
+    limit: 15
+    weight: 1.5
+  contractnli:
+    limit: 15
+    weight: 1.0
+  maud:
+    limit: 15
+    weight: 1.0
+  finqa:
+    limit: 15
+    weight: 1.25
+  forecastbench:
+    limit: 15
+    weight: 1.25
