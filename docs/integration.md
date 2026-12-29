@@ -2,7 +2,7 @@
 
 ## Connect a solver
 
-Choose the interface by what your solver needs to do. A [coding agent](#external-agents) can work over HTTP, including on a prepared repository. A [Python solver](#custom-python-solver) runs in the evaluator process. For [RoboTaskBench](operations.md#run-robotaskbench), the action selects an image and RTB runs the solver for the entire trial.
+Choose the interface by what your solver needs to do. A [coding agent](#external-agents) can work over HTTP, including on a prepared repository. A [Python solver](#custom-python-solver) runs in the evaluator process. [RoboTaskBench](operations.md#run-robotaskbench) runs your solver image on each robot for the whole trial.
 
 ### Built-in universal LLM solver
 

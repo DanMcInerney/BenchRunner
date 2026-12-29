@@ -53,7 +53,7 @@ Edit [the YAML](docs/operations.md#select-cases) to change sampling, exclusions,
 | Coding agent | [Launch a command](docs/integration.md#external-agents) with `run-agent`, or connect it to `serve`. Use the workspace API for tasks that require file edits. |
 | Model | Run `benchrunner run dev.yaml --solver llm:gpt-6-luna --tag luna` with `OPENAI_API_KEY` set. See [model options](docs/integration.md#built-in-universal-llm-solver) for other providers. |
 | Python | [Import a solver or factory](docs/integration.md#custom-python-solver) with `--solver module:attribute`. |
-| RoboTaskBench | Browse the bundled cases offline. Live trials need a [compatible RTB checkout and solver image](docs/operations.md#run-robotaskbench). |
+| RoboTaskBench | [Drive a TurtleBot3](docs/operations.md#run-robotaskbench) with the public simulator and a ROS 2 solver. |
 
 Use `benchrunner compare runs/benchrunner/guess runs/benchrunner/luna --diff` to see paired changes. The portfolio summary averages benchmark skill within each area, then gives each area equal weight. It leaves the original scores intact. You can also [add a benchmark](docs/integration.md#add-a-benchmark).
 

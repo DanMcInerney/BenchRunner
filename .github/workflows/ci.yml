@@ -46,6 +46,8 @@ jobs:
           uv venv --python 3.12 "$scratch/core"
           uv pip install --python "$scratch/core/bin/python" "$scratch"/dist/*.whl
           "$scratch/core/bin/python" .agents/skills/add-benchmark/scripts/sync_catalog.py --check
+          pin=$("$scratch/core/bin/python" -c 'from benchrunner.envs.rtb import COMMIT; print(COMMIT)')
+          curl -fsSL --retry 2 "https://raw.githubusercontent.com/DanMcInerney/robotaskbench/$pin/suites/standard/manifest.json" | cmp - src/benchrunner/envs/rtb_standard.json
           "$scratch/core/bin/benchrunner" list --data "$scratch/data"
           "$scratch/core/bin/benchrunner" ingest planted --data "$scratch/data"
           test -f "$scratch/data/planted/RELIABILITY.md"

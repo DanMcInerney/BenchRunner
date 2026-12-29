@@ -244,6 +244,7 @@ def test_rtb_hears_that_benchrunner_was_killed_outright(tmp_path, checkout):
 @pytest.mark.parametrize(("workers", "sig", "raised"), [(None, signal.SIGINT, KeyboardInterrupt), (3, signal.SIGHUP, br.engine.Stopped)])
 def test_rtb_has_the_whole_suite_and_says_how_much_of_it_goes_at_once(tmp_path, checkout, monkeypatch, workers, sig, raised):
     """It holds 4 trials here, unless the operator sets a lower limit. A stop lets those end, and the same run then goes on."""
+    monkeypatch.chdir(tmp_path)
     data = tmp_path / "data"
     monkeypatch.setattr(rtb.Container, "configuration_for", lambda *_: {"image": "sha256:0"})
     br.ingest(BENCH, data)
@@ -257,7 +258,7 @@ def test_rtb_has_the_whole_suite_and_says_how_much_of_it_goes_at_once(tmp_path, 
             os.kill(os.getpid(), sig)
 
     def run():
-        selection = br.Selection(BENCH, data / "rtb", tmp_path / "out", split=None)
+        selection = br.Selection(BENCH, data / "rtb", Path("out"), split=None)
         return br.run_portfolio([selection], rtb.Container(str(tmp_path / "solver.yaml")), workers=workers, on_record=stop_soon)
 
     with pytest.raises(raised):

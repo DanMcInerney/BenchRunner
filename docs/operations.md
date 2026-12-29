@@ -15,7 +15,7 @@ Use the [catalog](../.agents/skills/bench-architect/references/catalog.md) for e
 | Pinned downloads | `benchrunner ingest SPEC --fetch` verifies source hashes. Stop on drift. For custom gated sources, require operator opt-in and HTTPS with `HF_TOKEN` or `HUGGING_FACE_HUB_TOKEN`. |
 | Local generation or simulation | Install the matching `simulators`, `robotics`, `games`, `security`, `science`, `browser`, or `episodes` extra. Install Java for `twc` and `scienceworld`. Run `benchrunner ingest SPEC`. |
 | Upstream episode engines | For τ², SRBench, WorkBench, ALFWorld, SOTOPIA and Taboo, [set up the selected engines](#set-up-upstream-episode-engines) before running trials. |
-| External simulators | See [RoboTaskBench](#run-robotaskbench) for its revision check. Configure `LIBERO_ROOT` and `LIBERO_PYTHON` for LIBERO. |
+| External simulators | Follow the [RoboTaskBench setup](#run-robotaskbench). Configure `LIBERO_ROOT` and `LIBERO_PYTHON` for LIBERO. |
 | Upstream graders | Add `--extra scorers` when required. Preserve the pinned parser, scoring rule and metric scale. Report unavailable dependencies. |
 | Submitted code and workspaces | Linux uses Bubblewrap (`bwrap`); macOS uses Seatbelt (`sandbox-exec`). Docker `linux/amd64` benchmarks check platform support upfront and fail cleanly with `Misconfigured` when unavailable. See [isolation](../.agents/skills/bench-architect/references/sandbox_isolation.md). |
 | Model roles | Bind all [participant and grading roles](integration.md#model-roles) via CLI flags or `providers:` / `roles:` in your YAML suite. Verify the focal model and role identities before spending. |
@@ -30,42 +30,32 @@ comparable, and `benchrunner compare` refuses to pair them.
 
 ## Run RoboTaskBench
 
-RTB's `standard` suite has 40 missions. Each has one `dev` case (seed 0) and one `heldout` case (seed 1). Use `--split all --limit 0` for all 80 trials. With `RTB_REPO` unset, these commands use the bundled catalog and need no simulator or Docker.
+Try the [TurtleBot3 mail run](https://github.com/DanMcInerney/robotaskbench/blob/main/suites/standard/cases/task-13-office-blind-lidar-mail.yaml) on [Linux with Docker](https://github.com/DanMcInerney/robotaskbench/blob/main/docs/reference.md#set-up-a-machine), without a model account. Start in BenchRunner with its virtual environment active. The first setup can spend several minutes building firmware and images.
 
 ```sh
+export RTB_REPO="$PWD/../robotaskbench"
+git clone https://github.com/DanMcInerney/robotaskbench.git "$RTB_REPO"
+pin=$(python -c 'from benchrunner.envs.rtb import COMMIT; print(COMMIT)')
+git -C "$RTB_REPO" switch --detach "$pin"
+( cd "$RTB_REPO" && uv run --locked rtb setup --robot turtlebot3 )
 benchrunner ingest rtb
-benchrunner cases rtb --split dev --limit 5 --format spec
+docker build -t courier "$RTB_REPO/rtb/examples/turtlebot3"
+echo 'image: courier' > solver.yaml
+case_id=task-13-office-blind-lidar-mail-s0
+benchrunner run "rtb:$case_id" --solver benchrunner.envs.rtb:Container --solver-arg file=solver.yaml --tag drive
+benchrunner autopsy runs/benchrunner/drive/rtb "$case_id"
 ```
 
-**Check the RTB revision before installing images.** The [adapter](../src/benchrunner/envs/rtb.py) checks the contents of `rtb/` and `suites/` against its pinned Git commit, including checks for untracked files. The current pin is absent from the public RTB history. A public clone alone can run [RTB independently](https://github.com/DanMcInerney/robotaskbench#run-it). For a BenchRunner trial, use a checkout containing the pin and matching those two directories.
+The ROS 2 example drives straight and stops short of the destination. Expect partial credit. For comparison, leave the robot stationary for the full 280 seconds.
 
 ```sh
-export RTB_REPO=/path/to/compatible/robotaskbench
-export RTB_PYTHON="$RTB_REPO/.venv/bin/python"
-( cd "$RTB_REPO" && uv sync --locked )
-benchrunner ingest rtb
-benchrunner verify rtb --require-data --no-e2e
-( cd "$RTB_REPO" && uv run rtb setup && uv run rtb doctor --timing )
+benchrunner run "rtb:$case_id" --solver baseline:still --no-baseline-cache --tag still
 ```
 
-RTB plays and judges the trial on a real-time clock with the robot's own interface and standard deadlines. To check the installation without a model, run one trial with `--solver baseline:still`. The robot receives no commands.
-
-For a coding agent, build its image on the RTB host. This example uses the [Codex image](https://github.com/DanMcInerney/robotaskbench/tree/main/rtb/examples/codex) and spends the host's Codex login. Save **only the fields inside** RTB's `solver:` mapping in `solver.yaml`. The `image` field is required.
-
-```yaml
-image: codex-solver
-logins: [codex]
-env: {MODEL: gpt-6.3-astra, EFFORT: xhigh}
-```
-
-```sh
-docker build -t codex-solver "$RTB_REPO/rtb/examples/codex"
-benchrunner run rtb --split dev --limit 1 --solver benchrunner.envs.rtb:Container --solver-arg file=solver.yaml --tag robot
-```
-
-For Claude Code or Antigravity, use the matching image and credentials from [RTB's examples](https://github.com/DanMcInerney/robotaskbench/tree/main/rtb/examples). For your own solver, the file can also set `command`, `secrets`, `reach`, `share` and `internet`. Put secret **names** in `secrets`. Values come from the environment. Each robot in a team gets its own solver process.
-
-RTB reports room for trials through `rtb play`. Waiting for room doesn't count against trial time. BenchRunner records RTB's score on a 0–1 scale, retries void trials and leaves unresolved attempts unmeasured. A success can lose points for safety. Read `success` separately. Look in `runs/benchrunner/robot/rtb/trials/` for the records and use RTB's `autopsy`, `studio` or `video` on a trial folder.
+- **Your solver.** Put the contents of RTB's [`solver` mapping](https://github.com/DanMcInerney/robotaskbench/blob/main/rtb/examples/codex/bench.yaml) in `solver.yaml`. Build its image on each host. List credential names in `secrets` or use `logins`. Each robot gets its own container.
+- **Full suite.** Run `uv run rtb setup` and `uv run rtb doctor --timing` in RTB. Replace `"rtb:$case_id"` with `rtb --split all --limit 0` for 40 missions on two seeds (`dev` 0, `heldout` 1). Use a fresh tag.
+- **Results.** RTB judges in real time. BenchRunner reports its 0–1 score separately from success, retries void attempts and leaves unresolved trials unmeasured. Find the original verdict in `runs/benchrunner/drive/rtb/trials/*/result.json`.
+- **Checkout.** Keep `rtb/` and `suites/` at the pinned revision. Set `RTB_PYTHON` if the interpreter is outside RTB's `.venv`. With `RTB_REPO` unset, `benchrunner ingest rtb` uses the bundled catalog offline.
 
 ## Run on several machines
 

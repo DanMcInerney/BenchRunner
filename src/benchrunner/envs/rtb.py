@@ -34,9 +34,8 @@ from ..types import (
 )
 from ._robotics import has_module
 
-# RTB's code decides what a solver senses, and how it is scored, so a checkout counts only with the code of this commit.
-# To move to another, give it here and copy its suites/standard/manifest.json to rtb_standard.json.
-COMMIT = "9e3101eaf6794984b9a73ffd568c3ccd03885895"
+# Pin the public release and copy its suites/standard/manifest.json to rtb_standard.json.
+COMMIT = "48e9f5ee6dc1ce7170e7c6733218cae72ad0e40a"
 
 
 @dataclass(frozen=True)
@@ -105,7 +104,8 @@ def check_ready() -> None:
     for args in (("diff", "--quiet", COMMIT, "--", "rtb", "suites"), ("ls-files", "--others", "--exclude-standard", "--", "rtb", "suites")):
         found = subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True, check=False)
         if found.returncode or found.stdout:
-            raise Misconfigured(f"RTB at {root} differs from the pin {COMMIT[:12]}. Check out that commit without local changes")
+            raise Misconfigured(f"RTB at {root} differs from the pin. Use a clean checkout of "
+                                f"https://github.com/DanMcInerney/robotaskbench/tree/{COMMIT}")
 
 
 def metrics_of(result: Mapping[str, Any]) -> dict[str, float]:
@@ -204,7 +204,7 @@ class _Player:
         trial = uuid.uuid4().hex
         words = self.heard[trial] = queue.SimpleQueue()
         entry = {"case": str(self.root / "suites" / "standard" / task.file), "seeds": [seed]}
-        self._say(trial, bench={"name": "standard", "trials": [entry], "solver": self.solver}, folder=str(folder))
+        self._say(trial, bench={"name": "standard", "trials": [entry], "solver": self.solver}, folder=str(folder.resolve()))
         scope = getattr(ctx, "trial_scope", None)
         plays = stopped = False
         try:
